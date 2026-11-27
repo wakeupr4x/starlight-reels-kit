@@ -1,0 +1,72 @@
+{
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+13%",
+  "segments": [
+    {
+      "id": "01_hook",
+      "role": "hook_chaos",
+      "text": "WhatsApp pe flat ki bees photos aur raw text bhejna band karo.",
+      "gapAfter": 0.16
+    },
+    {
+      "id": "02_problem",
+      "role": "pain_cold",
+      "text": "Buyer scroll karte karte thak jaata hai, aur lead cold ho jaati hai.",
+      "gapAfter": 0.24
+    },
+    {
+      "id": "03_bot",
+      "role": "bot_inquiry",
+      "text": "Jab aapka client Starlight Real Estate AI se poochta hai, three BHK options dikhao,",
+      "gapAfter": 0.14
+    },
+    {
+      "id": "04_link",
+      "role": "bot_link",
+      "text": "bot do second mein bhejta hai ek Professional Viewing Experience link.",
+      "gapAfter": 0.24
+    },
+    {
+      "id": "05_showroom",
+      "role": "vr_showroom",
+      "text": "Is link ke andar buyer ko milta hai room-by-room floor plan, 3D tower view,",
+      "gapAfter": 0.14
+    },
+    {
+      "id": "05b_location",
+      "role": "vr_location",
+      "text": "airport, station, hospital ki location advantages,",
+      "gapAfter": 0.2
+    },
+    {
+      "id": "06_vr360",
+      "role": "vr_360",
+      "text": "aur ghar ke andar ka poora 360 degree VR tour, seedha phone pe.",
+      "gapAfter": 0.26
+    },
+    {
+      "id": "07_qa",
+      "role": "system_qa",
+      "text": "Beech mein koi bhi sawaal aaye, AI khud answer karta hai aur suggestions bhi deta hai.",
+      "gapAfter": 0.24
+    },
+    {
+      "id": "08_booking",
+      "role": "visit_lock",
+      "text": "Aur property pasand aate hi, buyer wahin se Saturday ka site visit lock kar deta hai.",
+      "gapAfter": 0.26
+    },
+    {
+      "id": "09_payoff",
+      "role": "roi_payoff",
+      "text": "No scattered photos. Direct confirmed visits.",
+      "gapAfter": 0.18
+    },
+    {
+      "id": "10_cta",
+      "role": "cta_estate",
+      "text": "Apne real estate business mein yeh setup chahiye? Comment ESTATE, demo DM mein aayega.",
+      "gapAfter": 0.35
+    }
+  ]
+}

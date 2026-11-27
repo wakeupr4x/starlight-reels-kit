@@ -1,0 +1,35 @@
+# Ignore generated WIP reels & heavy audio intermediates by default
+reels/*
+!reels/.gitkeep
+!reels/2026-11-27-real-estate-viewing-vr/
+reels/2026-11-27-real-estate-viewing-vr/*
+!reels/2026-11-27-real-estate-viewing-vr/index.html
+!reels/2026-11-27-real-estate-viewing-vr/voice_spec.json
+!reels/2026-11-27-real-estate-viewing-vr/scripts/
+!reels/2026-11-27-real-estate-viewing-vr/assets/
+reels/2026-11-27-real-estate-viewing-vr/assets/*
+!reels/2026-11-27-real-estate-viewing-vr/assets/fonts/
+!reels/2026-11-27-real-estate-viewing-vr/assets/images/
+!reels/2026-11-27-real-estate-viewing-vr/assets/js/
+!reels/2026-11-27-real-estate-viewing-vr/assets/audio/
+reels/2026-11-27-real-estate-viewing-vr/assets/audio/*
+!reels/2026-11-27-real-estate-viewing-vr/assets/audio/timing.json
+!reels/2026-11-27-real-estate-viewing-vr/assets/audio/captions_data.js
+!reels/2026-11-27-real-estate-viewing-vr/renders/
+reels/2026-11-27-real-estate-viewing-vr/renders/*
+!reels/2026-11-27-real-estate-viewing-vr/renders/starlight-real-estate-viewing-vr.mp4
+!reels/2026-11-27-real-estate-viewing-vr/renders/contact_sheet.jpg
+output/
+
+# Temp audio & Python cache
+__pycache__/
+*.pyc
+*.wav
+!assets/**
+
+# Node / OS / Secrets
+node_modules/
+.hyperframes/
+.DS_Store
+Thumbs.db
+.env

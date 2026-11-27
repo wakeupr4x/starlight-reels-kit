@@ -1,0 +1,1029 @@
+{
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+13%",
+  "voiceDuration": 52.836,
+  "totalDuration": 53.44,
+  "segments": [
+    {
+      "id": "01_hook",
+      "role": "hook_chaos",
+      "text": "WhatsApp pe flat ki bees photos aur raw text bhejna band karo.",
+      "start": 0.25,
+      "end": 4.253,
+      "gapAfter": 0.16
+    },
+    {
+      "id": "02_problem",
+      "role": "pain_cold",
+      "text": "Buyer scroll karte karte thak jaata hai, aur lead cold ho jaati hai.",
+      "start": 4.413,
+      "end": 8.582,
+      "gapAfter": 0.24
+    },
+    {
+      "id": "03_bot",
+      "role": "bot_inquiry",
+      "text": "Jab aapka client Starlight Real Estate AI se poochta hai, three BHK options dikhao,",
+      "start": 8.822,
+      "end": 14.595,
+      "gapAfter": 0.14
+    },
+    {
+      "id": "04_link",
+      "role": "bot_link",
+      "text": "bot do second mein bhejta hai ek Professional Viewing Experience link.",
+      "start": 14.735,
+      "end": 19.026,
+      "gapAfter": 0.24
+    },
+    {
+      "id": "05_showroom",
+      "role": "vr_showroom",
+      "text": "Is link ke andar buyer ko milta hai room-by-room floor plan, 3D tower view,",
+      "start": 19.266,
+      "end": 23.7,
+      "gapAfter": 0.14
+    },
+    {
+      "id": "05b_location",
+      "role": "vr_location",
+      "text": "airport, station, hospital ki location advantages,",
+      "start": 23.75,
+      "end": 27.4,
+      "gapAfter": 0.2
+    },
+    {
+      "id": "06_vr360",
+      "role": "vr_360",
+      "text": "aur ghar ke andar ka poora 360 degree VR tour, seedha phone pe.",
+      "start": 27.6,
+      "end": 32.499,
+      "gapAfter": 0.26
+    },
+    {
+      "id": "07_qa",
+      "role": "system_qa",
+      "text": "Beech mein koi bhi sawaal aaye, AI khud answer karta hai aur suggestions bhi deta hai.",
+      "start": 32.75,
+      "end": 37.0,
+      "gapAfter": 0.24
+    },
+    {
+      "id": "08_booking",
+      "role": "visit_lock",
+      "text": "Aur property pasand aate hi, buyer wahin se Saturday ka site visit lock kar deta hai.",
+      "start": 37.25,
+      "end": 42.47,
+      "gapAfter": 0.26
+    },
+    {
+      "id": "09_payoff",
+      "role": "roi_payoff",
+      "text": "No scattered photos. Direct confirmed visits.",
+      "start": 42.73,
+      "end": 46.406,
+      "gapAfter": 0.18
+    },
+    {
+      "id": "10_cta",
+      "role": "cta_estate",
+      "text": "Apne real estate business mein yeh setup chahiye? Comment ESTATE, demo DM mein aayega.",
+      "start": 46.586,
+      "end": 52.486,
+      "gapAfter": 0.35
+    }
+  ],
+  "words": [
+    {
+      "clip": "01_hook",
+      "role": "hook_chaos",
+      "word": "WhatsApp",
+      "start": 0.29,
+      "end": 0.821
+    },
+    {
+      "clip": "01_hook",
+      "role": "hook_chaos",
+      "word": "pe",
+      "start": 0.821,
+      "end": 0.998
+    },
+    {
+      "clip": "01_hook",
+      "role": "hook_chaos",
+      "word": "flat",
+      "start": 1.009,
+      "end": 1.352
+    },
+    {
+      "clip": "01_hook",
+      "role": "hook_chaos",
+      "word": "ki",
+      "start": 1.352,
+      "end": 1.485
+    },
+    {
+      "clip": "01_hook",
+      "role": "hook_chaos",
+      "word": "bees",
+      "start": 1.496,
+      "end": 1.817
+    },
+    {
+      "clip": "01_hook",
+      "role": "hook_chaos",
+      "word": "photos",
+      "start": 1.817,
+      "end": 2.359
+    },
+    {
+      "clip": "01_hook",
+      "role": "hook_chaos",
+      "word": "aur",
+      "start": 2.458,
+      "end": 2.635
+    },
+    {
+      "clip": "01_hook",
+      "role": "hook_chaos",
+      "word": "raw",
+      "start": 2.679,
+      "end": 2.856
+    },
+    {
+      "clip": "01_hook",
+      "role": "hook_chaos",
+      "word": "text",
+      "start": 2.878,
+      "end": 3.188
+    },
+    {
+      "clip": "01_hook",
+      "role": "hook_chaos",
+      "word": "bhejna",
+      "start": 3.199,
+      "end": 3.642
+    },
+    {
+      "clip": "01_hook",
+      "role": "hook_chaos",
+      "word": "band",
+      "start": 3.642,
+      "end": 3.863
+    },
+    {
+      "clip": "01_hook",
+      "role": "hook_chaos",
+      "word": "karo",
+      "start": 3.907,
+      "end": 4.173
+    },
+    {
+      "clip": "02_problem",
+      "role": "pain_cold",
+      "word": "Buyer",
+      "start": 4.453,
+      "end": 4.763
+    },
+    {
+      "clip": "02_problem",
+      "role": "pain_cold",
+      "word": "scroll",
+      "start": 4.763,
+      "end": 5.15
+    },
+    {
+      "clip": "02_problem",
+      "role": "pain_cold",
+      "word": "karte",
+      "start": 5.15,
+      "end": 5.482
+    },
+    {
+      "clip": "02_problem",
+      "role": "pain_cold",
+      "word": "karte",
+      "start": 5.493,
+      "end": 5.836
+    },
+    {
+      "clip": "02_problem",
+      "role": "pain_cold",
+      "word": "thak",
+      "start": 5.858,
+      "end": 6.046
+    },
+    {
+      "clip": "02_problem",
+      "role": "pain_cold",
+      "word": "jaata",
+      "start": 6.046,
+      "end": 6.422
+    },
+    {
+      "clip": "02_problem",
+      "role": "pain_cold",
+      "word": "hai",
+      "start": 6.422,
+      "end": 6.654
+    },
+    {
+      "clip": "02_problem",
+      "role": "pain_cold",
+      "word": "aur",
+      "start": 6.942,
+      "end": 7.097
+    },
+    {
+      "clip": "02_problem",
+      "role": "pain_cold",
+      "word": "lead",
+      "start": 7.097,
+      "end": 7.395
+    },
+    {
+      "clip": "02_problem",
+      "role": "pain_cold",
+      "word": "cold",
+      "start": 7.418,
+      "end": 7.738
+    },
+    {
+      "clip": "02_problem",
+      "role": "pain_cold",
+      "word": "ho",
+      "start": 7.738,
+      "end": 7.893
+    },
+    {
+      "clip": "02_problem",
+      "role": "pain_cold",
+      "word": "jaati",
+      "start": 7.904,
+      "end": 8.236
+    },
+    {
+      "clip": "02_problem",
+      "role": "pain_cold",
+      "word": "hai",
+      "start": 8.236,
+      "end": 8.502
+    },
+    {
+      "clip": "03_bot",
+      "role": "bot_inquiry",
+      "word": "Jab",
+      "start": 8.862,
+      "end": 9.094
+    },
+    {
+      "clip": "03_bot",
+      "role": "bot_inquiry",
+      "word": "aapka",
+      "start": 9.161,
+      "end": 9.504
+    },
+    {
+      "clip": "03_bot",
+      "role": "bot_inquiry",
+      "word": "client",
+      "start": 9.515,
+      "end": 9.835
+    },
+    {
+      "clip": "03_bot",
+      "role": "bot_inquiry",
+      "word": "Starlight Real Estate",
+      "start": 9.835,
+      "end": 11.196
+    },
+    {
+      "clip": "03_bot",
+      "role": "bot_inquiry",
+      "word": "AI",
+      "start": 11.262,
+      "end": 11.539
+    },
+    {
+      "clip": "03_bot",
+      "role": "bot_inquiry",
+      "word": "se",
+      "start": 11.539,
+      "end": 11.705
+    },
+    {
+      "clip": "03_bot",
+      "role": "bot_inquiry",
+      "word": "poochta",
+      "start": 11.705,
+      "end": 12.203
+    },
+    {
+      "clip": "03_bot",
+      "role": "bot_inquiry",
+      "word": "hai",
+      "start": 12.203,
+      "end": 12.435
+    },
+    {
+      "clip": "03_bot",
+      "role": "bot_inquiry",
+      "word": "three",
+      "start": 12.855,
+      "end": 13.043
+    },
+    {
+      "clip": "03_bot",
+      "role": "bot_inquiry",
+      "word": "BHK",
+      "start": 13.066,
+      "end": 13.563
+    },
+    {
+      "clip": "03_bot",
+      "role": "bot_inquiry",
+      "word": "options",
+      "start": 13.63,
+      "end": 14.072
+    },
+    {
+      "clip": "03_bot",
+      "role": "bot_inquiry",
+      "word": "dikhao",
+      "start": 14.072,
+      "end": 14.515
+    },
+    {
+      "clip": "04_link",
+      "role": "bot_link",
+      "word": "bot",
+      "start": 14.775,
+      "end": 15.007
+    },
+    {
+      "clip": "04_link",
+      "role": "bot_link",
+      "word": "do",
+      "start": 15.063,
+      "end": 15.284
+    },
+    {
+      "clip": "04_link",
+      "role": "bot_link",
+      "word": "second",
+      "start": 15.284,
+      "end": 15.693
+    },
+    {
+      "clip": "04_link",
+      "role": "bot_link",
+      "word": "mein",
+      "start": 15.693,
+      "end": 15.848
+    },
+    {
+      "clip": "04_link",
+      "role": "bot_link",
+      "word": "bhejta",
+      "start": 15.848,
+      "end": 16.335
+    },
+    {
+      "clip": "04_link",
+      "role": "bot_link",
+      "word": "hai",
+      "start": 16.335,
+      "end": 16.567
+    },
+    {
+      "clip": "04_link",
+      "role": "bot_link",
+      "word": "ek",
+      "start": 16.744,
+      "end": 16.91
+    },
+    {
+      "clip": "04_link",
+      "role": "bot_link",
+      "word": "Professional",
+      "start": 16.91,
+      "end": 17.552
+    },
+    {
+      "clip": "04_link",
+      "role": "bot_link",
+      "word": "Viewing",
+      "start": 17.552,
+      "end": 17.906
+    },
+    {
+      "clip": "04_link",
+      "role": "bot_link",
+      "word": "Experience",
+      "start": 17.961,
+      "end": 18.602
+    },
+    {
+      "clip": "04_link",
+      "role": "bot_link",
+      "word": "link",
+      "start": 18.602,
+      "end": 18.945
+    },
+    {
+      "clip": "05_showroom",
+      "role": "vr_showroom",
+      "word": "Is",
+      "start": 19.306,
+      "end": 19.45
+    },
+    {
+      "clip": "05_showroom",
+      "role": "vr_showroom",
+      "word": "link",
+      "start": 19.45,
+      "end": 19.726
+    },
+    {
+      "clip": "05_showroom",
+      "role": "vr_showroom",
+      "word": "ke",
+      "start": 19.771,
+      "end": 19.948
+    },
+    {
+      "clip": "05_showroom",
+      "role": "vr_showroom",
+      "word": "andar",
+      "start": 19.981,
+      "end": 20.313
+    },
+    {
+      "clip": "05_showroom",
+      "role": "vr_showroom",
+      "word": "buyer",
+      "start": 20.313,
+      "end": 20.667
+    },
+    {
+      "clip": "05_showroom",
+      "role": "vr_showroom",
+      "word": "ko",
+      "start": 20.667,
+      "end": 20.833
+    },
+    {
+      "clip": "05_showroom",
+      "role": "vr_showroom",
+      "word": "milta",
+      "start": 20.833,
+      "end": 21.209
+    },
+    {
+      "clip": "05_showroom",
+      "role": "vr_showroom",
+      "word": "hai",
+      "start": 21.209,
+      "end": 21.408
+    },
+    {
+      "clip": "05_showroom",
+      "role": "vr_showroom",
+      "word": "room-by-room",
+      "start": 21.43,
+      "end": 22.071
+    },
+    {
+      "clip": "05_showroom",
+      "role": "vr_showroom",
+      "word": "floor",
+      "start": 22.071,
+      "end": 22.348
+    },
+    {
+      "clip": "05_showroom",
+      "role": "vr_showroom",
+      "word": "plan",
+      "start": 22.348,
+      "end": 22.757
+    },
+    {
+      "clip": "05_showroom",
+      "role": "vr_showroom",
+      "word": "3D",
+      "start": 23.1,
+      "end": 23.454
+    },
+    {
+      "clip": "05_showroom",
+      "role": "vr_showroom",
+      "word": "tower",
+      "start": 23.476,
+      "end": 23.808
+    },
+    {
+      "clip": "05_showroom",
+      "role": "vr_showroom",
+      "word": "view",
+      "start": 23.808,
+      "end": 24.096
+    },
+    {
+      "clip": "05b_location",
+      "role": "vr_location",
+      "word": "airport",
+      "start": 23.75,
+      "end": 24.382
+    },
+    {
+      "clip": "05b_location",
+      "role": "vr_location",
+      "word": "station",
+      "start": 24.645,
+      "end": 25.382
+    },
+    {
+      "clip": "05b_location",
+      "role": "vr_location",
+      "word": "hospital",
+      "start": 25.434,
+      "end": 25.961
+    },
+    {
+      "clip": "05b_location",
+      "role": "vr_location",
+      "word": "ki",
+      "start": 25.99,
+      "end": 26.224
+    },
+    {
+      "clip": "05b_location",
+      "role": "vr_location",
+      "word": "location",
+      "start": 26.224,
+      "end": 26.75
+    },
+    {
+      "clip": "05b_location",
+      "role": "vr_location",
+      "word": "advantages",
+      "start": 26.75,
+      "end": 27.329
+    },
+    {
+      "clip": "06_vr360",
+      "role": "vr_360",
+      "word": "aur",
+      "start": 27.64,
+      "end": 27.784
+    },
+    {
+      "clip": "06_vr360",
+      "role": "vr_360",
+      "word": "ghar",
+      "start": 27.839,
+      "end": 28.071
+    },
+    {
+      "clip": "06_vr360",
+      "role": "vr_360",
+      "word": "ke",
+      "start": 28.071,
+      "end": 28.237
+    },
+    {
+      "clip": "06_vr360",
+      "role": "vr_360",
+      "word": "andar",
+      "start": 28.271,
+      "end": 28.613
+    },
+    {
+      "clip": "06_vr360",
+      "role": "vr_360",
+      "word": "ka",
+      "start": 28.613,
+      "end": 28.768
+    },
+    {
+      "clip": "06_vr360",
+      "role": "vr_360",
+      "word": "poora",
+      "start": 28.768,
+      "end": 29.089
+    },
+    {
+      "clip": "06_vr360",
+      "role": "vr_360",
+      "word": "360",
+      "start": 29.089,
+      "end": 30.273
+    },
+    {
+      "clip": "06_vr360",
+      "role": "vr_360",
+      "word": "degree",
+      "start": 30.273,
+      "end": 30.649
+    },
+    {
+      "clip": "06_vr360",
+      "role": "vr_360",
+      "word": "VR",
+      "start": 30.649,
+      "end": 30.992
+    },
+    {
+      "clip": "06_vr360",
+      "role": "vr_360",
+      "word": "tour",
+      "start": 31.014,
+      "end": 31.29
+    },
+    {
+      "clip": "06_vr360",
+      "role": "vr_360",
+      "word": "seedha",
+      "start": 31.545,
+      "end": 31.877
+    },
+    {
+      "clip": "06_vr360",
+      "role": "vr_360",
+      "word": "phone",
+      "start": 31.888,
+      "end": 32.186
+    },
+    {
+      "clip": "06_vr360",
+      "role": "vr_360",
+      "word": "pe",
+      "start": 32.186,
+      "end": 32.419
+    },
+    {
+      "clip": "07_qa",
+      "role": "system_qa",
+      "word": "Beech",
+      "start": 32.75,
+      "end": 32.98
+    },
+    {
+      "clip": "07_qa",
+      "role": "system_qa",
+      "word": "mein",
+      "start": 32.98,
+      "end": 33.17
+    },
+    {
+      "clip": "07_qa",
+      "role": "system_qa",
+      "word": "koi",
+      "start": 33.17,
+      "end": 33.42
+    },
+    {
+      "clip": "07_qa",
+      "role": "system_qa",
+      "word": "bhi",
+      "start": 33.42,
+      "end": 33.645
+    },
+    {
+      "clip": "07_qa",
+      "role": "system_qa",
+      "word": "sawaal",
+      "start": 33.655,
+      "end": 33.96
+    },
+    {
+      "clip": "07_qa",
+      "role": "system_qa",
+      "word": "aaye",
+      "start": 33.96,
+      "end": 34.2
+    },
+    {
+      "clip": "07_qa",
+      "role": "system_qa",
+      "word": "AI",
+      "start": 34.43,
+      "end": 34.73
+    },
+    {
+      "clip": "07_qa",
+      "role": "system_qa",
+      "word": "khud",
+      "start": 34.73,
+      "end": 34.97
+    },
+    {
+      "clip": "07_qa",
+      "role": "system_qa",
+      "word": "answer",
+      "start": 35.0,
+      "end": 35.33
+    },
+    {
+      "clip": "07_qa",
+      "role": "system_qa",
+      "word": "karta",
+      "start": 35.33,
+      "end": 35.56
+    },
+    {
+      "clip": "07_qa",
+      "role": "system_qa",
+      "word": "hai",
+      "start": 35.56,
+      "end": 35.75
+    },
+    {
+      "clip": "07_qa",
+      "role": "system_qa",
+      "word": "aur",
+      "start": 35.75,
+      "end": 35.95
+    },
+    {
+      "clip": "07_qa",
+      "role": "system_qa",
+      "word": "suggestions",
+      "start": 35.96,
+      "end": 36.33
+    },
+    {
+      "clip": "07_qa",
+      "role": "system_qa",
+      "word": "bhi",
+      "start": 36.33,
+      "end": 36.49
+    },
+    {
+      "clip": "07_qa",
+      "role": "system_qa",
+      "word": "deta",
+      "start": 36.49,
+      "end": 36.7
+    },
+    {
+      "clip": "07_qa",
+      "role": "system_qa",
+      "word": "hai",
+      "start": 36.7,
+      "end": 36.88
+    },
+    {
+      "clip": "08_booking",
+      "role": "visit_lock",
+      "word": "Aur",
+      "start": 37.29,
+      "end": 37.445
+    },
+    {
+      "clip": "08_booking",
+      "role": "visit_lock",
+      "word": "property",
+      "start": 37.478,
+      "end": 37.987
+    },
+    {
+      "clip": "08_booking",
+      "role": "visit_lock",
+      "word": "pasand",
+      "start": 37.987,
+      "end": 38.341
+    },
+    {
+      "clip": "08_booking",
+      "role": "visit_lock",
+      "word": "aate",
+      "start": 38.352,
+      "end": 38.617
+    },
+    {
+      "clip": "08_booking",
+      "role": "visit_lock",
+      "word": "hi",
+      "start": 38.629,
+      "end": 38.828
+    },
+    {
+      "clip": "08_booking",
+      "role": "visit_lock",
+      "word": "buyer",
+      "start": 39.115,
+      "end": 39.458
+    },
+    {
+      "clip": "08_booking",
+      "role": "visit_lock",
+      "word": "wahin",
+      "start": 39.458,
+      "end": 39.735
+    },
+    {
+      "clip": "08_booking",
+      "role": "visit_lock",
+      "word": "se",
+      "start": 39.735,
+      "end": 39.923
+    },
+    {
+      "clip": "08_booking",
+      "role": "visit_lock",
+      "word": "Saturday",
+      "start": 39.923,
+      "end": 40.409
+    },
+    {
+      "clip": "08_booking",
+      "role": "visit_lock",
+      "word": "ka",
+      "start": 40.443,
+      "end": 40.62
+    },
+    {
+      "clip": "08_booking",
+      "role": "visit_lock",
+      "word": "site",
+      "start": 40.62,
+      "end": 40.951
+    },
+    {
+      "clip": "08_booking",
+      "role": "visit_lock",
+      "word": "visit",
+      "start": 40.974,
+      "end": 41.306
+    },
+    {
+      "clip": "08_booking",
+      "role": "visit_lock",
+      "word": "lock",
+      "start": 41.339,
+      "end": 41.626
+    },
+    {
+      "clip": "08_booking",
+      "role": "visit_lock",
+      "word": "kar",
+      "start": 41.626,
+      "end": 41.814
+    },
+    {
+      "clip": "08_booking",
+      "role": "visit_lock",
+      "word": "deta",
+      "start": 41.814,
+      "end": 42.146
+    },
+    {
+      "clip": "08_booking",
+      "role": "visit_lock",
+      "word": "hai",
+      "start": 42.146,
+      "end": 42.39
+    },
+    {
+      "clip": "09_payoff",
+      "role": "roi_payoff",
+      "word": "No",
+      "start": 42.77,
+      "end": 42.958
+    },
+    {
+      "clip": "09_payoff",
+      "role": "roi_payoff",
+      "word": "scattered",
+      "start": 42.98,
+      "end": 43.5
+    },
+    {
+      "clip": "09_payoff",
+      "role": "roi_payoff",
+      "word": "photos",
+      "start": 43.5,
+      "end": 44.086
+    },
+    {
+      "clip": "09_payoff",
+      "role": "roi_payoff",
+      "word": "Direct",
+      "start": 44.855,
+      "end": 45.253
+    },
+    {
+      "clip": "09_payoff",
+      "role": "roi_payoff",
+      "word": "confirmed",
+      "start": 45.297,
+      "end": 45.817
+    },
+    {
+      "clip": "09_payoff",
+      "role": "roi_payoff",
+      "word": "visits",
+      "start": 45.817,
+      "end": 46.326
+    },
+    {
+      "clip": "10_cta",
+      "role": "cta_estate",
+      "word": "Apne",
+      "start": 46.626,
+      "end": 46.914
+    },
+    {
+      "clip": "10_cta",
+      "role": "cta_estate",
+      "word": "real",
+      "start": 46.914,
+      "end": 47.201
+    },
+    {
+      "clip": "10_cta",
+      "role": "cta_estate",
+      "word": "estate",
+      "start": 47.268,
+      "end": 47.677
+    },
+    {
+      "clip": "10_cta",
+      "role": "cta_estate",
+      "word": "business",
+      "start": 47.71,
+      "end": 48.13
+    },
+    {
+      "clip": "10_cta",
+      "role": "cta_estate",
+      "word": "mein",
+      "start": 48.13,
+      "end": 48.296
+    },
+    {
+      "clip": "10_cta",
+      "role": "cta_estate",
+      "word": "yeh",
+      "start": 48.296,
+      "end": 48.451
+    },
+    {
+      "clip": "10_cta",
+      "role": "cta_estate",
+      "word": "setup",
+      "start": 48.451,
+      "end": 48.827
+    },
+    {
+      "clip": "10_cta",
+      "role": "cta_estate",
+      "word": "chahiye",
+      "start": 48.86,
+      "end": 49.248
+    },
+    {
+      "clip": "10_cta",
+      "role": "cta_estate",
+      "word": "Comment",
+      "start": 50.016,
+      "end": 50.359
+    },
+    {
+      "clip": "10_cta",
+      "role": "cta_estate",
+      "word": "ESTATE",
+      "start": 50.437,
+      "end": 50.945
+    },
+    {
+      "clip": "10_cta",
+      "role": "cta_estate",
+      "word": "demo",
+      "start": 51.122,
+      "end": 51.476
+    },
+    {
+      "clip": "10_cta",
+      "role": "cta_estate",
+      "word": "DM",
+      "start": 51.476,
+      "end": 51.864
+    },
+    {
+      "clip": "10_cta",
+      "role": "cta_estate",
+      "word": "mein",
+      "start": 51.864,
+      "end": 52.019
+    },
+    {
+      "clip": "10_cta",
+      "role": "cta_estate",
+      "word": "aayega",
+      "start": 52.03,
+      "end": 52.406
+    }
+  ]
+}

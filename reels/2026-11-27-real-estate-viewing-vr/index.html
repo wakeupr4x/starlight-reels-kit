@@ -1,0 +1,1531 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Starlight Real Estate AI — Professional Viewing Experience & 360 VR Tour</title>
+    <script src="assets/js/gsap.min.js"></script>
+    <script src="assets/audio/captions_data.js"></script>
+    <style>
+      @font-face {
+        font-family: "Plus Jakarta Sans";
+        src: url("assets/fonts/jakarta-normal-500.woff2") format("woff2");
+        font-weight: 500;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Plus Jakarta Sans";
+        src: url("assets/fonts/jakarta-normal-600.woff2") format("woff2");
+        font-weight: 600;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Plus Jakarta Sans";
+        src: url("assets/fonts/jakarta-normal-700.woff2") format("woff2");
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Plus Jakarta Sans";
+        src: url("assets/fonts/jakarta-normal-800.woff2") format("woff2");
+        font-weight: 800;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Instrument Serif";
+        src: url("assets/fonts/instrument-serif-normal.woff2") format("woff2");
+        font-weight: 400;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Instrument Serif";
+        src: url("assets/fonts/instrument-serif-italic.woff2") format("woff2");
+        font-weight: 400;
+        font-style: italic;
+      }
+      @font-face {
+        font-family: "JetBrains Mono";
+        src: url("assets/fonts/mono-normal-500.woff2") format("woff2");
+        font-weight: 500;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "JetBrains Mono";
+        src: url("assets/fonts/mono-normal-700.woff2") format("woff2");
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "JetBrains Mono";
+        src: url("assets/fonts/mono-normal-800.woff2") format("woff2");
+        font-weight: 800;
+        font-style: normal;
+      }
+
+      :root {
+        --bg-obsidian: #090b1a;
+        --bg-navy: #161c3d;
+        --bg-daylight: #f8fafc;
+        --bg-paper: #f4efe6;
+        --wa-emerald: #047857;
+        --wa-mint: #dcf8c6;
+        --indigo: #4f46e5;
+        --sky: #38bdf8;
+        --crimson: #dc2626;
+        --gold: #f59e0b;
+        --ink: #0f172a;
+        --font-sans: "Plus Jakarta Sans", Arial, sans-serif;
+        --font-serif: "Instrument Serif", Georgia, serif;
+        --font-mono: "JetBrains Mono", Consolas, monospace;
+      }
+
+      *, *::before, *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html, body {
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--bg-obsidian);
+        font-family: var(--font-sans);
+        color: #ffffff;
+      }
+
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--bg-obsidian);
+      }
+
+      .clip {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+      }
+
+      /* Full-bleed film grain (12fps stepped) */
+      .film-grain {
+        position: absolute;
+        inset: 0;
+        z-index: 80;
+        pointer-events: none;
+        opacity: 0.06;
+        background-image:
+          radial-gradient(rgba(255, 255, 255, 0.7) 1px, transparent 0),
+          radial-gradient(rgba(0, 0, 0, 0.75) 1px, transparent 0);
+        background-size: 18px 18px, 25px 25px;
+      }
+
+      /* Global Reels Safe Grid: 864px symmetric (left: 108px, width: 864px, top: 270..1234px) */
+      .top-progress-track {
+        position: absolute;
+        top: 270px;
+        left: 108px;
+        width: 864px;
+        height: 5px;
+        border-radius: 999px;
+        background: rgba(148, 163, 184, 0.28);
+        z-index: 95;
+        overflow: hidden;
+      }
+      .top-progress-fill {
+        height: 100%;
+        width: 0%;
+        background: linear-gradient(90deg, var(--sky), var(--gold));
+      }
+
+      /* Top-Third Headline Pill (y: 292..438px) */
+      .top-headline-zone {
+        position: absolute;
+        top: 292px;
+        left: 108px;
+        width: 864px;
+        height: 146px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 95;
+      }
+      .top-headline-pill {
+        width: 864px;
+        padding: 20px 32px;
+        border-radius: 26px;
+        background: rgba(9, 12, 24, 0.86);
+        border: 1.5px solid rgba(255, 255, 255, 0.16);
+        box-shadow: 0 18px 42px rgba(0, 0, 0, 0.35);
+        text-align: center;
+        font-size: 46px;
+        font-weight: 800;
+        line-height: 1.18;
+        color: #f8fafc;
+      }
+      .serif-accent {
+        font-family: var(--font-serif);
+        font-style: italic;
+        font-weight: 400;
+        font-size: 58px;
+        color: #7dd3fc;
+        background: rgba(56, 189, 248, 0.18);
+        border: 1.5px solid rgba(56, 189, 248, 0.45);
+        padding: 2px 18px 4px;
+        border-radius: 14px;
+        display: inline-block;
+        line-height: 1.02;
+        vertical-align: baseline;
+      }
+      .serif-accent.crimson {
+        color: #fca5a5;
+        background: rgba(220, 38, 38, 0.24);
+        border-color: rgba(248, 113, 113, 0.55);
+      }
+      .serif-accent.gold {
+        color: #fde68a;
+        background: rgba(245, 158, 11, 0.20);
+        border-color: rgba(245, 158, 11, 0.50);
+      }
+
+      /* Primary Center Stage (y: 454..1044px, height 590px) */
+      .stage {
+        position: absolute;
+        top: 454px;
+        left: 108px;
+        width: 864px;
+        height: 590px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      /* Live Captions Pill (y: 1060..1154px) */
+      .captions-lane {
+        position: absolute;
+        top: 1060px;
+        left: 108px;
+        width: 864px;
+        height: 94px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 95;
+        pointer-events: none;
+      }
+      .caption-pill {
+        display: none;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        padding: 14px 30px;
+        border-radius: 18px;
+        background: rgba(9, 12, 24, 0.90);
+        border: 1.5px solid rgba(245, 158, 11, 0.45);
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.42);
+        max-width: 864px;
+      }
+      .cap-word {
+        font-family: var(--font-sans);
+        font-size: 38px;
+        font-weight: 800;
+        color: #e2e8f0;
+        white-space: nowrap;
+      }
+
+      /* Bottom Safe Anchor Row (y: 1168..1232px) */
+      .bottom-anchor {
+        position: absolute;
+        top: 1168px;
+        left: 108px;
+        width: 864px;
+        height: 64px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 95;
+      }
+      .brand-handle-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        height: 60px;
+        padding: 10px 22px;
+        border-radius: 999px;
+        background: rgba(9, 12, 24, 0.86);
+        border: 1.5px solid rgba(255, 255, 255, 0.18);
+        font-family: var(--font-mono);
+        font-size: 28px;
+        font-weight: 700;
+        color: #f8fafc;
+      }
+      .brand-mini-logo {
+        height: 32px;
+        width: auto;
+      }
+
+      /* ===========================
+         SCENE 1: WHATSAPP SPAM CHAOS
+         =========================== */
+      #scene-01 {
+        z-index: 10;
+        background: #0b1120;
+      }
+      .bg-photo-blur {
+        position: absolute;
+        inset: -30px;
+        background-size: cover;
+        background-position: center;
+        filter: blur(8px) brightness(0.45);
+        transform: scale(1.06);
+      }
+      .chaos-wa-window {
+        width: 864px;
+        height: 590px;
+        border-radius: 30px;
+        background: rgba(15, 23, 42, 0.94);
+        border: 2px solid rgba(248, 113, 113, 0.45);
+        padding: 26px 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        box-shadow: 0 28px 65px rgba(0, 0, 0, 0.55);
+      }
+      .wa-hdr {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-bottom: 14px;
+        border-bottom: 1.5px solid rgba(255, 255, 255, 0.12);
+      }
+      .wa-title {
+        font-size: 32px;
+        font-weight: 800;
+        color: #f8fafc;
+      }
+      .spam-badge {
+        padding: 8px 20px;
+        border-radius: 999px;
+        background: rgba(220, 38, 38, 0.25);
+        border: 2px solid #ef4444;
+        color: #fca5a5;
+        font-family: var(--font-mono);
+        font-size: 28px;
+        font-weight: 800;
+      }
+      .photo-bomb-row {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+        height: 158px;
+      }
+      .photo-thumb-card {
+        position: relative;
+        border-radius: 16px;
+        overflow: hidden;
+        border: 2px solid rgba(255, 255, 255, 0.22);
+      }
+      .photo-thumb-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .thumb-chip {
+        position: absolute;
+        bottom: 8px;
+        left: 8px;
+        padding: 4px 12px;
+        border-radius: 8px;
+        background: rgba(9, 12, 24, 0.88);
+        font-family: var(--font-mono);
+        font-size: 28px;
+        font-weight: 700;
+        color: #f8fafc;
+      }
+      .raw-wall-card {
+        background: rgba(30, 41, 59, 0.92);
+        border-radius: 20px;
+        border-left: 8px solid #ef4444;
+        padding: 20px 24px;
+        font-size: 29px;
+        font-weight: 600;
+        line-height: 1.38;
+        color: #cbd5e1;
+      }
+      .cold-verdict-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 16px 24px;
+        border-radius: 18px;
+        background: rgba(220, 38, 38, 0.20);
+        border: 2px solid rgba(248, 113, 113, 0.55);
+      }
+      .cold-verdict-txt {
+        font-size: 30px;
+        font-weight: 800;
+        color: #fecaca;
+      }
+
+      /* ===========================
+         SCENE 2: DAYLIGHT FROSTED CHATBOT + PRO VIEWING LINK
+         =========================== */
+      #scene-02 {
+        z-index: 20;
+        background: var(--bg-daylight);
+        color: var(--ink);
+        opacity: 0;
+        transform: scale(0.92);
+      }
+      .daylight-dots {
+        position: absolute;
+        inset: 0;
+        background-image: radial-gradient(rgba(15, 23, 42, 0.11) 1.5px, transparent 1.5px);
+        background-size: 32px 32px;
+      }
+      .frosted-chat-card {
+        width: 864px;
+        height: 590px;
+        border-radius: 30px;
+        background: rgba(255, 255, 255, 0.95);
+        border: 2px solid rgba(15, 23, 42, 0.14);
+        padding: 24px 28px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        box-shadow: 0 28px 65px rgba(15, 23, 42, 0.12);
+      }
+      .chat-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-bottom: 14px;
+        border-bottom: 2px solid #e2e8f0;
+      }
+      .chat-bot-name {
+        font-size: 32px;
+        font-weight: 800;
+        color: var(--ink);
+      }
+      .db-badge {
+        padding: 8px 20px;
+        border-radius: 999px;
+        background: var(--wa-emerald);
+        color: #ffffff;
+        font-family: var(--font-mono);
+        font-size: 28px;
+        font-weight: 800;
+      }
+      .buyer-msg-row {
+        align-self: flex-end;
+        max-width: 720px;
+        background: #0f172a;
+        color: #ffffff;
+        padding: 18px 26px;
+        border-radius: 22px 22px 6px 22px;
+        font-size: 30px;
+        font-weight: 700;
+      }
+      .link-preview-card {
+        width: 100%;
+        background: #f1f5f9;
+        border: 2.5px solid #cbd5e1;
+        border-radius: 24px;
+        padding: 18px 22px;
+        display: flex;
+        gap: 22px;
+        align-items: center;
+      }
+      .link-thumb {
+        width: 240px;
+        height: 230px;
+        border-radius: 18px;
+        object-fit: cover;
+        flex-shrink: 0;
+      }
+      .link-meta {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        flex: 1;
+      }
+      .link-domain {
+        font-family: var(--font-mono);
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--indigo);
+      }
+      .link-title {
+        font-size: 33px;
+        font-weight: 800;
+        color: var(--ink);
+        line-height: 1.15;
+      }
+      .link-specs {
+        font-size: 28px;
+        font-weight: 600;
+        color: #334155;
+      }
+      .open-link-btn {
+        position: relative;
+        margin-top: 6px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        background: var(--wa-emerald);
+        color: #ffffff;
+        padding: 14px 24px;
+        border-radius: 14px;
+        font-size: 29px;
+        font-weight: 800;
+        width: fit-content;
+      }
+
+      /* ===========================
+         SCENE 3: VIP SHOWROOM + 360 VR TOUR
+         =========================== */
+      #scene-03 {
+        z-index: 30;
+        background: #f4efe6;
+        color: var(--ink);
+        clip-path: inset(100% 0% 0% 0%);
+      }
+      .showroom-frame {
+        width: 864px;
+        height: 590px;
+        border-radius: 30px;
+        background: #ffffff;
+        border: 2.5px solid rgba(15, 23, 42, 0.16);
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        box-shadow: 0 28px 65px rgba(15, 23, 42, 0.16);
+      }
+      .showroom-tabs {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+        height: 68px;
+      }
+      .sr-tab {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 16px;
+        background: #f1f5f9;
+        border: 2px solid #cbd5e1;
+        font-size: 28px;
+        font-weight: 800;
+        color: #334155;
+        white-space: nowrap;
+        padding: 0 6px;
+      }
+      .sr-tab.active {
+        background: #0f172a;
+        border-color: #0f172a;
+        color: #ffffff;
+      }
+      .sr-viewport {
+        position: relative;
+        width: 100%;
+        flex: 1;
+        border-radius: 22px;
+        overflow: hidden;
+        background: #0f172a;
+      }
+      .sr-subpanel {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+      }
+
+      /* Real Vidyashree Floor Plan + 3D Building View panels (18.9..24.2s) */
+      #sr-plan-panel {
+        background: #ffffff;
+        overflow: hidden;
+      }
+      .sr-real-view {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        box-sizing: border-box;
+        object-fit: contain;
+        background: #ffffff;
+        padding: 6px;
+      }
+      #sr-img-3d {
+        opacity: 0;
+      }
+
+      /* Location Advantages Connectivity Hub (23.75..27.45s) */
+      #sr-loc-panel {
+        opacity: 0;
+        background: linear-gradient(155deg, #f8fafc 0%, #eff6ff 100%);
+        padding: 18px 22px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      .loc-hdr-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: relative;
+        z-index: 2;
+      }
+      .loc-title {
+        font-size: 30px;
+        font-weight: 800;
+        color: #0f172a;
+      }
+      .loc-badge {
+        background: #047857;
+        color: #ffffff;
+        font-family: var(--font-mono);
+        font-size: 28px;
+        font-weight: 700;
+        padding: 6px 16px;
+        border-radius: 999px;
+      }
+      .loc-grid-wrap {
+        position: relative;
+        flex: 1;
+        margin-top: 14px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 14px 20px;
+      }
+      .loc-svg-lines {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 1;
+      }
+      .loc-card {
+        position: relative;
+        z-index: 2;
+        background: rgba(255, 255, 255, 0.96);
+        border: 2px solid #cbd5e1;
+        border-radius: 18px;
+        padding: 14px 18px;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+      }
+      .loc-icon-box {
+        width: 54px;
+        height: 54px;
+        border-radius: 14px;
+        background: #eef2ff;
+        border: 1.5px solid #c7d2fe;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+      .loc-info {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        min-width: 0;
+      }
+      .loc-place {
+        font-size: 28px;
+        font-weight: 800;
+        color: #0f172a;
+        line-height: 1.1;
+        white-space: nowrap;
+      }
+      .loc-eta {
+        font-family: var(--font-mono);
+        font-size: 28px;
+        font-weight: 800;
+        color: #4f46e5;
+        line-height: 1.1;
+      }
+      .loc-center-hub {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 3;
+        background: #0f172a;
+        color: #ffffff;
+        border: 2.5px solid #38bdf8;
+        padding: 8px 18px;
+        border-radius: 999px;
+        font-family: var(--font-mono);
+        font-size: 28px;
+        font-weight: 800;
+        box-shadow: 0 8px 22px rgba(15, 23, 42, 0.25);
+        white-space: nowrap;
+      }
+
+      /* 360 VR Panoramic Walkthrough (24.2..29.35s) */
+      #sr-vr-panel {
+        opacity: 0;
+        background: #090b1a;
+      }
+      .vr-strip {
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 1480px;
+      }
+      .vr-strip img {
+        width: 1480px;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+      .vr-sphere-shade {
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(ellipse at center, transparent 48%, rgba(9, 11, 26, 0.62) 100%);
+        pointer-events: none;
+      }
+      .vr-evening-tint {
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(circle at 50% 40%, rgba(245, 158, 11, 0.28), rgba(15, 23, 42, 0.48));
+        opacity: 0;
+        pointer-events: none;
+      }
+      .vr-hud-top {
+        position: absolute;
+        top: 18px;
+        left: 20px;
+        right: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .vr-compass-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 8px 18px;
+        border-radius: 999px;
+        background: rgba(9, 12, 24, 0.86);
+        border: 1.5px solid rgba(56, 189, 248, 0.55);
+        font-family: var(--font-mono);
+        font-size: 28px;
+        font-weight: 800;
+        color: #f8fafc;
+      }
+      .vr-light-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 8px 18px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.92);
+        color: var(--ink);
+        font-size: 28px;
+        font-weight: 800;
+      }
+      .vr-light-btn.evening {
+        background: #f59e0b;
+        color: #0f172a;
+      }
+      .vr-reticle {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 72px;
+        height: 72px;
+        transform: translate(-50%, -50%);
+        pointer-events: none;
+      }
+      .vr-hotspot-bar {
+        position: absolute;
+        bottom: 18px;
+        left: 20px;
+        right: 20px;
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      .vr-pin-chip {
+        padding: 10px 18px;
+        border-radius: 999px;
+        background: rgba(9, 12, 24, 0.86);
+        border: 1.5px solid rgba(255, 255, 255, 0.25);
+        font-size: 28px;
+        font-weight: 700;
+        color: #f8fafc;
+      }
+
+      /* ===========================
+         SCENE 4: MIDNIGHT OBSIDIAN + KB Q&A + BOOKING LOCK
+         =========================== */
+      #scene-04 {
+        z-index: 40;
+        background: radial-gradient(circle at 50% 25%, #161c3d 0%, #090b1a 72%);
+        clip-path: circle(0% at 50% 48%);
+      }
+      .grid-navy {
+        position: absolute;
+        inset: 0;
+        background-image: radial-gradient(rgba(148, 163, 184, 0.14) 1.5px, transparent 1.5px);
+        background-size: 38px 38px;
+      }
+      .obsidian-card {
+        width: 864px;
+        height: 590px;
+        border-radius: 30px;
+        background: rgba(17, 24, 48, 0.92);
+        border: 1.5px solid rgba(56, 189, 248, 0.35);
+        padding: 26px 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        box-shadow: 0 28px 65px rgba(0, 0, 0, 0.55);
+      }
+      .kb-bubble-q {
+        background: rgba(30, 41, 59, 0.95);
+        border: 1.5px solid rgba(255, 255, 255, 0.2);
+        border-radius: 20px;
+        padding: 16px 24px;
+        font-size: 29px;
+        font-weight: 700;
+        color: #e2e8f0;
+      }
+      .kb-beam-svg {
+        width: 100%;
+        height: 52px;
+      }
+      .kb-answer-card {
+        background: rgba(4, 120, 87, 0.22);
+        border: 2px solid #10b981;
+        border-radius: 20px;
+        padding: 16px 24px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .kb-ans-txt {
+        font-size: 29px;
+        font-weight: 800;
+        color: #a7f3d0;
+      }
+      .kb-badge {
+        font-family: var(--font-mono);
+        font-size: 28px;
+        font-weight: 800;
+        color: #34d399;
+        white-space: nowrap;
+        flex-shrink: 0;
+        margin-left: 14px;
+      }
+      .visit-booking-card {
+        background: rgba(15, 23, 42, 0.96);
+        border: 2px solid rgba(56, 189, 248, 0.5);
+        border-radius: 22px;
+        padding: 20px 26px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .visit-slot-txt {
+        font-size: 31px;
+        font-weight: 800;
+        color: #ffffff;
+      }
+      .visit-sub-txt {
+        font-family: var(--font-mono);
+        font-size: 28px;
+        font-weight: 700;
+        color: #7dd3fc;
+        margin-top: 6px;
+      }
+      .book-btn {
+        background: #38bdf8;
+        color: #090b1a;
+        padding: 14px 26px;
+        border-radius: 14px;
+        font-size: 28px;
+        font-weight: 800;
+      }
+      .book-btn.confirmed {
+        background: #10b981;
+        color: #ffffff;
+      }
+
+      /* ===========================
+         SCENE 5: GOLDEN BALCONY CTA
+         =========================== */
+      #scene-05 {
+        z-index: 50;
+        background: #090b1a;
+        clip-path: inset(100% 0% 0% 0%);
+      }
+      .s5-bg-photo {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+        object-fit: cover;
+      }
+      .s5-scrim {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(180deg, rgba(9, 12, 24, 0.72) 0%, rgba(9, 12, 24, 0.35) 55%, rgba(9, 12, 24, 0.85) 100%);
+      }
+      .s5-stack {
+        width: 864px;
+        height: 590px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      .s5-brand-banner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background: rgba(9, 12, 24, 0.86);
+        border: 1.5px solid rgba(255, 255, 255, 0.22);
+        border-radius: 24px;
+        padding: 18px 28px;
+      }
+      .s5-logo-img {
+        height: 48px;
+        width: auto;
+      }
+      .s5-tag {
+        font-family: var(--font-mono);
+        font-size: 28px;
+        font-weight: 800;
+        color: #fde68a;
+      }
+      .s5-metrics-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+      }
+      .metric-tile {
+        background: rgba(9, 12, 24, 0.88);
+        border: 1.5px solid rgba(56, 189, 248, 0.45);
+        border-radius: 24px;
+        padding: 24px 26px;
+      }
+      .metric-val {
+        font-family: var(--font-mono);
+        font-size: 58px;
+        font-weight: 800;
+        color: #38bdf8;
+        line-height: 1.05;
+      }
+      .metric-lbl {
+        font-size: 29px;
+        font-weight: 700;
+        color: #f8fafc;
+        margin-top: 8px;
+      }
+      .cta-frosted-bar {
+        background: rgba(9, 12, 24, 0.92);
+        border: 2px solid rgba(56, 189, 248, 0.55);
+        border-radius: 28px;
+        padding: 24px 30px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+      .comment-pill-row {
+        background: #0f172a;
+        border: 1.5px solid rgba(255, 255, 255, 0.24);
+        border-radius: 999px;
+        padding: 14px 18px 14px 28px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .comment-prompt-txt {
+        font-size: 31px;
+        font-weight: 700;
+        color: #e2e8f0;
+      }
+      .typed-kw {
+        font-family: var(--font-mono);
+        font-size: 36px;
+        font-weight: 800;
+        color: #38bdf8;
+        margin-left: 12px;
+      }
+      .send-circle-btn {
+        background: #38bdf8;
+        color: #090b1a;
+        font-family: var(--font-mono);
+        font-size: 28px;
+        font-weight: 800;
+        padding: 12px 26px;
+        border-radius: 999px;
+      }
+      .dm-delivered-row {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        background: rgba(4, 120, 87, 0.92);
+        border: 2px solid #34d399;
+        border-radius: 16px;
+        padding: 14px 22px;
+        font-size: 29px;
+        font-weight: 800;
+        color: #ecfdf5;
+        opacity: 0;
+        transform: translateY(14px);
+      }
+
+      /* Floating Vector Cursor Pointer */
+      .vector-cursor {
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 96;
+        pointer-events: none;
+        opacity: 0;
+        filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.45));
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="root" data-width="1080" data-height="1920" data-start="0" data-duration="53.44">
+      <audio id="master_audio" src="assets/audio/master.wav" data-start="0" data-duration="53.44"></audio>
+
+      <div class="film-grain" id="film-grain" data-layout-ignore></div>
+
+      <!-- Global Safe Top Progress + Word-Illuminated Narrative Headline -->
+      <div class="top-progress-track"><div class="top-progress-fill" id="top-fill"></div></div>
+      <div class="top-headline-zone">
+        <div class="top-headline-pill" id="top-headline">
+          WhatsApp Pe <span class="serif-accent crimson">Raw Photos</span> Bhejna Band Karo
+        </div>
+      </div>
+
+      <!-- SCENE 1: WHATSAPP CHAOS CONTRAST -->
+      <div class="clip" id="scene-01" data-start="0" data-duration="9.20" data-layout-allow-overlap>
+        <div class="bg-photo-blur" style="background-image: url('assets/images/star_one_tower.jpg')" data-layout-ignore></div>
+        <div class="stage">
+          <div class="chaos-wa-window">
+            <div class="wa-hdr">
+              <div class="wa-title">Buyer Chat · 3BHK Inquiry</div>
+              <div class="spam-badge">20+ RAW FILES</div>
+            </div>
+            <div class="photo-bomb-row">
+              <div class="photo-thumb-card" id="bomb-1">
+                <img src="assets/images/star_one_tower.jpg" alt="Photo 1" />
+                <div class="thumb-chip">IMG_12.jpg</div>
+              </div>
+              <div class="photo-thumb-card" id="bomb-2">
+                <img src="assets/images/metropolis.jpg" alt="Photo 2" />
+                <div class="thumb-chip">IMG_13.jpg</div>
+              </div>
+              <div class="photo-thumb-card" id="bomb-3">
+                <img src="assets/images/lagoon.jpg" alt="Photo 3" />
+                <div class="thumb-chip">PDF_18MB</div>
+              </div>
+            </div>
+            <div class="raw-wall-card">
+              Property: 3BHK Star One... Area: 1650 sqft... Price: 78L onwards... Amenities: Club, Pool, Garden... Contact broker for timing...
+            </div>
+            <div class="cold-verdict-bar">
+              <div class="cold-verdict-txt">Scroll Thakawat → Lead Gone Cold</div>
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#FCA5A5" stroke-width="2.5" stroke-linecap="round">
+                <circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SCENE 2: DAYLIGHT FROSTED CHATBOT -> PRO VIEWING LINK -->
+      <div class="clip" id="scene-02" data-start="8.60" data-duration="10.90" data-layout-allow-overlap>
+        <div class="daylight-dots" data-layout-ignore></div>
+        <div class="stage">
+          <div class="frosted-chat-card">
+            <div class="chat-top">
+              <div class="chat-bot-name">Ask Star · Starlight Real Estate AI</div>
+              <div class="db-badge">DB MATCH · 1.8s</div>
+            </div>
+            <div class="buyer-msg-row" id="s2-user-msg">
+              "80L budget mein 3BHK flat options dikhao"
+            </div>
+            <div class="link-preview-card" id="s2-pro-card">
+              <img class="link-thumb" src="assets/images/star_one_tower.jpg" alt="Star One" />
+              <div class="link-meta">
+                <div class="link-domain">viewing.starlight-india.com</div>
+                <div class="link-title">Star One · VIP Property Showroom</div>
+                <div class="link-specs">Floor Plan · 3D Building · 360° VR Tour</div>
+                <div class="open-link-btn" id="s2-open-btn">
+                  <span>Open Viewing Experience</span>
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SCENE 3: INTERACTIVE SHOWROOM + LOCATION ADVANTAGES + 360 VR WALKTHROUGH -->
+      <div class="clip" id="scene-03" data-start="18.90" data-duration="13.70" data-layout-allow-overlap>
+        <div class="daylight-dots" data-layout-ignore></div>
+        <div class="stage">
+          <div class="showroom-frame">
+            <div class="showroom-tabs">
+              <div class="sr-tab active" id="tab-plan">Floor Plan</div>
+              <div class="sr-tab" id="tab-3d">3D View</div>
+              <div class="sr-tab" id="tab-loc">Location</div>
+              <div class="sr-tab" id="tab-vr">360° VR</div>
+            </div>
+            <div class="sr-viewport">
+              <!-- Part A: Actual Floor Plan & 3D Building View from Vidyashree Showroom (18.9..23.75s) -->
+              <div class="sr-subpanel" id="sr-plan-panel">
+                <img class="sr-real-view" id="sr-img-plan" src="assets/images/vidyashree_floor_plan.png" alt="Star One Floor Plan" />
+                <img class="sr-real-view" id="sr-img-3d" src="assets/images/vidyashree_3d_view.png" alt="Star One 3D Building View" />
+              </div>
+
+              <!-- Part B: Prime Location Advantages & Proximity Hub (23.75..27.45s) -->
+              <div class="sr-subpanel" id="sr-loc-panel">
+                <div class="loc-hdr-row">
+                  <div class="loc-title">Location Advantages</div>
+                  <div class="loc-badge">PRIME CONNECTIVITY</div>
+                </div>
+                <div class="loc-grid-wrap">
+                  <svg class="loc-svg-lines" viewBox="0 0 772 280" fill="none" data-layout-ignore>
+                    <path class="loc-route-path" d="M 386 140 L 180 65" stroke="#4F46E5" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="280" stroke-dashoffset="280" />
+                    <path class="loc-route-path" d="M 386 140 L 592 65" stroke="#0284C7" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="280" stroke-dashoffset="280" />
+                    <path class="loc-route-path" d="M 386 140 L 180 215" stroke="#047857" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="280" stroke-dashoffset="280" />
+                    <path class="loc-route-path" d="M 386 140 L 592 215" stroke="#4F46E5" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="280" stroke-dashoffset="280" />
+                  </svg>
+                  <div class="loc-center-hub" data-layout-ignore>Star One</div>
+                  <div class="loc-card" id="loc-c1">
+                    <div class="loc-icon-box">
+                      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#4F46E5" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/>
+                      </svg>
+                    </div>
+                    <div class="loc-info">
+                      <div class="loc-place">Airport</div>
+                      <div class="loc-eta">18 min drive</div>
+                    </div>
+                  </div>
+                  <div class="loc-card" id="loc-c2">
+                    <div class="loc-icon-box">
+                      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0284C7" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="4" y="3" width="16" height="16" rx="3"/><path d="M4 11h16"/><path d="M12 3v8"/><path d="m8 19-2 3"/><path d="m18 22-2-3"/><circle cx="8" cy="15" r="1"/><circle cx="16" cy="15" r="1"/>
+                      </svg>
+                    </div>
+                    <div class="loc-info">
+                      <div class="loc-place">Metro Station</div>
+                      <div class="loc-eta">5 min walk</div>
+                    </div>
+                  </div>
+                  <div class="loc-card" id="loc-c3">
+                    <div class="loc-icon-box" style="background: #ecfdf5; border-color: #a7f3d0;">
+                      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 6v12"/><path d="M6 12h12"/><rect x="3" y="3" width="18" height="18" rx="4"/>
+                      </svg>
+                    </div>
+                    <div class="loc-info">
+                      <div class="loc-place">City Hospital</div>
+                      <div class="loc-eta" style="color: #047857;">6 min away</div>
+                    </div>
+                  </div>
+                  <div class="loc-card" id="loc-c4">
+                    <div class="loc-icon-box">
+                      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#4F46E5" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01"/><path d="M9 13v.01"/><path d="M9 17v.01"/>
+                      </svg>
+                    </div>
+                    <div class="loc-info">
+                      <div class="loc-place">Tech Park · Mall</div>
+                      <div class="loc-eta">8 min away</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Part B: True Inside-Property 360° VR Interior Panorama (24.2..29.35s) -->
+              <div class="sr-subpanel" id="sr-vr-panel">
+                <div class="vr-strip" id="vr-pan-strip" data-layout-allow-overflow>
+                  <img src="assets/images/vr_living_panorama.jpg" alt="Luxury 3BHK VR Panorama" />
+                </div>
+                <div class="vr-sphere-shade" data-layout-ignore></div>
+                <div class="vr-evening-tint" id="vr-evening-tint" data-layout-ignore></div>
+                <div class="vr-hud-top">
+                  <div class="vr-compass-pill">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.5">
+                      <circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18"/>
+                    </svg>
+                    <span id="vr-deg-readout">VR 360° · 012°</span>
+                  </div>
+                  <div class="vr-light-btn" id="vr-light-btn">Evening Mode</div>
+                </div>
+                <svg class="vr-reticle" viewBox="0 0 64 64" fill="none" data-layout-ignore>
+                  <circle cx="32" cy="32" r="24" stroke="rgba(255,255,255,0.75)" stroke-width="2" stroke-dasharray="6 6" />
+                  <circle cx="32" cy="32" r="5" fill="#38BDF8" />
+                </svg>
+                <div class="vr-hotspot-bar">
+                  <div class="vr-pin-chip">Skyline Balcony</div>
+                  <div class="vr-pin-chip">Living Lounge</div>
+                  <div class="vr-pin-chip">Island Kitchen</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SCENE 4: MIDNIGHT OBSIDIAN + KB Q&A + VISIT BOOKING -->
+      <div class="clip" id="scene-04" data-start="32.45" data-duration="10.65" data-layout-allow-overlap>
+        <div class="grid-navy" data-layout-ignore></div>
+        <div class="stage">
+          <div class="obsidian-card">
+            <div class="wa-hdr" style="border-bottom-color: rgba(255,255,255,0.12);">
+              <div class="wa-title">Smart Buyer Memory · Zero Flow Loss</div>
+              <div class="db-badge" style="background: rgba(56,189,248,0.22); color: #7DD3FC; border: 1.5px solid #38BDF8;">CURVEBALL GUARD</div>
+            </div>
+
+            <div class="kb-bubble-q" id="s4-q-pill">
+              Buyer Side-Question: "Possession kab milega aur cab pickup?"
+            </div>
+
+            <svg class="kb-beam-svg" viewBox="0 0 800 52" fill="none">
+              <path id="s4-beam-path" d="M 40 26 L 760 26" stroke="#38BDF8" stroke-width="5" stroke-linecap="round" stroke-dasharray="720" stroke-dashoffset="720" />
+            </svg>
+
+            <div class="kb-answer-card" id="s4-kb-ans">
+              <div class="kb-ans-txt">Dec 2026 Possession · Free VIP Cab Pickup</div>
+              <div class="kb-badge">FROM KB ✓</div>
+            </div>
+
+            <div class="visit-booking-card">
+              <div>
+                <div class="visit-slot-txt">Site Visit · Saturday 11:00 AM</div>
+                <div class="visit-sub-txt" id="s4-ticket-txt">Ready to confirm slot...</div>
+              </div>
+              <div class="book-btn" id="s4-book-btn">Book Visit</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SCENE 5: GOLDEN HOUR TERRACE + COMMENT ESTATE CTA -->
+      <div class="clip" id="scene-05" data-start="42.47" data-duration="10.97" data-layout-allow-overlap>
+        <img class="s5-bg-photo" id="s5-bg-img" src="assets/images/sunlit_balcony_cta.jpg" alt="Sunlit Luxury Balcony" />
+        <div class="s5-scrim" data-layout-ignore></div>
+        <div class="stage">
+          <div class="s5-stack">
+            <div class="s5-brand-banner">
+              <img class="s5-logo-img" src="assets/images/logo-white.png" alt="Starlight Tech Services" />
+              <div class="s5-tag">3-IN-1 SITE VISITS</div>
+            </div>
+
+            <div class="s5-metrics-grid">
+              <div class="metric-tile">
+                <div class="metric-val">2 sec</div>
+                <div class="metric-lbl">Pro Viewing Link Sent</div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-val">360° VR</div>
+                <div class="metric-lbl">Confirmed Visits On Auto</div>
+              </div>
+            </div>
+
+            <div class="cta-frosted-bar">
+              <div class="comment-pill-row">
+                <div class="comment-prompt-txt">
+                  Comment:<span class="typed-kw" id="s5-typed"></span>
+                </div>
+                <div class="send-circle-btn" id="s5-send-btn">SEND DM</div>
+              </div>
+              <div class="dm-delivered-row" id="s5-dm-row">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ECFDF5" stroke-width="2.5" stroke-linecap="round">
+                  <path d="M20 6 9 17l-5-5"/>
+                </svg>
+                <span>DM Sent! Chatbot + 360° Viewing Demo Delivered</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Word-Synced Hinglish Captions -->
+      <div class="captions-lane">
+        <div class="caption-pill" id="caption-pill" data-layout-allow-overlap></div>
+      </div>
+
+      <!-- Bottom Safe Anchor Bar -->
+      <div class="bottom-anchor">
+        <div class="brand-handle-pill">
+          <img class="brand-mini-logo" src="assets/images/logo-mark.png" alt="Starlight Mark" />
+          <span>@starlighttech.in</span>
+        </div>
+      </div>
+
+      <!-- Animated Vector Pointer Cursor -->
+      <svg class="vector-cursor" id="cursor-svg" width="46" height="46" viewBox="0 0 24 24" fill="#FFFFFF" stroke="#090B1A" stroke-width="1.8" data-layout-ignore>
+        <path d="M4 3l7.2 17 2.6-6.2L20 11 4 3z" />
+      </svg>
+    </div>
+
+    <script>
+      (function () {
+        const TOTAL = 53.44;
+        const topFill = document.getElementById("top-fill");
+        const topHeadline = document.getElementById("top-headline");
+        const filmGrain = document.getElementById("film-grain");
+        const captionPill = document.getElementById("caption-pill");
+
+        const scene02 = document.getElementById("scene-02");
+        const scene03 = document.getElementById("scene-03");
+        const scene04 = document.getElementById("scene-04");
+        const scene05 = document.getElementById("scene-05");
+
+        const tabPlan = document.getElementById("tab-plan");
+        const tab3d = document.getElementById("tab-3d");
+        const tabLoc = document.getElementById("tab-loc");
+        const tabVr = document.getElementById("tab-vr");
+        const srPlanPanel = document.getElementById("sr-plan-panel");
+        const srLocPanel = document.getElementById("sr-loc-panel");
+        const locPaths = Array.from(document.querySelectorAll(".loc-route-path"));
+        const locCards = ["loc-c1", "loc-c2", "loc-c3", "loc-c4"].map(id => document.getElementById(id));
+        const srImgPlan = document.getElementById("sr-img-plan");
+        const srImg3d = document.getElementById("sr-img-3d");
+        const srVrPanel = document.getElementById("sr-vr-panel");
+        const vrPanStrip = document.getElementById("vr-pan-strip");
+        const vrDegReadout = document.getElementById("vr-deg-readout");
+        const vrLightBtn = document.getElementById("vr-light-btn");
+        const vrEveningTint = document.getElementById("vr-evening-tint");
+
+        const s4BeamPath = document.getElementById("s4-beam-path");
+        const s4BookBtn = document.getElementById("s4-book-btn");
+        const s4TicketTxt = document.getElementById("s4-ticket-txt");
+        const s5Typed = document.getElementById("s5-typed");
+        const cursorSvg = document.getElementById("cursor-svg");
+
+        const tl = gsap.timeline({ paused: true });
+
+        // Scene 1 staggers
+        tl.fromTo("#bomb-1", { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "steps(3)" }, 0.55);
+        tl.fromTo("#bomb-2", { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "steps(3)" }, 0.95);
+        tl.fromTo("#bomb-3", { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "steps(3)" }, 1.35);
+
+        // Scene 2 Frosted AI Chatbot
+        tl.fromTo("#scene-02", { opacity: 0, scale: 0.92 }, { opacity: 1, scale: 1, duration: 0.45, ease: "power3.out" }, 8.60);
+        tl.fromTo("#s2-user-msg", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 8.95);
+        tl.fromTo("#s2-pro-card", { y: 28, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "back.out(1.4)" }, 14.90);
+
+        // Cursor clicks "Open Viewing Experience"
+        tl.set("#cursor-svg", { opacity: 1, x: 680, y: 1020 }, 17.60);
+        tl.to("#cursor-svg", { x: 530, y: 895, duration: 0.55, ease: "power3.out" }, 17.65);
+        tl.to("#s2-open-btn", { scale: 0.93, duration: 0.08 }, 18.45);
+        tl.to("#s2-open-btn", { scale: 1.0, duration: 0.14 }, 18.55);
+        tl.set("#cursor-svg", { opacity: 0 }, 19.00);
+
+        // Scene 4 QA & Visit lock
+        tl.fromTo("#s4-q-pill", { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35 }, 33.05);
+        tl.fromTo("#s4-kb-ans", { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35 }, 34.60);
+
+        // Cursor clicks "Book Visit"
+        tl.set("#cursor-svg", { opacity: 1, x: 820, y: 1020 }, 39.47);
+        tl.to("#cursor-svg", { x: 785, y: 960, duration: 0.50, ease: "power3.out" }, 39.52);
+        tl.to("#s4-book-btn", { scale: 0.92, duration: 0.08 }, 40.29);
+        tl.to("#s4-book-btn", { scale: 1.0, duration: 0.14 }, 40.39);
+        tl.set("#cursor-svg", { opacity: 0 }, 40.92);
+
+        // Scene 5 Sky zoom + DM confirm
+        tl.fromTo("#s5-bg-img", { scale: 1.0 }, { scale: 1.07, duration: 10.97, ease: "none" }, 42.47);
+        tl.to("#s5-send-btn", { scale: 0.92, duration: 0.08 }, 51.02);
+        tl.to("#s5-send-btn", { scale: 1.0, duration: 0.14, ease: "back.out(2)" }, 51.12);
+        tl.to("#s5-dm-row", { opacity: 1, y: 0, duration: 0.38, ease: "back.out(1.6)" }, 51.47);
+
+        const captions = window.__CAPTIONS || [];
+        let lastHeadlineKey = "";
+
+        function updateAtTime(t) {
+          topFill.style.width = ((t / TOTAL) * 100).toFixed(2) + "%";
+
+          // Top narrative headline switch cleanly
+          let hKey = "s1";
+          if (t < 8.60) {
+            hKey = "s1";
+          } else if (t < 18.90) {
+            hKey = "s2";
+          } else if (t < 23.75) {
+            hKey = "s3a";
+          } else if (t < 27.45) {
+            hKey = "s3loc";
+          } else if (t < 32.45) {
+            hKey = "s3b";
+          } else if (t < 42.47) {
+            hKey = "s4";
+          } else {
+            hKey = "s5";
+          }
+
+          if (hKey !== lastHeadlineKey) {
+            lastHeadlineKey = hKey;
+            if (hKey === "s1") {
+              topHeadline.innerHTML = 'WhatsApp Pe <span class="serif-accent crimson">Raw Photos</span> Bhejna Band Karo';
+            } else if (hKey === "s2") {
+              topHeadline.innerHTML = 'AI Bhejta Hai <span class="serif-accent">Viewing Link</span>';
+            } else if (hKey === "s3a") {
+              topHeadline.innerHTML = 'Floor Plan Aur <span class="serif-accent">3D Tower View</span>';
+            } else if (hKey === "s3loc") {
+              topHeadline.innerHTML = 'Prime <span class="serif-accent">Location Advantages</span>';
+            } else if (hKey === "s3b") {
+              topHeadline.innerHTML = 'Ghar Ka Poora <span class="serif-accent gold">360° VR Tour</span>';
+            } else if (hKey === "s4") {
+              topHeadline.innerHTML = 'Mid-Chat Jawab · <span class="serif-accent">Visit Lock</span>';
+            } else {
+              topHeadline.innerHTML = 'No Raw Photos. <span class="serif-accent gold">Direct Visits.</span>';
+            }
+          }
+
+          // Quantized 12fps film grain
+          const gStep = Math.floor(t * 12);
+          filmGrain.style.backgroundPosition = `${(gStep * 19) % 36}px ${(gStep * 31) % 36}px, ${(gStep * 11) % 25}px ${(gStep * 23) % 25}px`;
+
+          // Scene 3 upward glass wipe
+          if (t < 18.90) {
+            scene03.style.clipPath = "inset(100% 0% 0% 0%)";
+          } else if (t <= 19.65) {
+            const p = (t - 18.90) / 0.75;
+            const eased = 1 - Math.pow(1 - p, 3);
+            scene03.style.clipPath = `inset(${((1 - eased) * 100).toFixed(2)}% 0% 0% 0%)`;
+          } else {
+            scene03.style.clipPath = "inset(0% 0% 0% 0%)";
+          }
+
+          // Scene 3 Showroom Tabs (Floor Plan -> 3D View -> Location -> 360 VR)
+          const in3D = t >= 21.85 && t < 23.75;
+          const inLoc = t >= 23.75 && t < 27.45;
+          const inVR = t >= 27.45;
+          tabPlan.classList.toggle("active", !in3D && !inLoc && !inVR);
+          tab3d.classList.toggle("active", in3D);
+          tabLoc.classList.toggle("active", inLoc);
+          tabVr.classList.toggle("active", inVR);
+
+          srPlanPanel.style.opacity = (!inLoc && !inVR) ? "1" : "0";
+          srLocPanel.style.opacity = inLoc ? "1" : "0";
+          srVrPanel.style.opacity = inVR ? "1" : "0";
+
+          if (!inLoc && !inVR) {
+            const cf = Math.max(0, Math.min(1, (t - 21.85) / 0.25));
+            srImgPlan.style.opacity = (1 - cf).toFixed(3);
+            srImg3d.style.opacity = cf.toFixed(3);
+          }
+
+          if (inLoc) {
+            const lp = Math.max(0, Math.min(1, (t - 23.85) / 1.40));
+            const dash = Math.round(280 * (1 - lp));
+            locPaths.forEach(p => p.setAttribute("stroke-dashoffset", String(dash)));
+            const cardStarts = [23.80, 24.35, 24.90, 25.45];
+            locCards.forEach((el, idx) => {
+              const cp = Math.max(0, Math.min(1, (t - cardStarts[idx]) / 0.30));
+              el.style.opacity = cp.toFixed(3);
+              el.style.transform = `translateY(${((1 - cp) * 12).toFixed(1)}px)`;
+            });
+          }
+
+          if (inVR) {
+            const vrP = Math.max(0, Math.min(1, (t - 27.45) / 4.90));
+            const panX = -(vrP * 656);
+            vrPanStrip.style.transform = `translateX(${panX.toFixed(1)}px)`;
+            const deg = Math.round(vrP * 240);
+            vrDegReadout.textContent = `VR 360° · ${String(deg).padStart(3, "0")}°`;
+            const isEvening = t >= 30.43;
+            vrEveningTint.style.opacity = isEvening ? "1" : "0";
+            vrLightBtn.classList.toggle("evening", isEvening);
+            vrLightBtn.textContent = isEvening ? "Evening Active" : "Evening Mode";
+          }
+
+          // Scene 4 circular midnight portal bloom
+          if (t < 32.45) {
+            scene04.style.clipPath = "circle(0% at 50% 48%)";
+          } else if (t <= 33.15) {
+            const p = (t - 32.45) / 0.70;
+            const eased = 1 - Math.pow(1 - p, 3);
+            scene04.style.clipPath = `circle(${(eased * 120).toFixed(2)}% at 50% 48%)`;
+          } else {
+            scene04.style.clipPath = "circle(120% at 50% 48%)";
+          }
+
+          // Scene 4 SVG Beam & Visit Confirmation
+          const beamP = Math.max(0, Math.min(1, (t - 33.90) / 0.85));
+          s4BeamPath.setAttribute("stroke-dashoffset", String(Math.round(720 * (1 - beamP))));
+
+          const isBooked = t >= 40.62;
+          s4BookBtn.classList.toggle("confirmed", isBooked);
+          s4BookBtn.textContent = isBooked ? "Confirmed ✓" : "Book Visit";
+          s4TicketTxt.textContent = isBooked ? "Ticket SV-2711-8421 · VIP Cab Set ✓" : "Ready to confirm slot...";
+
+          // Scene 5 upward clarity wipe
+          if (t < 42.47) {
+            scene05.style.clipPath = "inset(100% 0% 0% 0%)";
+          } else if (t <= 43.17) {
+            const p = (t - 42.47) / 0.70;
+            const eased = 1 - Math.pow(1 - p, 3);
+            scene05.style.clipPath = `inset(${((1 - eased) * 100).toFixed(2)}% 0% 0% 0%)`;
+          } else {
+            scene05.style.clipPath = "inset(0% 0% 0% 0%)";
+          }
+
+          // Scene 5 Keyword typing "ESTATE"
+          const kw = "ESTATE";
+          const blink = Math.floor(t * 2) % 2 === 0;
+          if (t < 50.12) {
+            s5Typed.textContent = blink ? "|" : "";
+          } else if (t < 50.82) {
+            const chars = Math.min(kw.length, Math.floor(((t - 50.12) / 0.65) * kw.length) + 1);
+            s5Typed.textContent = kw.slice(0, chars) + "|";
+          } else {
+            s5Typed.textContent = kw;
+          }
+
+          // Word-Synced Captions
+          const activeCap = captions.find(c => t >= c.start && t <= c.end);
+          if (!activeCap) {
+            captionPill.style.display = "none";
+          } else {
+            captionPill.style.display = "inline-flex";
+            const html = activeCap.words
+              .map(w => {
+                const isOn = t >= w.s && t <= w.e + 0.08;
+                return `<span class="cap-word" style="color:${isOn ? "#F59E0B" : "#F1F5F9"}">${w.t}</span>`;
+              })
+              .join("");
+            if (captionPill.dataset.last !== html) {
+              captionPill.innerHTML = html;
+              captionPill.dataset.last = html;
+            }
+          }
+        }
+
+        const clock = { t: 0 };
+        tl.to(clock, { t: TOTAL, duration: TOTAL, ease: "none", onUpdate: () => updateAtTime(clock.t) }, 0);
+        window.__timelines = window.__timelines || {};
+        window.__timelines["root"] = tl;
+        updateAtTime(0);
+      })();
+    </script>
+  </body>
+</html>

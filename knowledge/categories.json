@@ -1,0 +1,91 @@
+{
+  "$schema": "starlight-reel-categories-v1",
+  "description": "Central plug-and-play routing registry for Starlight's 3 reel categories. When your video editor creates a dedicated skill for a category, add its skill path under visualSkills and defaultVoice/theme without changing any application code.",
+  "dedupRegistry": "knowledge/used-ideas.md",
+  "workflowModes": {
+    "ideationPrompt": "Reads knowledge/used-ideas.md + category knowledge + runs research skill -> outputs 3-5 fresh ranked reel ideas (never repeating recorded used ideas).",
+    "productionPrompt": "After user picks an idea (e.g. 'make a reel using idea 2'), records the chosen idea in knowledge/used-ideas.md and loads ONLY that category's knowledgeFiles + visualSkills + audioSkills to render."
+  },
+  "categories": {
+    "products": {
+      "label": "Starlight Products & Features",
+      "description": "Reels showcasing any Starlight product (currently 4 chatbots) or a specific platform capability (e.g., Workflow Studio, Curveball Guardian, Bill OCR, Website RAG, WhatsApp Sandbox).",
+      "knowledgeFiles": [
+        "knowledge/used-ideas.md",
+        "knowledge/products/_index.md",
+        "knowledge/products/bap-platform-core.md",
+        "knowledge/products/*.md"
+      ],
+      "researchSkills": [
+        ".agents/skills/07-strategy-and-ideation/starlight-viral-research/SKILL.md"
+      ],
+      "visualSkills": [
+        ".agents/skills/08-clients-and-brands/starlight-hybrid-visual/SKILL.md",
+        ".agents/skills/08-clients-and-brands/starlight-tech-services/SKILL.md",
+        ".agents/skills/08-clients-and-brands/starlight-doc-style/SKILL.md",
+        ".agents/skills/02-short-form-reels/video-editing-visual-language/SKILL.md"
+      ],
+      "engineSkills": [
+        ".agents/skills/03-motion-and-code/hyperframes/SKILL.md"
+      ],
+      "visualTheme": {
+        "style": "hybrid-pov-frosted-obsidian-or-tactile-doc",
+        "palette": ["#F8FAFC", "#090B1A", "#047857", "#4F46E5", "#38BDF8", "#F59E0B"],
+        "editorCustomSkillSlot": ".agents/skills/08-clients-and-brands/starlight-hybrid-visual/SKILL.md"
+      },
+      "ctaRule": "Comment product keyword (ESTATE / DOCTOR / STOCK / STAFF / DEMO) -> DM interactive demo link"
+    },
+    "starlight": {
+      "label": "About Starlight Company",
+      "description": "Authority & ecosystem reels introducing Starlight Tech Services Pvt Ltd, connected digital architecture, 15 ready systems across 6 industries, and quick business tech fixes (modeled after Starlight_1, Starlight_2, Starlight_3).",
+      "knowledgeFiles": [
+        "knowledge/used-ideas.md",
+        "knowledge/company/starlight-profile.md",
+        "knowledge/company/starlight-reels-blueprint.md"
+      ],
+      "researchSkills": [
+        ".agents/skills/07-strategy-and-ideation/starlight-viral-research/SKILL.md",
+        ".agents/skills/07-strategy-and-ideation/generate-fresh-ideas/SKILL.md"
+      ],
+      "visualSkills": [
+        ".agents/skills/02-short-form-reels/saas-explainer-motion/SKILL.md",
+        ".agents/skills/02-short-form-reels/video-editing-visual-language/SKILL.md"
+      ],
+      "engineSkills": [
+        ".agents/skills/03-motion-and-code/hyperframes/SKILL.md"
+      ],
+      "visualTheme": {
+        "style": "light-mode-connected-ecosystem",
+        "palette": ["#F8FAFC", "#FFFFFF", "#0F172A", "#2563EB", "#10B981", "#F59E0B"],
+        "editorCustomSkillSlot": "PLUG_EDITOR_STARLIGHT_COMPANY_SKILL_HERE"
+      },
+      "ctaRule": "Visit starlight-india.com OR comment SYSTEM / BUILD for custom consultation"
+    },
+    "general-tech": {
+      "label": "General & Trending Tech News",
+      "description": "Daily AI releases, automation breakthroughs, WhatsApp/Meta platform shifts, and SaaS engineering trends translated into practical takeaways for Indian SMEs and founders.",
+      "knowledgeFiles": [
+        "knowledge/used-ideas.md",
+        "knowledge/general-tech/trends-playbook.md",
+        "knowledge/company/starlight-profile.md"
+      ],
+      "researchSkills": [
+        ".agents/skills/07-strategy-and-ideation/generate-fresh-ideas/SKILL.md",
+        ".agents/skills/07-strategy-and-ideation/starlight-viral-research/SKILL.md"
+      ],
+      "visualSkills": [
+        ".agents/skills/02-short-form-reels/editorial-motion-reels/SKILL.md",
+        ".agents/skills/02-short-form-reels/video-editing-visual-language/SKILL.md"
+      ],
+      "engineSkills": [
+        ".agents/skills/03-motion-and-code/hyperframes/SKILL.md"
+      ],
+      "visualTheme": {
+        "style": "editorial-tech-breakdown",
+        "palette": ["#FAF8F5", "#111827", "#3B82F6", "#EF4444", "#F59E0B"],
+        "editorCustomSkillSlot": "PLUG_EDITOR_GENERAL_TECH_SKILL_HERE"
+      },
+      "ctaRule": "Save / Share + Follow @starlighttech.in (soft optional bridge to Starlight)"
+    }
+  }
+}

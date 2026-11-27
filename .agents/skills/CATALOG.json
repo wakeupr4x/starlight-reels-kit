@@ -1,0 +1,434 @@
+{
+  "schema_version": "1.0",
+  "total_skills": 41,
+  "categories": {
+    "01-video-production": [
+      "argo-guide",
+      "diffusion-studio",
+      "explainroo",
+      "motion-studio",
+      "openmontage-video",
+      "take-one",
+      "video-director",
+      "video-shotcraft"
+    ],
+    "02-short-form-reels": [
+      "editorial-motion-reels",
+      "instagram-editing",
+      "saas-explainer-motion",
+      "video-editing-visual-language"
+    ],
+    "03-motion-and-code": [
+      "gsap-animation",
+      "huashu-motion",
+      "hyperframes",
+      "hyperframes-to-after-effects",
+      "motion-design-code",
+      "motion-graphics",
+      "oil-motion",
+      "reanimate",
+      "remotion-best-practices"
+    ],
+    "04-2d-3d-and-vfx": [
+      "claude-animation-base",
+      "pixelfx",
+      "react-postprocessing",
+      "react-three-rapier",
+      "rossark-motion-skill",
+      "three-js"
+    ],
+    "05-audio-and-voice": [
+      "earshot",
+      "librosa-audio-sync",
+      "voicestudio",
+      "whisper-captions"
+    ],
+    "06-media-and-analysis": [
+      "ffmpeg-video-pipeline",
+      "image-fetcher",
+      "openverse-media",
+      "video-watch"
+    ],
+    "07-strategy-and-ideation": [
+      "generate-fresh-ideas",
+      "get-more-perspectives",
+      "starlight-viral-research"
+    ],
+    "08-clients-and-brands": [
+      "starlight-doc-style",
+      "starlight-hybrid-visual",
+      "starlight-tech-services"
+    ]
+  },
+  "skills": [
+    {
+      "id": "argo-guide",
+      "folder": "argo-guide",
+      "category": "01-video-production",
+      "path": "01-video-production/argo-guide/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Guide for using Argo to create polished product demo videos from Playwright scripts with AI voiceover and animated overlays. Use this skill whenever the user mentions Argo, demo videos, product demos, screen recordings with narration, Playwright video demos, voiceover generation, or wants to automate creating marketing/sales/onboarding videos from a web app. Also use when you see imports from '@argo-video/cli', files named '*.demo.ts' or '*.scenes.json', or an 'argo.config.js' in the project. Even if the user just says \"record a demo\" or \"make a video of my app\", this skill applies."
+    },
+    {
+      "id": "diffusion-studio",
+      "folder": "diffusion-studio",
+      "category": "01-video-production",
+      "path": "01-video-production/diffusion-studio/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Understand, generate, and compose video edits using Diffusion Studio (diffusionstudio/skills) — analyze video/audio/images, locate scenes and moments, and build programmatic timeline compositions. Use when composing multi-track edits or analyzing footage with Diffusion Studio."
+    },
+    {
+      "id": "explainroo",
+      "folder": "explainroo",
+      "category": "01-video-production",
+      "path": "01-video-production/explainroo/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Make an explainer video (MP4) with a voice-over using explainroo. The voice is made on this computer and no API key is needed. Use when the user asks for an explainer, how-to, walkthrough, launch or tutorial video, an animated diagram with a voice-over, or a short for YouTube, Reels or TikTok."
+    },
+    {
+      "id": "motion-studio",
+      "folder": "motion-studio",
+      "category": "01-video-production",
+      "path": "01-video-production/motion-studio/SKILL.md",
+      "files": 39,
+      "has_resources": true,
+      "description": "A director's workflow for making high-end motion-graphics videos with Claude at three levels. (1) An aesthetic showreel with no music, (2) a kinetic lyric music video with an ORIGINAL song generated locally (ACE-Step 1.5), every word landing on its sung onset, (3) a short cinematic story film with an original score, full sound design (hundreds of synthesized effects) and a self-critique loop. It is the setup behind the viral \"one prompt\" motion-graphics videos: a director's brief, banned defaults, free local music, lyric and beat timing, sound effects made in code, quality gates, and lessons already learned. Everything is $0 and local (HyperFrames, ACE-Step, demucs, numpy, ffmpeg), with no API keys or credits. Use this skill whenever someone wants a motion graphics video, showreel, kinetic typography piece, lyric video, music video, animated story or short film, a video \"like the viral Claude motion graphics\", an original song or score for a video, synced lyrics, or sound effects for an animation, or when they say \"motion studio\", \"level 1/2/3\" or \"make it like the three videos\". It works alongside the HyperFrames skills (/hyperframes, /general-video): this skill directs, they build."
+    },
+    {
+      "id": "openmontage-video",
+      "folder": "openmontage-video",
+      "category": "01-video-production",
+      "path": "01-video-production/openmontage-video/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Programmatic multi-agent video production pipeline (OpenMontageInc/OpenMontage) combining 3D assets, AI video/avatar generation, music/SFX, and timeline assembly for explainers and promos."
+    },
+    {
+      "id": "take-one",
+      "folder": "take-one",
+      "category": "01-video-production",
+      "path": "01-video-production/take-one/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Turn a short request into a finished short film rendered from code, working like a studio team of twelve jobs (strategist, creative director, writer, voice director, art director, storyboard artist, cinematographer, composer, sound designer, editor, reviewer, social copywriter)."
+    },
+    {
+      "id": "video-director",
+      "folder": "video-director",
+      "category": "01-video-production",
+      "path": "01-video-production/video-director/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Direct, build and verify short videos that are written as code and rendered frame by frame (HTML/Canvas/SVG/Three.js, GSAP or Remotion -> MP4 or a live page)."
+    },
+    {
+      "id": "video-shotcraft",
+      "folder": "video-shotcraft",
+      "category": "01-video-production",
+      "path": "01-video-production/video-shotcraft/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Create cinematic product videos from frontend projects or webpages with Remotion, real page captures, shot cards, the Ink Press template, beat sync and sound design."
+    },
+    {
+      "id": "editorial-motion-reels",
+      "folder": "editorial-motion-reels",
+      "category": "02-short-form-reels",
+      "path": "02-short-form-reels/editorial-motion-reels/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Create high-retention vertical (9:16) editorial motion-graphics explainer reels on a clean white or subtle notebook-paper canvas with kinetic sans+serif typography, highlighter sweeps, Figma selection boxes, pinned cards, radial orbit hubs, hexagon callout nodes, and staggered pill cascades. Use whenever the user asks to replicate this editorial SaaS/tech explainer style or build a modern light-mode motion-graphics reel."
+    },
+    {
+      "id": "instagram-editing",
+      "folder": "instagram-editing",
+      "category": "02-short-form-reels",
+      "path": "02-short-form-reels/instagram-editing/SKILL.md",
+      "files": 15,
+      "has_resources": true,
+      "description": "Edit short-form vertical videos (Instagram Reels, TikTok, YouTube Shorts) from raw talking-head footage, in the style of reference reels the user provides. Use when the user wants Claude to cut retakes and silences, add captions, graphics and sound design, and deliver either a finished MP4 or a layered, editable Adobe Premiere Pro timeline. Works on macOS and Windows. Trigger on requests like \"edit my reel\", \"edit this footage like this reference\", \"make this into an Instagram video\", \"build me a Premiere timeline for this clip\", or any revision notes on a reel made with this skill."
+    },
+    {
+      "id": "saas-explainer-motion",
+      "folder": "saas-explainer-motion",
+      "category": "02-short-form-reels",
+      "path": "02-short-form-reels/saas-explainer-motion/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Create high-retention, light-mode vertical (9:16) SaaS and developer explainer reels with centered editorial layouts, word-by-word blur-reveal typography, 3D-shaded squircle icons, isometric/perspective stacks, depth-of-field blur transitions, and interactive Before-to-After UI diagrams."
+    },
+    {
+      "id": "video-editing-visual-language",
+      "folder": "video-editing-visual-language",
+      "category": "02-short-form-reels",
+      "path": "02-short-form-reels/video-editing-visual-language/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Visual language and editorial grammar for turning scripts, voiceovers, or edit briefs into meaningful, story-driven video edits with clear hierarchy, motivated motion, and purposeful transitions."
+    },
+    {
+      "id": "gsap-animation",
+      "folder": "gsap-animation",
+      "category": "03-motion-and-code",
+      "path": "03-motion-and-code/gsap-animation/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Build smooth, choreographed timelines, easings, staggered reveals, SVG stroke animations, and scroll/time-driven motion with GreenSock GSAP (greensock/gsap-skills). Use whenever animating HTML/SVG/Canvas elements with GSAP timelines, DrawSVG/MorphSVG-style paths, or seeking paused GSAP timelines frame by frame in video renders."
+    },
+    {
+      "id": "huashu-motion",
+      "folder": "huashu-motion",
+      "category": "03-motion-and-code",
+      "path": "03-motion-and-code/huashu-motion/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Motion graphics, launch videos and explainers as editable code. A director picks the motion language for your product; you point at frames to change them."
+    },
+    {
+      "id": "hyperframes",
+      "folder": "hyperframes",
+      "category": "03-motion-and-code",
+      "path": "03-motion-and-code/hyperframes/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Make, edit, animate, preview, and render any video with HyperFrames (HTML/GSAP rendered to video frame by frame), including launch films, explainers, music videos, charts, maps, vertical clips, title cards, captions, and overlays. Use whenever the user asks to create or edit a HyperFrames composition or HTML/GSAP video project."
+    },
+    {
+      "id": "hyperframes-to-after-effects",
+      "folder": "hyperframes-to-after-effects",
+      "category": "03-motion-and-code",
+      "path": "03-motion-and-code/hyperframes-to-after-effects/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Convert a HyperFrames project (HTML/GSAP video compositions) into an editable Adobe After Effects project (.aep) with real layers and keyframes, not a rendered video."
+    },
+    {
+      "id": "motion-design-code",
+      "folder": "motion-design-code",
+      "category": "03-motion-and-code",
+      "path": "03-motion-and-code/motion-design-code/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Code-only motion design pipeline (howseen-ai/claude-motion-design) for launch films, showreels, product promos, and social reels using deterministic seek(t) HTML/CSS/SVG/Canvas engines, spring physics, log-space camera pans/zooms, masked text rises, animated beams, and frame-diff QA."
+    },
+    {
+      "id": "motion-graphics",
+      "folder": "motion-graphics",
+      "category": "03-motion-and-code",
+      "path": "03-motion-and-code/motion-graphics/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Create engaging, continuous-shot, story-driven motion graphics and explainers (Barty-Bart/motion-graphics) with a traveling hero element, spring physics, squash-and-stretch, camera follow/pull-out reveals, visual B-roll metaphors, and contact-synced sound effects."
+    },
+    {
+      "id": "oil-motion",
+      "folder": "oil-motion",
+      "category": "03-motion-and-code",
+      "path": "03-motion-and-code/oil-motion/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Turn AI-generated or existing videos and frame sequences into interactive web animations driven by scroll, pointer, drag, audio, or state (oil-oil/oil-motion), including timeline compilation, frame interpolation, and sprite/atlas or baked-video delivery."
+    },
+    {
+      "id": "reanimate",
+      "folder": "reanimate",
+      "category": "03-motion-and-code",
+      "path": "03-motion-and-code/reanimate/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Clone a section, widget, page or animation from any reference (a live website URL, a screen recording, an mp4/mov/webm, a gif, a Lottie file, a prototype export) frame by frame into the user's own codebase, then record the clone and verify it against the reference frame by frame, iterating until timing, easing, sequence and layout match."
+    },
+    {
+      "id": "remotion-best-practices",
+      "folder": "remotion-best-practices",
+      "category": "03-motion-and-code",
+      "path": "03-motion-and-code/remotion-best-practices/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Create, edit, preview, and render programmatic videos in React with Remotion. Use whenever the user asks to create a Remotion project, edit or animate videos using React code, launch Remotion Studio, add media/captions/effects, or render/export a video or still."
+    },
+    {
+      "id": "claude-animation-base",
+      "folder": "claude-animation-base",
+      "category": "04-2d-3d-and-vfx",
+      "path": "04-2d-3d-and-vfx/claude-animation-base/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Animate characters, music videos, and hand-crafted painterly scenes in p5.js and p5.brush using the ClaudeAnimationBase starter workflow (JohnHeibel/ClaudeAnimationBase). Use when the user wants expressive 2D illustrated animation, brush-stroke textures, storyboard-driven music videos, or p5.js frame rendering."
+    },
+    {
+      "id": "pixelfx",
+      "folder": "pixelfx",
+      "category": "04-2d-3d-and-vfx",
+      "path": "04-2d-3d-and-vfx/pixelfx/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Make pixel art effects and sprite animations in code with the pixelfx library, which has 244 ready-made ones (fire, explosions, water, ice, lightning, sci-fi, melee, impacts, projectiles, arcane, holy, shadow, weather, UI, pickups, transitions, critters) to drop into a game, recolor, export as sprite sheets or remix."
+    },
+    {
+      "id": "react-postprocessing",
+      "folder": "react-postprocessing",
+      "category": "04-2d-3d-and-vfx",
+      "path": "04-2d-3d-and-vfx/react-postprocessing/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Add GPU post-processing effects like Bloom, Depth of Field, Vignette, Chromatic Aberration, Noise, and Tone Mapping to React Three Fiber and Remotion 3D videos using @react-three/postprocessing (pmndrs/react-postprocessing)."
+    },
+    {
+      "id": "react-three-rapier",
+      "folder": "react-three-rapier",
+      "category": "04-2d-3d-and-vfx",
+      "path": "04-2d-3d-and-vfx/react-three-rapier/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Add 3D rigid-body physics, collisions, gravity, and joints to React Three Fiber and Remotion videos using @react-three/rapier (pmndrs/react-three-rapier)."
+    },
+    {
+      "id": "rossark-motion-skill",
+      "folder": "rossark-motion-skill",
+      "category": "04-2d-3d-and-vfx",
+      "path": "04-2d-3d-and-vfx/rossark-motion-skill/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Bring anything drawn to life with calm, believable motion. Covers characters and creatures, full-body acting, plants, fabric, fire, smoke, water, weather, lights, machines, icons, logos, charts and whole scenes."
+    },
+    {
+      "id": "three-js",
+      "folder": "three-js",
+      "category": "04-2d-3d-and-vfx",
+      "path": "04-2d-3d-and-vfx/three-js/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Build deterministic 3D scenes, cameras, lighting, shaders, and animations with Three.js (mrdoob/three.js) for coded videos, Remotion (@remotion/three), or interactive web pages."
+    },
+    {
+      "id": "earshot",
+      "folder": "earshot",
+      "category": "05-audio-and-voice",
+      "path": "05-audio-and-voice/earshot/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Make sounds with earshot whenever a product, game, page, animation or film needs a sound and no recording is at hand - interface sounds, foley, ambience beds, game sounds, drums, motion-design effects, and build what the catalogue lacks from recorded parts. Listen with earshot whenever you must judge, choose, trim, verify or compare sound you cannot hear, review a soundtrack or video audio, A/B a mix change, or give a code-made film its sound effects from the shipped bank (earshot sfx / kit). Use it before telling anyone how audio sounds."
+    },
+    {
+      "id": "librosa-audio-sync",
+      "folder": "librosa-audio-sync",
+      "category": "05-audio-and-voice",
+      "path": "05-audio-and-voice/librosa-audio-sync/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Analyze music and audio tracks with Python librosa (librosa/librosa) to extract BPM, exact beat timestamps, downbeats, onset strengths, and energy curves for beat-synced video editing. Use whenever the user wants to sync video cuts, motion graphics, or Remotion animations to music beats."
+    },
+    {
+      "id": "voicestudio",
+      "folder": "voicestudio",
+      "category": "05-audio-and-voice",
+      "path": "05-audio-and-voice/voicestudio/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Generate local speech with saved or designed voices, transcribe audio, and automate dubbing or narration workflows through VoiceStudio's REST API or MCP server."
+    },
+    {
+      "id": "whisper-captions",
+      "folder": "whisper-captions",
+      "category": "05-audio-and-voice",
+      "path": "05-audio-and-voice/whisper-captions/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Transcribe speech and extract word-level or segment-level timestamps from video and audio files using OpenAI Whisper (openai/whisper) for animated captions, subtitles, and voice-driven video edits."
+    },
+    {
+      "id": "ffmpeg-video-pipeline",
+      "folder": "ffmpeg-video-pipeline",
+      "category": "06-media-and-analysis",
+      "path": "06-media-and-analysis/ffmpeg-video-pipeline/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Process, trim, concatenate, composite, normalize audio, generate contact sheets, and encode MP4/WebM/GIF videos with FFmpeg (FFmpeg/FFmpeg). Use whenever the user needs video/audio conversion, muxing narration or music, loudness normalization (-14 LUFS), aspect ratio conversion, or frame extraction."
+    },
+    {
+      "id": "image-fetcher",
+      "folder": "image-fetcher",
+      "category": "06-media-and-analysis",
+      "path": "06-media-and-analysis/image-fetcher/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Fetch and download images from the internet in various formats (JPG, PNG, GIF, WebP, BMP, SVG, etc.). Use when users ask to download images, fetch images from URLs, save images from the web, or get images for embedding in documents or chats. Supports single and batch downloads with automatic format detection."
+    },
+    {
+      "id": "openverse-media",
+      "folder": "openverse-media",
+      "category": "06-media-and-analysis",
+      "path": "06-media-and-analysis/openverse-media/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Search and source openly licensed (CC0, Public Domain, CC-BY) images and audio tracks from WordPress Openverse (WordPress/openverse) via the Openverse API for use in videos, motion graphics, B-roll, backgrounds, and soundtracks."
+    },
+    {
+      "id": "video-watch",
+      "folder": "video-watch",
+      "category": "06-media-and-analysis",
+      "path": "06-media-and-analysis/video-watch/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Watch and analyze any video (URL or local MP4/MOV/GIF) by extracting timestamped keyframes with ffmpeg, pulling captions or Whisper transcripts, or using Gemini video understanding to study pacing, visual layout, transitions, and motion patterns."
+    },
+    {
+      "id": "generate-fresh-ideas",
+      "folder": "generate-fresh-ideas",
+      "category": "07-strategy-and-ideation",
+      "path": "07-strategy-and-ideation/generate-fresh-ideas/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Use when the user wants fresh content ideas, creative concepts, or new angles by remixing or repurposing articles, posts, briefs, transcripts, notes, or Google Docs. Generates 5 distinct angles (Contrarian, Personal Story, Data/Evidence, Playbook, What They Missed) rather than summarizing or rephrasing."
+    },
+    {
+      "id": "get-more-perspectives",
+      "folder": "get-more-perspectives",
+      "category": "07-strategy-and-ideation",
+      "path": "07-strategy-and-ideation/get-more-perspectives/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Use when the user wants multiple expert perspectives on a decision, strategy, or dilemma, is stuck between options, or wants to customize an advisory panel. Stress-tests choices across 5 lenses (Operator, Skeptic, Visionary, Customer, Finance) with a vote split and synthesized verdict rather than generic pros and cons."
+    },
+    {
+      "id": "starlight-viral-research",
+      "folder": "starlight-viral-research",
+      "category": "07-strategy-and-ideation",
+      "path": "07-strategy-and-ideation/starlight-viral-research/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Empirical Instagram viral reel research and outlier intelligence skill for Starlight Tech Services (starlight-india.com). Use when asked for viral reel ideas, competitor outlier breakdowns, hook formulas, swipe files, or what reels to make next using verified >= 3.0x outlier math before handing off production to starlight-tech-services, video-editing-visual-language, or motion/editing skills."
+    },
+    {
+      "id": "starlight-doc-style",
+      "folder": "starlight-doc-style",
+      "category": "08-clients-and-brands",
+      "path": "08-clients-and-brands/starlight-doc-style/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Portable documentary aesthetic and visual language guide (v3) combining tactile Vox/archival craft, symmetric 864px 9:16 grids, condensed Didone typography, Posterize Time cadence, and real recorded Foley for Starlight reels."
+    },
+    {
+      "id": "starlight-hybrid-visual",
+      "folder": "starlight-hybrid-visual",
+      "category": "08-clients-and-brands",
+      "path": "08-clients-and-brands/starlight-hybrid-visual/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Combined visual storytelling and production skill for Starlight Tech Services (starlight-india.com) vertical 9:16 reels combining tactile documentary depth (starlight-doc-style principles), dual-world frosted/obsidian UI explainers (learned frame-by-frame from Video-20691, Video-62639, Video-62659), and video-editing-visual-language. Use when producing Starlight SaaS/AI/real-estate POV reels, WhatsApp & calendar automation demos, or hybrid documentary-meets-UI vertical videos."
+    },
+    {
+      "id": "starlight-tech-services",
+      "folder": "starlight-tech-services",
+      "category": "08-clients-and-brands",
+      "path": "08-clients-and-brands/starlight-tech-services/SKILL.md",
+      "files": 5,
+      "has_resources": true,
+      "description": "Master creative and technical brand skill for Starlight Tech Services Pvt Ltd (starlight-india.com) vertical 9:16 documentary and motion-graphics reels, color tokens, typography, HyperFrames, VoiceStudio SAHU, and real recorded Foley."
+    }
+  ]
+}
