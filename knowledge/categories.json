@@ -48,6 +48,7 @@
         ".agents/skills/07-strategy-and-ideation/generate-fresh-ideas/SKILL.md"
       ],
       "visualSkills": [
+        ".agents/skills/02-short-form-reels/ui-morph-reel/SKILL.md",
         ".agents/skills/02-short-form-reels/saas-explainer-motion/SKILL.md",
         ".agents/skills/02-short-form-reels/video-editing-visual-language/SKILL.md"
       ],
@@ -57,7 +58,7 @@
       "visualTheme": {
         "style": "light-mode-connected-ecosystem",
         "palette": ["#F8FAFC", "#FFFFFF", "#0F172A", "#2563EB", "#10B981", "#F59E0B"],
-        "editorCustomSkillSlot": "PLUG_EDITOR_STARLIGHT_COMPANY_SKILL_HERE"
+        "editorCustomSkillSlot": ".agents/skills/02-short-form-reels/ui-morph-reel/SKILL.md"
       },
       "ctaRule": "Visit starlight-india.com OR comment SYSTEM / BUILD for custom consultation"
     },
@@ -75,6 +76,7 @@
       ],
       "visualSkills": [
         ".agents/skills/02-short-form-reels/editorial-motion-reels/SKILL.md",
+        ".agents/skills/02-short-form-reels/ui-morph-reel/SKILL.md",
         ".agents/skills/02-short-form-reels/video-editing-visual-language/SKILL.md"
       ],
       "engineSkills": [
@@ -83,7 +85,7 @@
       "visualTheme": {
         "style": "editorial-tech-breakdown",
         "palette": ["#FAF8F5", "#111827", "#3B82F6", "#EF4444", "#F59E0B"],
-        "editorCustomSkillSlot": "PLUG_EDITOR_GENERAL_TECH_SKILL_HERE"
+        "editorCustomSkillSlot": ".agents/skills/02-short-form-reels/ui-morph-reel/SKILL.md"
       },
       "ctaRule": "Save / Share + Follow @starlighttech.in (soft optional bridge to Starlight)"
     }

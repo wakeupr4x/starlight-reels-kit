@@ -51,4 +51,4 @@ The agent automatically loads the matching category knowledge & skills (followin
 ## 4. Extending This Kit (Team Guide)
 
 - **To add a new Starlight product**: Drop `<product-slug>.md` into `knowledge/products/` and add 1 row to `knowledge/products/_index.md`.
-- **When your editor finishes a category-specific skill**: Drop `<skill>/SKILL.md` into `.agents/skills/`, update `.agents/skills/CATALOG.json`, and point `knowledge/categories.json` + `.agents/skills/ROUTING.md` to it.
+- **When you finish a category-specific skill**: Drop `<skill>/SKILL.md` into `.agents/skills/`, update `.agents/skills/CATALOG.json`, and point `knowledge/categories.json` + `.agents/skills/ROUTING.md` to it.

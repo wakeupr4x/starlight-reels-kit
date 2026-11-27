@@ -10,7 +10,7 @@ Before brainstorming or creating ANY reel, check **`knowledge/categories.json`**
 | Category | When Used | Knowledge to Load | Default Visual & Motion Skills *(Plug Editor's Custom Skills Here)* |
 | :--- | :--- | :--- | :--- |
 | **`products`** | Showcasing a Starlight chatbot (`Real Estate`, `Hospital`, `Retail Customer`, `Retail Staff`) or a BAP feature (`Workflow Studio`, `Bill OCR`, `Curveball Guardian`, `Website RAG`, `WhatsApp Sandbox`) | `knowledge/products/_index.md` + matching `knowledge/products/*.md` | `08-clients-and-brands/starlight-hybrid-visual` *(POV + Frosted Daylight/Obsidian automation demos)* OR `08-clients-and-brands/starlight-doc-style` + `starlight-tech-services` *(archival audit style)* + `02-short-form-reels/video-editing-visual-language` + `03-motion-and-code/hyperframes` |
-| **`starlight`** | About Starlight Tech Services as a company (`Connected Ecosystem`, `5 Quick Tech Fixes`, `If Starlight Built Your System`, `15 Ready Systems / 6 Industries`) | `knowledge/company/starlight-profile.md` + `knowledge/company/starlight-reels-blueprint.md` | `02-short-form-reels/saas-explainer-motion` *(Light-mode UI grammar from `Starlight_1/2/3`)* + `02-short-form-reels/video-editing-visual-language` + `03-motion-and-code/hyperframes` |
+| **`starlight`** | About Starlight Tech Services as a company (`Connected Ecosystem`, `5 Quick Tech Fixes`, `If Starlight Built Your System`, `15 Ready Systems / 6 Industries`) | `knowledge/company/starlight-profile.md` + `knowledge/company/starlight-reels-blueprint.md` | `02-short-form-reels/ui-morph-reel` *(One-scene continuous UI morph & system architecture)* OR `02-short-form-reels/saas-explainer-motion` *(Light-mode UI grammar from `Starlight_1/2/3`)* + `02-short-form-reels/video-editing-visual-language` + `03-motion-and-code/hyperframes` |
 | **`general-tech`** | Latest AI/tech news, WhatsApp/Meta shifts, or tech explainers translated for Indian businesses | `knowledge/general-tech/trends-playbook.md` + `search_web` live trends + `07-strategy-and-ideation/generate-fresh-ideas` | `02-short-form-reels/editorial-motion-reels` + `02-short-form-reels/video-editing-visual-language` + `03-motion-and-code/hyperframes` |
 
 ### Agent Execution Rules
@@ -32,6 +32,7 @@ Before brainstorming or creating ANY reel, check **`knowledge/categories.json`**
 - **Want a full multi-role agency production workflow?** -> `01-video-production/motion-studio` or `take-one`
 
 ### Short-Form 9:16 Reels
+- **One-scene continuous UI morphs, system walkthroughs, or mascot checklists (`starlight` / `general-tech`)?** -> `02-short-form-reels/ui-morph-reel` (zero cuts, central morphing hero object, word-by-word wipe with serif underline/tinted pill treatments, 4 proven formats)
 - **Product POV / Frosted Daylight + Obsidian AI flow demos (`products` default)?** -> `08-clients-and-brands/starlight-hybrid-visual`
 - **Tactile dark/archival audit editorial (`products` audit variant)?** -> `08-clients-and-brands/starlight-tech-services` + `08-clients-and-brands/starlight-doc-style`
 - **Light-mode connected UI SaaS systems (`starlight` company default)?** -> `02-short-form-reels/saas-explainer-motion`
