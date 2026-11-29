@@ -1,86 +1,49 @@
 ---
 name: starlight-tech-services
-description: Master creative and technical brand skill for Starlight Tech Services Pvt Ltd (starlight-india.com) vertical 9:16 documentary and motion-graphics reels, color tokens, typography, HyperFrames, VoiceStudio SAHU, and real recorded Foley.
+description: Master creative and technical brand skill for Starlight Tech Services Pvt Ltd (starlight-india.com) vertical 9:16 documentary, UI-morph, and motion-graphics reels using Helvetica typography only, disciplined 3-4 color palette, Starlight rainbow progress HUD, symmetric layouts, HyperFrames, VoiceStudio SAHU, and real recorded Foley.
 ---
 
-# Starlight Tech Services — Documentary Reel Motion & Editing Skill (v3)
+# Starlight Tech Services — Master Brand & Reel Production Skill (`v5`)
 
-**Purpose:** Master creative & technical specification for producing high-retention, vertical (9:16) Vox / documentary-style reels for **Starlight Tech Services Pvt Ltd** ([starlight-india.com](https://starlight-india.com/)), synthesized with `video-editing-visual-language`, **HyperFrames** (`1080×1920`, `30 fps`, motion blur), **VoiceStudio (`SAHU`)**, symmetric `864px` layout grids, `Helvetica Neue` + condensed Didone (`Onyx` aesthetic), Posterize Time tactile cadence, and 100% real recorded Foley.
-
----
-
-## 1. Client & Brand Identity (Starlight Tech Services Pvt Ltd)
-
-- **Company:** Starlight Tech Services Pvt Ltd (`starlight-india.com`)
-- **Positioning:** Digital Solution Partner — Enterprise Operations, Data Engineering & Product Engineering (*"Built around your business."*).
-- **Unified Color Tokens:**
-  - `--bg-dark: #141210` (Gallery obsidian & seam base)
-  - `--color-amber: #B86B22` (Historical cutting mat)
-  - `--color-emerald: #124D3B` (Starlight operational clarity mat)
-  - `--bg-paper: #F4EFE6` / `#FAF7F0` (Archival ruled & halftone cardstock)
-  - `--color-crimson: #D62828` (Highlighters, underlines, COPY-PASTE TAX stamp)
-  - `--color-gold: #F59E0B` (Spotlight brass, `700,000+` milestone, active caption word)
-  - `--color-royal: #1F45B8` (Onyx italic brand accent)
-  - `--accent-sky: #38BDF8` (Connected Clarity wipe beam & Tracing Beam pulse)
+**Purpose:** Master creative & technical specification for producing high-retention vertical (`9:16`, `1080×1920`, `30 fps`) reels for **Starlight Tech Services Pvt Ltd** ([www.starlight-india.com](https://www.starlight-india.com/)), fusing **tactile documentary craft** (`starlight-doc-style`), **single-hero morph continuity** (`ui-morph-reel`), and **`02-short-form-reels/video-editing-visual-language`** using **HyperFrames**, **VoiceStudio (`SAHU`)**, and 100% real recorded Foley.
 
 ---
 
-## 2. Typography Combo (`Helvetica Neue` + Condensed Didone `Onyx` Aesthetic)
+## 1. Client Branding & Top HUD Signature (Exact Reference Lockup)
 
-Never allow HyperFrames Compiler auto-mapping to fall back to generic system/Google sans fonts (`Inter`). Always declare explicit `@font-face` rules in `index.html`:
-1. **Grotesque Sans (`--font-sans: "Helvetica Neue", sans-serif`):** Static TTF weights (`400`, `500`, `700–800`, `900 CondensedBlack`) extracted cleanly from macOS `/System/Library/Fonts/HelveticaNeue.ttc` into `assets/fonts/`. Powers headlines, uniform pipeline rows, pills, HUD badges, and word-synced captions.
-2. **Condensed Modern Didone (`--font-onyx: "Bodoni Moda", serif`, `Onyx` style):** Bundled `.woff2` weights (`700`, `700 Italic`, `900`, `900 Italic`) with condensed `scaleX(0.78–0.84)` proportions to achieve Onyx's tall, hairline-contrast vertical silhouette on emphasis words (*"1979"*, *"15 MIN"*, *"trap."*, *"workday tax"*, *"system"*, *"your business."*).
-- **Legibility Floor:** Every readable label renders `>= 28px` after scene scaling (`captions`: `46px`; display accents: `68–220px`).
-
----
-
-## 3. Symmetric `864px` Reels Safe Grid (Visual Literacy Rule)
-
-Never shift core layouts awkwardly left-of-center (`x = 438px`). Instagram Reels (`6%..94%` horizontal safe area = `64.8px..1015.2px`; vertical `14%..65%` = `268.8px..1248px`) allows dead-center alignment around **`x = 540px`**:
-- **Universal Design Column:** `left: 108px; width: 864px;` (exact `108px` margins Left AND Right!).
-- **Top HUD (`doc-overlays.html`):** Progress bar at `y = 196px`, HUD pills (`• TECH ORIGINS · 1979` / `01 / 07`) flush left/right across `left: 108px; width: 864px; top: 214px`.
-- **Story Canvas (`y: 286..1068px`):** Uniform `20–30px` vertical gaps, uniform `24–28px` internal card padding, equal grid cells (`2×2` Bento tiles `420px × 240px`; `2`-column gallery plinths `420px × 236px`; uniform full-width `864px × 100px` workflow rows). Ensure top kickers stay `top >= 302px` when `z > 0` so `perspective: 1400px` stays clear of `y = 268.8px`.
-- **Centered Captions (`y: 1106..1244px`):** `left: 108px; width: 864px;`, `column-gap: 18px`, max 3 words per frosted dark pill.
+- **Never Mention Social Handles:** Never render `@starlight.slts` or IG handles anywhere on screen.
+- **Exact Starlight Brand HUD (`left: 108px; width: 864px; top: 192px`):**
+  - Dark warm capsule badge (`background: rgba(24, 18, 12, 0.78); border-radius: 999px; padding: 8px 22px 8px 12px;`): `[logo-mark.png]` + tracked uppercase **`S T A R L I G H T   T E C H   S E R V I C E S`** (`Helvetica Neue`, white `#FAF7F0`, `letter-spacing: 0.16em`).
+  - Flush beneath the capsule: full-width subtle white track (`rgba(255,255,255,0.24)`) filled dynamically by the **signature Starlight rainbow gradient progress bar** (`linear-gradient(90deg, #E11D48, #EA580C, #F59E0B, #10B981, #0EA5E9, #6366F1)`), terminating into an amber-rimmed circular chapter icon badge on the far right (`x = 914..972px`).
 
 ---
 
-## 4. Visual Language, Seamless Continuity & Posterize Time
+## 2. Helvetica-Only Typography & Strict 3–4 Color Discipline
 
-Guided by `video-editing-visual-language.skill.md`:
-- **One Dominant Idea Per Shot + True Media:** Combine authentic archival photos, period photography, and Starlight website captures (`starlight_chaos_clarity_hero.jpg`, uncropped `starlight_unified_platform.jpg`, `starlight_team_office.jpg`, `logo-primary.png`).
-- **3D DoF Z-Isolation:** Keep walls/backdrop surfaces back at `translateZ(-120px)` and elevate foreground rotated frames/cards explicitly (`z: 10..140`) so 3D tilts never clip or z-fight; shift focus with `filter: blur(...)`.
-- **Seamless Continuity Over Harsh Cuts (Overlapping Clips in `index.html`):**
-  1. `1 → 2`: Camera pushes (`scale 2.35`) straight into Scene 1's cream Polaroid border, expanding seamlessly into Scene 2's ruled cream ledger.
-  2. `2 → 3`: Dim room lights around Scene 2's centered VisiCalc CRT bezel -> dissolve cleanly into Scene 3's centered Gold Gallery Frame around the Apple II monitor.
-  3. `3 → 4`: Warm spotlight bloom dissolves into warm cream `"But here's the trap."`.
-  4. `4 → 5`: Shared desaturated `paper_chaos_desk.jpg` desk paper stays continuous beneath disappearing bento cards as Scene 5 builds the halftone pipeline.
-  5. `5 → 6`: Glowing `#38BDF8` vertical Clarity Beam sweeps a left-to-right `clipPath: inset(...)` wipe matching the left-to-right chaos→clarity pan of Scene 6.
-  6. `6 → 7`: Centered Circular Aperture Iris (`clip-path: circle(0% -> 96% at 50% 48%)`) opens directly over live Scene 6's Emerald Mat (held to `47.90s`).
-- **Deliberate Posterize Time (`8–12 fps`):** Quantize tactile archival craft using GSAP `ease: "steps(N)"` (`10–12 fps` stepped chalk dust, Polaroid rock, bento paper slams, and stopwatch escapement sweep, plus `12 fps` analog film grain & gate-weave in `doc-overlays.html`) contrasted against 30 fps 3D camera moves and fluid Starlight UI.
+1. **Helvetica Only Across the Entire Reel:**
+   - Do **not** mix serif, monospace, or multiple decorative fonts inside videos. Use strictly **`Helvetica Neue`** weights (`Medium 500`, `Bold 700`, `Bold Italic`, `CondensedBlack 900`) bundled via `@font-face` across headlines, emphasis words, numerical counters, HUD text, labels, and captions.
+2. **Strict 3–4 Color Palette (Zero Multi-Color Clutter):**
+   - Limit canvas, shapes, charts, and diagrams strictly to **4 cohesive tones** (+ neutral ivory `#FAF7F0` on dark):
+     1. **Obsidian Charcoal:** `#141210` (dark ink & charcoal bases)
+     2. **Warm Documentary Amber / Ivory Cardstock:** `#B86B22` / `#9C5417` cutting-mat tone + `#FAF7F0` / `#F4EFE6` neutral ivory
+     3. **Crisp Royal / Sky Blue Accent:** `#0284C7` / `#38BDF8` (single primary tech/OS highlight color)
+     4. **Muted Crimson (alerts/friction only):** `#D62828` — OR use subtle amber + charcoal + blue alone!
+   - *(Only the tiny top branding hex mark & rainbow progress strip carry multi-color spectrum.)*
 
 ---
 
-## 5. Organic Audio Architecture (`SAHU` + Real Foley + Studio Score)
+## 3. Symmetric Alignment, Equal Padding & Goldilocks Background DoF
 
-**Strictly zero synthetic oscillator waveforms / AI-slop bleeps.**
-- **Narration:** VoiceStudio **`SAHU`** (`voice: "a641ce8f"`, `model: "omnivoice"`, `speed: 1.15`) + local `faster-whisper` `timing.json`.
-- **Music Bed (Apple `iLife Sound Effects/Jingles/`):** `Investigation Long.caf` (`0–36.5s`, looped seamlessly) crossfading into `Perspectives Long.caf` (`35.8–54.62s`), automatically **sidechain-compressed** (`threshold=0.025:ratio=4.0`) under SAHU's vocal.
-- **Authentic Recorded Foley (`assets/audio/real_sfx/` & `/Applications/iMovie.app/Contents/Resources/`):**
-  - Page turns & cardboard drops: `Turning_a_page.wav`, `Old_book.wav`, `Packing Boxes.caf`
-  - Chalkboard erase & chalk write: `WWS_Chalk.wav`, `Chalkboard-writing.wav`
-  - Felt highlighter drag: `377124_tubbsmedia_marker-lines.wav`
-  - Mechanical switches, CRT, & 700K milestone: `Typewriter Electric.mp3`, `Combination Lock Opening.caf`, `Cash Register.caf`, `Canon_T50_shutter_noise.wav`
-  - Clock pressure & Rubber Stamp impact (`35.15s`): `Time Passing.mp3`, `Clock Tick.mp3`, `Rubber_seal_dabbed_on_ink_pad.wav` layered with low-passed `Door close 1.mp3` wood desk thud
-  - Connected track & resolution: `Servo Movement 01.caf`, ascending trimmed `Bell Transition.mp3` pings, `Camera Shutter.caf` + `Holga_shuttersound.wav`
-- **Target Master Loudness:** `-14 LUFS` integrated (verified `-13.7 LUFS` master / `-13.8 LUFS` muxed MP4).
+1. **Strict Symmetry & Equal Internal Padding:** Every component, text block, node, and headline must be centered (`x = 540px` across `left: 108px; width: 864px;`), use identical horizontal/vertical padding (`padding: 24px 28px;`), equal grid columns (`flex: 1`), and balanced text baselines — zero skewed labels or uneven gaps.
+2. **Background Visual Focus Discipline (`blur(8px–10px)` + `0.62–0.68` Matte Wash):**
+   - Background photography must never distract from or overpower foreground graphics, nor be hidden completely beneath `95%` opaque blacks. Apply real cinema depth-of-field blur (`blur(8px)`) + balanced translucent `0.62–0.68` matte tint + subtle cutting-mat grid lines so background scenes provide unmistakable depth while foreground Helvetica typography and motion graphics stay razor-sharp in focus.
+3. **Always Use Fresh Visuals (Zero Cross-Video Recycling):** Never repeat photos or hero renders used in previous reels for another client reel; always generate or source fresh bespoke photography per production.
+4. **Open Kinetic Motion + Exact Voiceover-Visual Lock:** Favor large flowing motion graphics (`y: 448..1130px`) over dull vertical walls of boxed cards/pills, paired with tasteful low-opacity architectural scale ticks and viewfinder brackets along non-focus outer gutters. Every scene and UI beat **must depict literally what the spoken voiceover says at that exact timestamp** (e.g., show an active mobile phone screen with live streaming chat messages for WhatsApp/chatbot narration, anchor Step 01 squarely on the starting baseline of a progression path, match numeric multipliers verbatim). In GSAP SVG animations, always wrap static `transform="translate(x,y)"` on an outer `<g>` and animate inner groups so GSAP never overwrites SVG origin coordinates back to `(0,0)`.
+5. **Early Product Reveal (`<= 10–15s`):** Introduce the client's core product/solution cleanly within the first `10–15 seconds` before unfolding modules and proof.
 
 ---
 
-## 6. Build & QA Commands
+## 4. Audio (`VoiceStudio SAHU` + Real Foley) & Pre-Render Gate
 
-```bash
-"/Users/pushkarverma/Library/Application Support/VoiceStudio/runtime/project/.venv/bin/python" scripts/build_sahu_audio.py
-python3 scripts/build_captions.py
-PATH="$HOME/.local/bin:/usr/local/bin:$PATH" hyperframes check --safe-zone reels --json
-PATH="$HOME/.local/bin:/usr/local/bin:$PATH" hyperframes render -o output/starlight-visicalc-doc-reel-v3.mp4 --fps 30 --workers 2
-```
+- **Voice & Mix:** VoiceStudio **`SAHU`** (`a641ce8f`, `omnivoice`, `language: "hi"`, `speed: 1.15–1.18`), `Perspectives Long.caf` / `Investigation Long.caf` sidechain-ducked bed + genuine Apple Foley (`-14 LUFS` integrated).
+- **Mandatory Approval Gate:** Produce written Script, Beat Sheet, and verified `1080×1920` Storyboard Contact Sheet for user review before VoiceStudio VO & final MP4 render.

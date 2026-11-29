@@ -1,0 +1,1940 @@
+{
+  "voice": "test-1 (8646e147, clean11 ref, ~0.95x)",
+  "total_duration": 75.14,
+  "beats": [
+    {
+      "id": 1,
+      "name": "Silent Race Hook",
+      "wav": "vo-01.wav",
+      "start": 0.28,
+      "dur": 5.63,
+      "end": 5.91,
+      "display": "Real estate mein ek silent race chal rahi hai — sirf basic CRM kaafi nahi!",
+      "heard": "Real Estate में एक Silent Race चल रही है और आज सिर्फ एक Basic CRM काफी नहीं रहा",
+      "asr_words": [
+        {
+          "w": "Real",
+          "s": 0.0,
+          "e": 0.56
+        },
+        {
+          "w": "Estate",
+          "s": 0.56,
+          "e": 0.76
+        },
+        {
+          "w": "में",
+          "s": 0.76,
+          "e": 0.94
+        },
+        {
+          "w": "एक",
+          "s": 0.94,
+          "e": 1.1
+        },
+        {
+          "w": "Silent",
+          "s": 1.1,
+          "e": 1.44
+        },
+        {
+          "w": "Race",
+          "s": 1.44,
+          "e": 1.8
+        },
+        {
+          "w": "चल",
+          "s": 1.8,
+          "e": 2.08
+        },
+        {
+          "w": "रही",
+          "s": 2.08,
+          "e": 2.26
+        },
+        {
+          "w": "है",
+          "s": 2.26,
+          "e": 2.44
+        },
+        {
+          "w": "और",
+          "s": 2.44,
+          "e": 2.94
+        },
+        {
+          "w": "आज",
+          "s": 2.94,
+          "e": 3.16
+        },
+        {
+          "w": "सिर्फ",
+          "s": 3.16,
+          "e": 3.7
+        },
+        {
+          "w": "एक",
+          "s": 3.7,
+          "e": 3.82
+        },
+        {
+          "w": "Basic",
+          "s": 3.82,
+          "e": 4.1
+        },
+        {
+          "w": "CRM",
+          "s": 4.1,
+          "e": 4.72
+        },
+        {
+          "w": "काफी",
+          "s": 4.72,
+          "e": 5.32
+        },
+        {
+          "w": "नहीं",
+          "s": 5.32,
+          "e": 5.5
+        },
+        {
+          "w": "रहा",
+          "s": 5.5,
+          "e": 5.6
+        }
+      ],
+      "words": [
+        {
+          "word": "Real",
+          "start": 0.0,
+          "end": 0.373,
+          "emph": false
+        },
+        {
+          "word": "estate",
+          "start": 0.373,
+          "end": 0.933,
+          "emph": false
+        },
+        {
+          "word": "mein",
+          "start": 0.933,
+          "end": 1.307,
+          "emph": false
+        },
+        {
+          "word": "ek",
+          "start": 1.307,
+          "end": 1.493,
+          "emph": false
+        },
+        {
+          "word": "silent",
+          "start": 1.493,
+          "end": 2.053,
+          "emph": true
+        },
+        {
+          "word": "race",
+          "start": 2.053,
+          "end": 2.427,
+          "emph": true
+        },
+        {
+          "word": "chal",
+          "start": 2.427,
+          "end": 2.8,
+          "emph": false
+        },
+        {
+          "word": "rahi",
+          "start": 2.8,
+          "end": 3.173,
+          "emph": false
+        },
+        {
+          "word": "hai",
+          "start": 3.173,
+          "end": 3.453,
+          "emph": false
+        },
+        {
+          "word": "—",
+          "start": 3.453,
+          "end": 3.64,
+          "emph": false
+        },
+        {
+          "word": "sirf",
+          "start": 3.64,
+          "end": 4.013,
+          "emph": false
+        },
+        {
+          "word": "basic",
+          "start": 4.013,
+          "end": 4.48,
+          "emph": false
+        },
+        {
+          "word": "CRM",
+          "start": 4.48,
+          "end": 4.76,
+          "emph": true
+        },
+        {
+          "word": "kaafi",
+          "start": 4.76,
+          "end": 5.227,
+          "emph": false
+        },
+        {
+          "word": "nahi!",
+          "start": 5.227,
+          "end": 5.6,
+          "emph": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Siloed Tools Friction",
+      "wav": "vo-02.wav",
+      "start": 6.44,
+      "dur": 5.49,
+      "end": 11.93,
+      "display": "Portals, WhatsApp aur billing bikhra hai — automation ab necessity ban gaya!",
+      "heard": "क्योंकि portals, whatsapp और billing सब बिख रहा है और full automation आज एक necessity बन चुका है",
+      "asr_words": [
+        {
+          "w": "क्योंकि",
+          "s": 0.0,
+          "e": 0.28
+        },
+        {
+          "w": "portals,",
+          "s": 0.28,
+          "e": 0.74
+        },
+        {
+          "w": "whatsapp",
+          "s": 0.88,
+          "e": 1.28
+        },
+        {
+          "w": "और",
+          "s": 1.28,
+          "e": 1.48
+        },
+        {
+          "w": "billing",
+          "s": 1.48,
+          "e": 1.68
+        },
+        {
+          "w": "सब",
+          "s": 1.68,
+          "e": 2.06
+        },
+        {
+          "w": "बिख",
+          "s": 2.06,
+          "e": 2.24
+        },
+        {
+          "w": "रहा",
+          "s": 2.24,
+          "e": 2.46
+        },
+        {
+          "w": "है",
+          "s": 2.46,
+          "e": 2.54
+        },
+        {
+          "w": "और",
+          "s": 2.54,
+          "e": 3.1
+        },
+        {
+          "w": "full",
+          "s": 3.1,
+          "e": 3.34
+        },
+        {
+          "w": "automation",
+          "s": 3.34,
+          "e": 3.72
+        },
+        {
+          "w": "आज",
+          "s": 3.72,
+          "e": 4.32
+        },
+        {
+          "w": "एक",
+          "s": 4.32,
+          "e": 4.52
+        },
+        {
+          "w": "necessity",
+          "s": 4.52,
+          "e": 4.82
+        },
+        {
+          "w": "बन",
+          "s": 4.82,
+          "e": 5.16
+        },
+        {
+          "w": "चुका",
+          "s": 5.16,
+          "e": 5.44
+        },
+        {
+          "w": "है",
+          "s": 5.44,
+          "e": 5.46
+        }
+      ],
+      "words": [
+        {
+          "word": "Portals,",
+          "start": 0.0,
+          "end": 0.597,
+          "emph": false
+        },
+        {
+          "word": "WhatsApp",
+          "start": 0.597,
+          "end": 1.28,
+          "emph": false
+        },
+        {
+          "word": "aur",
+          "start": 1.28,
+          "end": 1.536,
+          "emph": false
+        },
+        {
+          "word": "billing",
+          "start": 1.536,
+          "end": 2.133,
+          "emph": false
+        },
+        {
+          "word": "bikhra",
+          "start": 2.133,
+          "end": 2.645,
+          "emph": true
+        },
+        {
+          "word": "hai",
+          "start": 2.645,
+          "end": 2.901,
+          "emph": false
+        },
+        {
+          "word": "—",
+          "start": 2.901,
+          "end": 3.071,
+          "emph": false
+        },
+        {
+          "word": "automation",
+          "start": 3.071,
+          "end": 3.924,
+          "emph": false
+        },
+        {
+          "word": "ab",
+          "start": 3.924,
+          "end": 4.095,
+          "emph": false
+        },
+        {
+          "word": "necessity",
+          "start": 4.095,
+          "end": 4.863,
+          "emph": true
+        },
+        {
+          "word": "ban",
+          "start": 4.863,
+          "end": 5.119,
+          "emph": false
+        },
+        {
+          "word": "gaya!",
+          "start": 5.119,
+          "end": 5.46,
+          "emph": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "OmniOne Reveal",
+      "wav": "vo-03.wav",
+      "start": 12.35,
+      "dur": 5.86,
+      "end": 18.21,
+      "display": "Isliye aaya OmniOne — Starlight ka Smart Real Estate OS, 6 Modules!",
+      "heard": "इसी gap को खतम करने आया है. Omni1, Starlight का Smart Real Estate OS. एक ecosystem, 6 modules.",
+      "asr_words": [
+        {
+          "w": "इसी",
+          "s": 0.0,
+          "e": 0.18
+        },
+        {
+          "w": "gap",
+          "s": 0.18,
+          "e": 0.36
+        },
+        {
+          "w": "को",
+          "s": 0.36,
+          "e": 0.5
+        },
+        {
+          "w": "खतम",
+          "s": 0.5,
+          "e": 0.78
+        },
+        {
+          "w": "करने",
+          "s": 0.78,
+          "e": 1.04
+        },
+        {
+          "w": "आया",
+          "s": 1.04,
+          "e": 1.24
+        },
+        {
+          "w": "है.",
+          "s": 1.24,
+          "e": 1.38
+        },
+        {
+          "w": "Omni1,",
+          "s": 1.68,
+          "e": 2.16
+        },
+        {
+          "w": "Starlight",
+          "s": 2.36,
+          "e": 2.88
+        },
+        {
+          "w": "का",
+          "s": 2.88,
+          "e": 3.12
+        },
+        {
+          "w": "Smart",
+          "s": 3.12,
+          "e": 3.36
+        },
+        {
+          "w": "Real",
+          "s": 3.36,
+          "e": 3.6
+        },
+        {
+          "w": "Estate",
+          "s": 3.6,
+          "e": 3.82
+        },
+        {
+          "w": "OS.",
+          "s": 3.82,
+          "e": 4.2
+        },
+        {
+          "w": "एक",
+          "s": 4.48,
+          "e": 4.76
+        },
+        {
+          "w": "ecosystem,",
+          "s": 4.76,
+          "e": 5.06
+        },
+        {
+          "w": "6",
+          "s": 5.34,
+          "e": 5.52
+        },
+        {
+          "w": "modules.",
+          "s": 5.52,
+          "e": 5.76
+        }
+      ],
+      "words": [
+        {
+          "word": "Isliye",
+          "start": 0.0,
+          "end": 0.617,
+          "emph": false
+        },
+        {
+          "word": "aaya",
+          "start": 0.617,
+          "end": 1.029,
+          "emph": false
+        },
+        {
+          "word": "OmniOne",
+          "start": 1.029,
+          "end": 1.749,
+          "emph": true
+        },
+        {
+          "word": "—",
+          "start": 1.749,
+          "end": 1.954,
+          "emph": false
+        },
+        {
+          "word": "Starlight",
+          "start": 1.954,
+          "end": 2.88,
+          "emph": false
+        },
+        {
+          "word": "ka",
+          "start": 2.88,
+          "end": 3.086,
+          "emph": false
+        },
+        {
+          "word": "Smart",
+          "start": 3.086,
+          "end": 3.6,
+          "emph": false
+        },
+        {
+          "word": "Real",
+          "start": 3.6,
+          "end": 4.011,
+          "emph": false
+        },
+        {
+          "word": "Estate",
+          "start": 4.011,
+          "end": 4.629,
+          "emph": false
+        },
+        {
+          "word": "OS,",
+          "start": 4.629,
+          "end": 4.834,
+          "emph": false
+        },
+        {
+          "word": "6",
+          "start": 4.834,
+          "end": 5.04,
+          "emph": true
+        },
+        {
+          "word": "Modules!",
+          "start": 5.04,
+          "end": 5.76,
+          "emph": true
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Portals Sync & 3D Tour",
+      "wav": "vo-04.wav",
+      "start": 19.23,
+      "dur": 8.0,
+      "end": 27.23,
+      "display": "99acres, MagicBricks, Meta Ads sync — aur buyer ko 3D tour aur e-booking ek jagah!",
+      "heard": "Omni One का मतलब 99 Acres, Magic Bricks और Meta Ads, Siddhay Singh और Bayer को 3D Tour और e-booking एक Portal में",
+      "asr_words": [
+        {
+          "w": "Omni",
+          "s": 0.0,
+          "e": 0.64
+        },
+        {
+          "w": "One",
+          "s": 0.64,
+          "e": 0.78
+        },
+        {
+          "w": "का",
+          "s": 0.78,
+          "e": 0.96
+        },
+        {
+          "w": "मतलब",
+          "s": 0.96,
+          "e": 1.22
+        },
+        {
+          "w": "99",
+          "s": 1.22,
+          "e": 1.68
+        },
+        {
+          "w": "Acres,",
+          "s": 1.68,
+          "e": 2.2
+        },
+        {
+          "w": "Magic",
+          "s": 2.28,
+          "e": 2.5
+        },
+        {
+          "w": "Bricks",
+          "s": 2.5,
+          "e": 2.8
+        },
+        {
+          "w": "और",
+          "s": 2.8,
+          "e": 3.14
+        },
+        {
+          "w": "Meta",
+          "s": 3.14,
+          "e": 3.46
+        },
+        {
+          "w": "Ads,",
+          "s": 3.46,
+          "e": 3.56
+        },
+        {
+          "w": "Siddhay",
+          "s": 3.76,
+          "e": 4.06
+        },
+        {
+          "w": "Singh",
+          "s": 4.06,
+          "e": 4.2
+        },
+        {
+          "w": "और",
+          "s": 4.2,
+          "e": 4.7
+        },
+        {
+          "w": "Bayer",
+          "s": 4.7,
+          "e": 4.96
+        },
+        {
+          "w": "को",
+          "s": 4.96,
+          "e": 5.16
+        },
+        {
+          "w": "3D",
+          "s": 5.16,
+          "e": 5.58
+        },
+        {
+          "w": "Tour",
+          "s": 5.58,
+          "e": 5.9
+        },
+        {
+          "w": "और",
+          "s": 5.9,
+          "e": 6.42
+        },
+        {
+          "w": "e",
+          "s": 6.42,
+          "e": 6.94
+        },
+        {
+          "w": "-booking",
+          "s": 6.94,
+          "e": 7.26
+        },
+        {
+          "w": "एक",
+          "s": 7.26,
+          "e": 7.62
+        },
+        {
+          "w": "Portal",
+          "s": 7.62,
+          "e": 7.8
+        },
+        {
+          "w": "में",
+          "s": 7.8,
+          "e": 7.96
+        }
+      ],
+      "words": [
+        {
+          "word": "99acres,",
+          "start": 0.0,
+          "end": 0.857,
+          "emph": false
+        },
+        {
+          "word": "MagicBricks,",
+          "start": 0.857,
+          "end": 2.204,
+          "emph": false
+        },
+        {
+          "word": "Meta",
+          "start": 2.204,
+          "end": 2.694,
+          "emph": false
+        },
+        {
+          "word": "Ads",
+          "start": 2.694,
+          "end": 3.062,
+          "emph": false
+        },
+        {
+          "word": "sync",
+          "start": 3.062,
+          "end": 3.551,
+          "emph": false
+        },
+        {
+          "word": "—",
+          "start": 3.551,
+          "end": 3.796,
+          "emph": false
+        },
+        {
+          "word": "aur",
+          "start": 3.796,
+          "end": 4.164,
+          "emph": false
+        },
+        {
+          "word": "buyer",
+          "start": 4.164,
+          "end": 4.776,
+          "emph": false
+        },
+        {
+          "word": "ko",
+          "start": 4.776,
+          "end": 5.021,
+          "emph": false
+        },
+        {
+          "word": "3D",
+          "start": 5.021,
+          "end": 5.266,
+          "emph": true
+        },
+        {
+          "word": "tour",
+          "start": 5.266,
+          "end": 5.756,
+          "emph": false
+        },
+        {
+          "word": "aur",
+          "start": 5.756,
+          "end": 6.123,
+          "emph": false
+        },
+        {
+          "word": "e-booking",
+          "start": 6.123,
+          "end": 7.103,
+          "emph": true
+        },
+        {
+          "word": "ek",
+          "start": 7.103,
+          "end": 7.348,
+          "emph": false
+        },
+        {
+          "word": "jagah!",
+          "start": 7.348,
+          "end": 7.96,
+          "emph": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "24/7 AI Chatbot & 2s Rate",
+      "wav": "vo-05.wav",
+      "start": 28.64,
+      "dur": 6.88,
+      "end": 35.52,
+      "display": "WhatsApp aur Web par 2 sec mein AI instant rate aur visit schedule!",
+      "heard": "साथ में 24-7 AI chatbot, WhatsApp या वेब पे, दो सेकंड में इंस्टन्ट रेट भेज कर, साइट विजिट भी स्केजूल कर देता है.",
+      "asr_words": [
+        {
+          "w": "साथ",
+          "s": 0.0,
+          "e": 0.24
+        },
+        {
+          "w": "में",
+          "s": 0.24,
+          "e": 0.36
+        },
+        {
+          "w": "24",
+          "s": 0.36,
+          "e": 0.58
+        },
+        {
+          "w": "-7",
+          "s": 0.58,
+          "e": 1.02
+        },
+        {
+          "w": "AI",
+          "s": 1.02,
+          "e": 1.32
+        },
+        {
+          "w": "chatbot,",
+          "s": 1.32,
+          "e": 1.88
+        },
+        {
+          "w": "WhatsApp",
+          "s": 2.04,
+          "e": 2.26
+        },
+        {
+          "w": "या",
+          "s": 2.26,
+          "e": 2.52
+        },
+        {
+          "w": "वेब",
+          "s": 2.52,
+          "e": 2.76
+        },
+        {
+          "w": "पे,",
+          "s": 2.76,
+          "e": 2.9
+        },
+        {
+          "w": "दो",
+          "s": 3.02,
+          "e": 3.32
+        },
+        {
+          "w": "सेकंड",
+          "s": 3.32,
+          "e": 3.7
+        },
+        {
+          "w": "में",
+          "s": 3.7,
+          "e": 3.86
+        },
+        {
+          "w": "इंस्टन्ट",
+          "s": 3.86,
+          "e": 4.18
+        },
+        {
+          "w": "रेट",
+          "s": 4.18,
+          "e": 4.5
+        },
+        {
+          "w": "भेज",
+          "s": 4.5,
+          "e": 4.94
+        },
+        {
+          "w": "कर,",
+          "s": 4.94,
+          "e": 5.14
+        },
+        {
+          "w": "साइट",
+          "s": 5.4,
+          "e": 5.68
+        },
+        {
+          "w": "विजिट",
+          "s": 5.68,
+          "e": 5.92
+        },
+        {
+          "w": "भी",
+          "s": 5.92,
+          "e": 6.08
+        },
+        {
+          "w": "स्केजूल",
+          "s": 6.08,
+          "e": 6.44
+        },
+        {
+          "w": "कर",
+          "s": 6.44,
+          "e": 6.6
+        },
+        {
+          "w": "देता",
+          "s": 6.6,
+          "e": 6.8
+        },
+        {
+          "w": "है.",
+          "s": 6.8,
+          "e": 6.86
+        }
+      ],
+      "words": [
+        {
+          "word": "WhatsApp",
+          "start": 0.0,
+          "end": 0.998,
+          "emph": false
+        },
+        {
+          "word": "aur",
+          "start": 0.998,
+          "end": 1.372,
+          "emph": false
+        },
+        {
+          "word": "Web",
+          "start": 1.372,
+          "end": 1.746,
+          "emph": false
+        },
+        {
+          "word": "par",
+          "start": 1.746,
+          "end": 2.12,
+          "emph": false
+        },
+        {
+          "word": "2",
+          "start": 2.12,
+          "end": 2.37,
+          "emph": true
+        },
+        {
+          "word": "sec",
+          "start": 2.37,
+          "end": 2.744,
+          "emph": true
+        },
+        {
+          "word": "mein",
+          "start": 2.744,
+          "end": 3.243,
+          "emph": false
+        },
+        {
+          "word": "AI",
+          "start": 3.243,
+          "end": 3.492,
+          "emph": false
+        },
+        {
+          "word": "instant",
+          "start": 3.492,
+          "end": 4.365,
+          "emph": false
+        },
+        {
+          "word": "rate",
+          "start": 4.365,
+          "end": 4.864,
+          "emph": false
+        },
+        {
+          "word": "aur",
+          "start": 4.864,
+          "end": 5.239,
+          "emph": false
+        },
+        {
+          "word": "visit",
+          "start": 5.239,
+          "end": 5.862,
+          "emph": false
+        },
+        {
+          "word": "schedule!",
+          "start": 5.862,
+          "end": 6.86,
+          "emph": true
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Smart CRM & Lead Routing",
+      "wav": "vo-06.wav",
+      "start": 36.65,
+      "dur": 7.54,
+      "end": 44.19,
+      "display": "CRM bhi smart — lead routing, visit logs aur next steps 100% live!",
+      "heard": "और CRM भी प्लेइन नहीं. Smart Lead Routing, Site Visit Logs और Next Steps हर Sales Rep के सामने लाइव रहते हैं.",
+      "asr_words": [
+        {
+          "w": "और",
+          "s": 0.0,
+          "e": 0.16
+        },
+        {
+          "w": "CRM",
+          "s": 0.16,
+          "e": 0.7
+        },
+        {
+          "w": "भी",
+          "s": 0.7,
+          "e": 0.84
+        },
+        {
+          "w": "प्लेइन",
+          "s": 0.84,
+          "e": 1.38
+        },
+        {
+          "w": "नहीं.",
+          "s": 1.38,
+          "e": 1.64
+        },
+        {
+          "w": "Smart",
+          "s": 1.8,
+          "e": 2.32
+        },
+        {
+          "w": "Lead",
+          "s": 2.32,
+          "e": 2.56
+        },
+        {
+          "w": "Routing,",
+          "s": 2.56,
+          "e": 2.84
+        },
+        {
+          "w": "Site",
+          "s": 3.14,
+          "e": 3.52
+        },
+        {
+          "w": "Visit",
+          "s": 3.52,
+          "e": 3.86
+        },
+        {
+          "w": "Logs",
+          "s": 3.86,
+          "e": 4.28
+        },
+        {
+          "w": "और",
+          "s": 4.28,
+          "e": 4.58
+        },
+        {
+          "w": "Next",
+          "s": 4.58,
+          "e": 4.8
+        },
+        {
+          "w": "Steps",
+          "s": 4.8,
+          "e": 5.34
+        },
+        {
+          "w": "हर",
+          "s": 5.34,
+          "e": 5.84
+        },
+        {
+          "w": "Sales",
+          "s": 5.84,
+          "e": 6.22
+        },
+        {
+          "w": "Rep",
+          "s": 6.22,
+          "e": 6.4
+        },
+        {
+          "w": "के",
+          "s": 6.4,
+          "e": 6.58
+        },
+        {
+          "w": "सामने",
+          "s": 6.58,
+          "e": 6.88
+        },
+        {
+          "w": "लाइव",
+          "s": 6.88,
+          "e": 7.22
+        },
+        {
+          "w": "रहते",
+          "s": 7.22,
+          "e": 7.52
+        },
+        {
+          "w": "हैं.",
+          "s": 7.52,
+          "e": 7.52
+        }
+      ],
+      "words": [
+        {
+          "word": "CRM",
+          "start": 0.0,
+          "end": 0.426,
+          "emph": false
+        },
+        {
+          "word": "bhi",
+          "start": 0.426,
+          "end": 0.851,
+          "emph": false
+        },
+        {
+          "word": "smart",
+          "start": 0.851,
+          "end": 1.561,
+          "emph": false
+        },
+        {
+          "word": "—",
+          "start": 1.561,
+          "end": 1.845,
+          "emph": false
+        },
+        {
+          "word": "lead",
+          "start": 1.845,
+          "end": 2.412,
+          "emph": false
+        },
+        {
+          "word": "routing,",
+          "start": 2.412,
+          "end": 3.405,
+          "emph": true
+        },
+        {
+          "word": "visit",
+          "start": 3.405,
+          "end": 4.115,
+          "emph": false
+        },
+        {
+          "word": "logs",
+          "start": 4.115,
+          "end": 4.682,
+          "emph": false
+        },
+        {
+          "word": "aur",
+          "start": 4.682,
+          "end": 5.108,
+          "emph": false
+        },
+        {
+          "word": "next",
+          "start": 5.108,
+          "end": 5.675,
+          "emph": false
+        },
+        {
+          "word": "steps",
+          "start": 5.675,
+          "end": 6.385,
+          "emph": false
+        },
+        {
+          "word": "100%",
+          "start": 6.385,
+          "end": 6.952,
+          "emph": false
+        },
+        {
+          "word": "live!",
+          "start": 6.952,
+          "end": 7.52,
+          "emph": true
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Construction Progress & Billing",
+      "wav": "vo-07.wav",
+      "start": 44.86,
+      "dur": 6.89,
+      "end": 51.75,
+      "display": "Construction photos, stage demand billing aur handover sab automated!",
+      "heard": "यह सिर्फ सेल्स तक रुकता नहीं. कंस्ट्रक्शन प्रोग्रेस फोटोस, स्टेज डिमांड बिलिंग और हैंडोवर तक सब कुछ आटोमेड़ है.",
+      "asr_words": [
+        {
+          "w": "यह",
+          "s": 0.0,
+          "e": 0.22
+        },
+        {
+          "w": "सिर्फ",
+          "s": 0.22,
+          "e": 0.72
+        },
+        {
+          "w": "सेल्स",
+          "s": 0.72,
+          "e": 1.12
+        },
+        {
+          "w": "तक",
+          "s": 1.12,
+          "e": 1.28
+        },
+        {
+          "w": "रुकता",
+          "s": 1.28,
+          "e": 1.66
+        },
+        {
+          "w": "नहीं.",
+          "s": 1.66,
+          "e": 1.88
+        },
+        {
+          "w": "कंस्ट्रक्शन",
+          "s": 2.34,
+          "e": 2.86
+        },
+        {
+          "w": "प्रोग्रेस",
+          "s": 2.86,
+          "e": 3.36
+        },
+        {
+          "w": "फोटोस,",
+          "s": 3.36,
+          "e": 3.8
+        },
+        {
+          "w": "स्टेज",
+          "s": 3.94,
+          "e": 4.26
+        },
+        {
+          "w": "डिमांड",
+          "s": 4.26,
+          "e": 4.52
+        },
+        {
+          "w": "बिलिंग",
+          "s": 4.52,
+          "e": 4.76
+        },
+        {
+          "w": "और",
+          "s": 4.76,
+          "e": 5.02
+        },
+        {
+          "w": "हैंडोवर",
+          "s": 5.02,
+          "e": 5.42
+        },
+        {
+          "w": "तक",
+          "s": 5.42,
+          "e": 5.6
+        },
+        {
+          "w": "सब",
+          "s": 5.6,
+          "e": 6.1
+        },
+        {
+          "w": "कुछ",
+          "s": 6.1,
+          "e": 6.3
+        },
+        {
+          "w": "आटोमेड़",
+          "s": 6.3,
+          "e": 6.8
+        },
+        {
+          "w": "है.",
+          "s": 6.8,
+          "e": 6.86
+        }
+      ],
+      "words": [
+        {
+          "word": "Construction",
+          "start": 0.0,
+          "end": 1.395,
+          "emph": true
+        },
+        {
+          "word": "photos,",
+          "start": 1.395,
+          "end": 2.093,
+          "emph": false
+        },
+        {
+          "word": "stage",
+          "start": 2.093,
+          "end": 2.674,
+          "emph": false
+        },
+        {
+          "word": "demand",
+          "start": 2.674,
+          "end": 3.372,
+          "emph": false
+        },
+        {
+          "word": "billing",
+          "start": 3.372,
+          "end": 4.186,
+          "emph": false
+        },
+        {
+          "word": "aur",
+          "start": 4.186,
+          "end": 4.535,
+          "emph": false
+        },
+        {
+          "word": "handover",
+          "start": 4.535,
+          "end": 5.465,
+          "emph": false
+        },
+        {
+          "word": "sab",
+          "start": 5.465,
+          "end": 5.814,
+          "emph": false
+        },
+        {
+          "word": "automated!",
+          "start": 5.814,
+          "end": 6.86,
+          "emph": true
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Sales MIS & Double Deals",
+      "wav": "vo-08.wav",
+      "start": 52.18,
+      "dur": 6.44,
+      "end": 58.62,
+      "display": "Live Revenue MIS se chhoti team bhi double deals close karti hai — zero noise!",
+      "heard": "लाइव रेविन्यू और चैनल पार्टनर M.I.S. के साथ छोटी टीम भी डबल डियल्स क्लोज करती है Zero Noise",
+      "asr_words": [
+        {
+          "w": "लाइव",
+          "s": 0.0,
+          "e": 0.68
+        },
+        {
+          "w": "रेविन्यू",
+          "s": 0.68,
+          "e": 1.16
+        },
+        {
+          "w": "और",
+          "s": 1.16,
+          "e": 1.42
+        },
+        {
+          "w": "चैनल",
+          "s": 1.42,
+          "e": 1.72
+        },
+        {
+          "w": "पार्टनर",
+          "s": 1.72,
+          "e": 2.06
+        },
+        {
+          "w": "M",
+          "s": 2.06,
+          "e": 2.34
+        },
+        {
+          "w": ".I",
+          "s": 2.34,
+          "e": 2.46
+        },
+        {
+          "w": ".S.",
+          "s": 2.46,
+          "e": 2.64
+        },
+        {
+          "w": "के",
+          "s": 2.72,
+          "e": 2.8
+        },
+        {
+          "w": "साथ",
+          "s": 2.8,
+          "e": 3.02
+        },
+        {
+          "w": "छोटी",
+          "s": 3.02,
+          "e": 3.64
+        },
+        {
+          "w": "टीम",
+          "s": 3.64,
+          "e": 3.86
+        },
+        {
+          "w": "भी",
+          "s": 3.86,
+          "e": 4.04
+        },
+        {
+          "w": "डबल",
+          "s": 4.04,
+          "e": 4.4
+        },
+        {
+          "w": "डियल्स",
+          "s": 4.4,
+          "e": 4.68
+        },
+        {
+          "w": "क्लोज",
+          "s": 4.68,
+          "e": 4.96
+        },
+        {
+          "w": "करती",
+          "s": 4.96,
+          "e": 5.24
+        },
+        {
+          "w": "है",
+          "s": 5.24,
+          "e": 5.34
+        },
+        {
+          "w": "Zero",
+          "s": 5.34,
+          "e": 5.88
+        },
+        {
+          "w": "Noise",
+          "s": 5.88,
+          "e": 6.24
+        }
+      ],
+      "words": [
+        {
+          "word": "Live",
+          "start": 0.0,
+          "end": 0.39,
+          "emph": false
+        },
+        {
+          "word": "Revenue",
+          "start": 0.39,
+          "end": 1.072,
+          "emph": false
+        },
+        {
+          "word": "MIS",
+          "start": 1.072,
+          "end": 1.365,
+          "emph": true
+        },
+        {
+          "word": "se",
+          "start": 1.365,
+          "end": 1.56,
+          "emph": false
+        },
+        {
+          "word": "chhoti",
+          "start": 1.56,
+          "end": 2.145,
+          "emph": false
+        },
+        {
+          "word": "team",
+          "start": 2.145,
+          "end": 2.535,
+          "emph": false
+        },
+        {
+          "word": "bhi",
+          "start": 2.535,
+          "end": 2.828,
+          "emph": false
+        },
+        {
+          "word": "double",
+          "start": 2.828,
+          "end": 3.412,
+          "emph": true
+        },
+        {
+          "word": "deals",
+          "start": 3.412,
+          "end": 3.9,
+          "emph": false
+        },
+        {
+          "word": "close",
+          "start": 3.9,
+          "end": 4.388,
+          "emph": false
+        },
+        {
+          "word": "karti",
+          "start": 4.388,
+          "end": 4.875,
+          "emph": false
+        },
+        {
+          "word": "hai",
+          "start": 4.875,
+          "end": 5.168,
+          "emph": false
+        },
+        {
+          "word": "—",
+          "start": 5.168,
+          "end": 5.362,
+          "emph": false
+        },
+        {
+          "word": "zero",
+          "start": 5.362,
+          "end": 5.752,
+          "emph": false
+        },
+        {
+          "word": "noise!",
+          "start": 5.752,
+          "end": 6.24,
+          "emph": false
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Silent Market Shift",
+      "wav": "vo-09.wav",
+      "start": 59.36,
+      "dur": 5.9,
+      "end": 65.26,
+      "display": "Market notice nahi deta — top builders silently OmniOne OS pe shift ho chuke!",
+      "heard": "मार्केट अप्ग्रेड होने का नोटिस नहीं देता. टॉप बिल्दर साइलेंटली, ओम्नीवन जैसे OS पर शिफ्ट हो चुके हैं.",
+      "asr_words": [
+        {
+          "w": "मार्केट",
+          "s": 0.0,
+          "e": 0.4
+        },
+        {
+          "w": "अप्ग्रेड",
+          "s": 0.4,
+          "e": 0.78
+        },
+        {
+          "w": "होने",
+          "s": 0.78,
+          "e": 1.02
+        },
+        {
+          "w": "का",
+          "s": 1.02,
+          "e": 1.16
+        },
+        {
+          "w": "नोटिस",
+          "s": 1.16,
+          "e": 1.48
+        },
+        {
+          "w": "नहीं",
+          "s": 1.48,
+          "e": 1.72
+        },
+        {
+          "w": "देता.",
+          "s": 1.72,
+          "e": 2.0
+        },
+        {
+          "w": "टॉप",
+          "s": 2.18,
+          "e": 2.56
+        },
+        {
+          "w": "बिल्दर",
+          "s": 2.56,
+          "e": 2.96
+        },
+        {
+          "w": "साइलेंटली,",
+          "s": 2.96,
+          "e": 3.56
+        },
+        {
+          "w": "ओम्नीवन",
+          "s": 3.86,
+          "e": 4.32
+        },
+        {
+          "w": "जैसे",
+          "s": 4.32,
+          "e": 4.62
+        },
+        {
+          "w": "OS",
+          "s": 4.62,
+          "e": 4.84
+        },
+        {
+          "w": "पर",
+          "s": 4.84,
+          "e": 5.06
+        },
+        {
+          "w": "शिफ्ट",
+          "s": 5.06,
+          "e": 5.38
+        },
+        {
+          "w": "हो",
+          "s": 5.38,
+          "e": 5.52
+        },
+        {
+          "w": "चुके",
+          "s": 5.52,
+          "e": 5.74
+        },
+        {
+          "w": "हैं.",
+          "s": 5.74,
+          "e": 5.88
+        }
+      ],
+      "words": [
+        {
+          "word": "Market",
+          "start": 0.0,
+          "end": 0.551,
+          "emph": false
+        },
+        {
+          "word": "notice",
+          "start": 0.551,
+          "end": 1.102,
+          "emph": false
+        },
+        {
+          "word": "nahi",
+          "start": 1.102,
+          "end": 1.47,
+          "emph": false
+        },
+        {
+          "word": "deta",
+          "start": 1.47,
+          "end": 1.838,
+          "emph": false
+        },
+        {
+          "word": "—",
+          "start": 1.838,
+          "end": 2.021,
+          "emph": false
+        },
+        {
+          "word": "top",
+          "start": 2.021,
+          "end": 2.297,
+          "emph": false
+        },
+        {
+          "word": "builders",
+          "start": 2.297,
+          "end": 3.032,
+          "emph": false
+        },
+        {
+          "word": "silently",
+          "start": 3.032,
+          "end": 3.767,
+          "emph": true
+        },
+        {
+          "word": "OmniOne",
+          "start": 3.767,
+          "end": 4.41,
+          "emph": false
+        },
+        {
+          "word": "OS",
+          "start": 4.41,
+          "end": 4.594,
+          "emph": false
+        },
+        {
+          "word": "pe",
+          "start": 4.594,
+          "end": 4.778,
+          "emph": false
+        },
+        {
+          "word": "shift",
+          "start": 4.778,
+          "end": 5.237,
+          "emph": true
+        },
+        {
+          "word": "ho",
+          "start": 5.237,
+          "end": 5.421,
+          "emph": false
+        },
+        {
+          "word": "chuke!",
+          "start": 5.421,
+          "end": 5.88,
+          "emph": false
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Comment OMNIONE CTA",
+      "wav": "vo-10.wav",
+      "start": 66.51,
+      "dur": 7.4,
+      "end": 73.91,
+      "display": "Competition se pehle shift karo! Comment “OMNIONE” — Demo DM mein!",
+      "heard": "Competition आगे निकले, उससे पहले shift करो, comment करो Omni One, पूरा Omni One OS demo link आपके DM inbox में आ जाएगा.",
+      "asr_words": [
+        {
+          "w": "Competition",
+          "s": 0.0,
+          "e": 0.36
+        },
+        {
+          "w": "आगे",
+          "s": 0.36,
+          "e": 0.82
+        },
+        {
+          "w": "निकले,",
+          "s": 0.82,
+          "e": 1.1
+        },
+        {
+          "w": "उससे",
+          "s": 1.2,
+          "e": 1.62
+        },
+        {
+          "w": "पहले",
+          "s": 1.62,
+          "e": 1.86
+        },
+        {
+          "w": "shift",
+          "s": 1.86,
+          "e": 2.08
+        },
+        {
+          "w": "करो,",
+          "s": 2.08,
+          "e": 2.36
+        },
+        {
+          "w": "comment",
+          "s": 2.56,
+          "e": 2.82
+        },
+        {
+          "w": "करो",
+          "s": 2.82,
+          "e": 3.1
+        },
+        {
+          "w": "Omni",
+          "s": 3.1,
+          "e": 3.36
+        },
+        {
+          "w": "One,",
+          "s": 3.36,
+          "e": 3.54
+        },
+        {
+          "w": "पूरा",
+          "s": 3.76,
+          "e": 4.18
+        },
+        {
+          "w": "Omni",
+          "s": 4.18,
+          "e": 4.42
+        },
+        {
+          "w": "One",
+          "s": 4.42,
+          "e": 4.52
+        },
+        {
+          "w": "OS",
+          "s": 4.52,
+          "e": 4.76
+        },
+        {
+          "w": "demo",
+          "s": 4.76,
+          "e": 4.94
+        },
+        {
+          "w": "link",
+          "s": 4.94,
+          "e": 5.22
+        },
+        {
+          "w": "आपके",
+          "s": 5.22,
+          "e": 5.78
+        },
+        {
+          "w": "DM",
+          "s": 5.78,
+          "e": 6.1
+        },
+        {
+          "w": "inbox",
+          "s": 6.1,
+          "e": 6.54
+        },
+        {
+          "w": "में",
+          "s": 6.54,
+          "e": 6.86
+        },
+        {
+          "w": "आ",
+          "s": 6.86,
+          "e": 7.04
+        },
+        {
+          "w": "जाएगा.",
+          "s": 7.04,
+          "e": 7.36
+        }
+      ],
+      "words": [
+        {
+          "word": "Competition",
+          "start": 0.0,
+          "end": 1.528,
+          "emph": false
+        },
+        {
+          "word": "se",
+          "start": 1.528,
+          "end": 1.805,
+          "emph": false
+        },
+        {
+          "word": "pehle",
+          "start": 1.805,
+          "end": 2.5,
+          "emph": false
+        },
+        {
+          "word": "shift",
+          "start": 2.5,
+          "end": 3.194,
+          "emph": true
+        },
+        {
+          "word": "karo!",
+          "start": 3.194,
+          "end": 3.749,
+          "emph": false
+        },
+        {
+          "word": "Comment",
+          "start": 3.749,
+          "end": 4.722,
+          "emph": false
+        },
+        {
+          "word": "“OMNIONE”",
+          "start": 4.722,
+          "end": 5.694,
+          "emph": true
+        },
+        {
+          "word": "—",
+          "start": 5.694,
+          "end": 5.971,
+          "emph": false
+        },
+        {
+          "word": "Demo",
+          "start": 5.971,
+          "end": 6.527,
+          "emph": false
+        },
+        {
+          "word": "DM",
+          "start": 6.527,
+          "end": 6.805,
+          "emph": true
+        },
+        {
+          "word": "mein!",
+          "start": 6.805,
+          "end": 7.36,
+          "emph": false
+        }
+      ]
+    }
+  ]
+}

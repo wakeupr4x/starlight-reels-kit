@@ -19,6 +19,25 @@ reels/2026-11-27-real-estate-viewing-vr/assets/audio/*
 reels/2026-11-27-real-estate-viewing-vr/renders/*
 !reels/2026-11-27-real-estate-viewing-vr/renders/starlight-real-estate-viewing-vr.mp4
 !reels/2026-11-27-real-estate-viewing-vr/renders/contact_sheet.jpg
+!reels/2026-11-29-omnione-white-ui-morph/
+reels/2026-11-29-omnione-white-ui-morph/*
+!reels/2026-11-29-omnione-white-ui-morph/index.html
+!reels/2026-11-29-omnione-white-ui-morph/compositions/
+!reels/2026-11-29-omnione-white-ui-morph/scripts/
+!reels/2026-11-29-omnione-white-ui-morph/assets/
+reels/2026-11-29-omnione-white-ui-morph/assets/*
+!reels/2026-11-29-omnione-white-ui-morph/assets/fonts/
+!reels/2026-11-29-omnione-white-ui-morph/assets/media/
+!reels/2026-11-29-omnione-white-ui-morph/assets/audio/
+reels/2026-11-29-omnione-white-ui-morph/assets/audio/*
+!reels/2026-11-29-omnione-white-ui-morph/assets/audio/vo/
+reels/2026-11-29-omnione-white-ui-morph/assets/audio/vo/*
+!reels/2026-11-29-omnione-white-ui-morph/assets/audio/vo/timing.json
+!reels/2026-11-29-omnione-white-ui-morph/renders/
+reels/2026-11-29-omnione-white-ui-morph/renders/*
+!reels/2026-11-29-omnione-white-ui-morph/renders/starlight-omnione-white-reel.mp4
+!reels/2026-11-29-omnione-white-ui-morph/renders/contact_sheet.jpg
+!reels/2026-11-29-omnione-white-ui-morph/renders/starlight-omnione-white-reel.srt
 output/
 
 # Temp audio & Python cache

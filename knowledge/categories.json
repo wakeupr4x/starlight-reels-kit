@@ -9,31 +9,37 @@
   "categories": {
     "products": {
       "label": "Starlight Products & Features",
-      "description": "Reels showcasing any Starlight product (currently 4 chatbots) or a specific platform capability (e.g., Workflow Studio, Curveball Guardian, Bill OCR, Website RAG, WhatsApp Sandbox).",
+      "description": "Reels showcasing any Starlight product (OmniOne Smart Real Estate OS, 4 live chatbots, or platform capabilities like Workflow Studio, Curveball Guardian, Bill OCR, Website RAG, WhatsApp Sandbox).",
       "knowledgeFiles": [
         "knowledge/used-ideas.md",
         "knowledge/products/_index.md",
+        "knowledge/products/omnione-smart-real-estate-os.md",
         "knowledge/products/bap-platform-core.md",
-        "knowledge/products/*.md"
+        "knowledge/products/*.md",
+        "references/README.md"
       ],
       "researchSkills": [
         ".agents/skills/07-strategy-and-ideation/starlight-viral-research/SKILL.md"
       ],
       "visualSkills": [
+        ".agents/skills/08-clients-and-brands/starlight-white-ui-morph/SKILL.md",
         ".agents/skills/08-clients-and-brands/starlight-hybrid-visual/SKILL.md",
         ".agents/skills/08-clients-and-brands/starlight-tech-services/SKILL.md",
         ".agents/skills/08-clients-and-brands/starlight-doc-style/SKILL.md",
+        ".agents/skills/02-short-form-reels/ui-morph-reel/SKILL.md",
         ".agents/skills/02-short-form-reels/video-editing-visual-language/SKILL.md"
       ],
       "engineSkills": [
         ".agents/skills/03-motion-and-code/hyperframes/SKILL.md"
       ],
       "visualTheme": {
-        "style": "hybrid-pov-frosted-obsidian-or-tactile-doc",
-        "palette": ["#F8FAFC", "#090B1A", "#047857", "#4F46E5", "#38BDF8", "#F59E0B"],
-        "editorCustomSkillSlot": ".agents/skills/08-clients-and-brands/starlight-hybrid-visual/SKILL.md"
+        "style": "white-studio-ui-morph",
+        "palette": ["#FFFFFF", "#F8FAFC", "#0F172A", "#AE001E", "#FC8A0C", "#A8CC0C", "#00BA90", "#24AEDE"],
+        "editorCustomSkillSlot": ".agents/skills/08-clients-and-brands/starlight-white-ui-morph/SKILL.md",
+        "referenceReel": "reels/2026-11-29-omnione-white-ui-morph/",
+        "referenceContactSheet": "references/contact-sheets/omnione-white-ui-morph-final-sheet.jpg"
       },
-      "ctaRule": "Comment product keyword (ESTATE / DOCTOR / STOCK / STAFF / DEMO) -> DM interactive demo link"
+      "ctaRule": "Comment product keyword (OMNIONE / ESTATE / DOCTOR / STOCK / STAFF / DEMO) -> DM interactive demo link"
     },
     "starlight": {
       "label": "About Starlight Company",
@@ -41,13 +47,15 @@
       "knowledgeFiles": [
         "knowledge/used-ideas.md",
         "knowledge/company/starlight-profile.md",
-        "knowledge/company/starlight-reels-blueprint.md"
+        "knowledge/company/starlight-reels-blueprint.md",
+        "references/README.md"
       ],
       "researchSkills": [
         ".agents/skills/07-strategy-and-ideation/starlight-viral-research/SKILL.md",
         ".agents/skills/07-strategy-and-ideation/generate-fresh-ideas/SKILL.md"
       ],
       "visualSkills": [
+        ".agents/skills/08-clients-and-brands/starlight-white-ui-morph/SKILL.md",
         ".agents/skills/02-short-form-reels/ui-morph-reel/SKILL.md",
         ".agents/skills/02-short-form-reels/saas-explainer-motion/SKILL.md",
         ".agents/skills/02-short-form-reels/video-editing-visual-language/SKILL.md"
@@ -56,9 +64,9 @@
         ".agents/skills/03-motion-and-code/hyperframes/SKILL.md"
       ],
       "visualTheme": {
-        "style": "light-mode-connected-ecosystem",
-        "palette": ["#F8FAFC", "#FFFFFF", "#0F172A", "#2563EB", "#10B981", "#F59E0B"],
-        "editorCustomSkillSlot": ".agents/skills/02-short-form-reels/ui-morph-reel/SKILL.md"
+        "style": "white-studio-ui-morph-or-connected-ecosystem",
+        "palette": ["#FFFFFF", "#F8FAFC", "#0F172A", "#AE001E", "#FC8A0C", "#A8CC0C", "#00BA90", "#24AEDE"],
+        "editorCustomSkillSlot": ".agents/skills/08-clients-and-brands/starlight-white-ui-morph/SKILL.md"
       },
       "ctaRule": "Visit starlight-india.com OR comment SYSTEM / BUILD for custom consultation"
     },

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en" data-composition-id="hud-overlays" data-composition-duration="75.14">
+  <head>
+    <meta charset="UTF-8" />
+    <title>White Studio Starlight Capsule & Rainbow Progress Bar (Zero Slide Numbers)</title>
+  </head>
+  <body>
+    <template>
+      <div id="root" data-composition-id="hud-overlays" data-duration="75.14" data-fps="30">
+        <style>
+          * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Helvetica Neue", sans-serif; }
+          #root {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            pointer-events: none;
+          }
+          /* TOP BRAND HUD cleanly inside 220px safe top margin & 35px horizontal safe margins */
+          .brand-hud {
+            position: absolute;
+            top: 222px;
+            left: 52px;
+            width: 976px;
+          }
+          .brand-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+          }
+          .brand-capsule {
+            display: inline-flex;
+            align-items: center;
+            gap: 14px;
+            padding: 8px 24px 8px 14px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.96);
+            border: 1.5px solid #E2E8F0;
+            box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+          }
+          .brand-capsule img {
+            width: 30px;
+            height: 30px;
+            object-fit: contain;
+          }
+          .brand-capsule span {
+            color: #0F172A;
+            font-size: 19px;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+          }
+          .os-tag {
+            font-size: 19px;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            padding: 8px 20px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.96);
+            border: 1.5px solid #E2E8F0;
+            color: #0284C7;
+            box-shadow: 0 6px 16px rgba(15, 23, 42, 0.05);
+          }
+          .prog-row {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+          }
+          .prog-track {
+            flex: 1;
+            height: 8px;
+            border-radius: 999px;
+            background: #E2E8F0;
+            overflow: hidden;
+          }
+          .prog-fill {
+            width: 100%;
+            height: 100%;
+            transform-origin: 0% 50%;
+            background: linear-gradient(90deg, #AE001E 0%, #FC8A0C 24%, #A8CC0C 48%, #00BA90 72%, #24AEDE 100%);
+          }
+          .prog-badge {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: #FFFFFF;
+            border: 2px solid #24AEDE;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: 0 6px 16px rgba(36, 174, 222, 0.16);
+          }
+        </style>
+
+        <div id="hud-clip" class="clip" data-start="0" data-duration="75.14" data-track-index="0" data-layout-ignore>
+          <!-- Subtle minimal architectural perimeter corner marks aligned to exact Instagram Reels safe zone -->
+          <svg viewBox="0 0 1080 1920" fill="none" style="position: absolute; inset: 0;">
+            <path d="M36 220 L74 220 M36 220 L36 258" stroke="rgba(15,23,42,0.14)" stroke-width="2" />
+            <path d="M1044 220 L1006 220 M1044 220 L1044 258" stroke="rgba(15,23,42,0.14)" stroke-width="2" />
+            <path d="M36 1466 L74 1466 M36 1466 L36 1428" stroke="rgba(15,23,42,0.14)" stroke-width="2" />
+          </svg>
+
+          <div class="brand-hud">
+            <div class="brand-row">
+              <div class="brand-capsule">
+                <img src="assets/media/logo-mark.png" alt="Starlight" />
+                <span>STARLIGHT TECH SERVICES</span>
+              </div>
+              <div class="os-tag">OMNIONE · REAL ESTATE OS</div>
+            </div>
+            <div class="prog-row">
+              <div class="prog-track">
+                <div id="hud-prog-fill" class="prog-fill"></div>
+              </div>
+              <div class="prog-badge">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <rect x="4" y="4" width="7" height="7" rx="2" stroke="#0F172A" stroke-width="2" />
+                  <rect x="13" y="4" width="7" height="7" rx="2" stroke="#24AEDE" stroke-width="2" />
+                  <rect x="4" y="13" width="7" height="7" rx="2" stroke="#00BA90" stroke-width="2" />
+                  <rect x="13" y="13" width="7" height="7" rx="2" stroke="#FC8A0C" stroke-width="2" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+        <script>
+          (function () {
+            var tl = gsap.timeline({ paused: true });
+            tl.fromTo("#hud-prog-fill", { scaleX: 0 }, { scaleX: 1, duration: 75.14, ease: "none" }, 0);
+            tl.seek(0);
+            window.__timelines = window.__timelines || {};
+            window.__timelines["hud-overlays"] = tl;
+          })();
+        </script>
+      </div>
+    </template>
+  </body>
+</html>

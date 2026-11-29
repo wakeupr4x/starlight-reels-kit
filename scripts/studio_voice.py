@@ -226,6 +226,120 @@ def synth_gemini_clip(idx: int, cid: str, tts_text: str, display_text: str, voic
     return fit_wav, actual_dur, words
 
 
+def is_voicestudio_alive(vs_url: str) -> bool:
+    try:
+        req = urllib.request.Request(vs_url.rstrip("/") + "/v1/audio/voices", method="GET")
+        with urllib.request.urlopen(req, timeout=2.0) as resp:
+            return resp.status == 200
+    except Exception:
+        return False
+
+
+def post_multipart(url: str, fields: dict, file_field: tuple) -> bytes:
+    """Send HTTP multipart/form-data request cleanly using stdlib only."""
+    boundary = f"----StarlightBoundary{int(time.time() * 1000)}"
+    chunks = []
+    for k, v in fields.items():
+        if v is None:
+            continue
+        chunks.append(f"--{boundary}\r\n".encode())
+        chunks.append(f'Content-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode("utf-8"))
+    if file_field:
+        fname_key, file_path = file_field
+        data = open(file_path, "rb").read()
+        chunks.append(f"--{boundary}\r\n".encode())
+        chunks.append(
+            f'Content-Disposition: form-data; name="{fname_key}"; filename="{os.path.basename(file_path)}"\r\n'
+            f"Content-Type: audio/wav\r\n\r\n".encode("utf-8")
+        )
+        chunks.append(data + b"\r\n")
+    chunks.append(f"--{boundary}--\r\n".encode())
+    body = b"".join(chunks)
+    req = urllib.request.Request(url, data=body, headers={"Content-Type": f"multipart/form-data; boundary={boundary}"})
+    with urllib.request.urlopen(req, timeout=180) as resp:
+        return resp.read()
+
+
+def synth_voicestudio_clip(
+    idx: int,
+    cid: str,
+    tts_text: str,
+    display_text: str,
+    voice_name: str,
+    clips_dir: str,
+    ffmpeg_bin: str,
+    vs_url: str,
+    language: str = "hi",
+    speed: float = 0.96,
+    seed: int = 105,
+    ref_audio: str = None,
+    ref_text: str = None,
+    target_dur: float = None,
+):
+    raw_wav = os.path.join(clips_dir, f"{idx:02d}_{cid}_raw.wav")
+    trim_wav = os.path.join(clips_dir, f"{idx:02d}_{cid}_trim.wav")
+    fit_wav = os.path.join(clips_dir, f"{idx:02d}_{cid}_fit.wav")
+
+    base_url = vs_url.rstrip("/")
+    if not os.path.exists(raw_wav):
+        if ref_audio and ref_text:
+            audio_bytes = post_multipart(
+                f"{base_url}/generate",
+                {
+                    "text": tts_text,
+                    "language": language,
+                    "ref_text": ref_text,
+                    "speed": f"{speed}",
+                    "seed": f"{seed}",
+                    "denoise": "true",
+                },
+                ("ref_audio", ref_audio),
+            )
+        else:
+            payload = json.dumps({
+                "model": "omnivoice",
+                "voice": voice_name,
+                "input": tts_text,
+                "language": language,
+                "response_format": "wav",
+                "speed": speed,
+                "seed": seed,
+                "denoise": True,
+            }).encode("utf-8")
+            req = urllib.request.Request(
+                f"{base_url}/v1/audio/speech",
+                data=payload,
+                headers={"Content-Type": "application/json"},
+            )
+            with urllib.request.urlopen(req, timeout=180) as resp:
+                audio_bytes = resp.read()
+        with open(raw_wav, "wb") as f:
+            f.write(audio_bytes)
+
+    subprocess.run(
+        [
+            ffmpeg_bin, "-y", "-i", raw_wav,
+            "-af", "silenceremove=start_periods=1:start_duration=0.02:start_threshold=-40dB,"
+                   "areverse,silenceremove=start_periods=1:start_duration=0.02:start_threshold=-40dB,areverse,"
+                   "silenceremove=stop_periods=-1:stop_duration=0.28:stop_threshold=-42dB:detection=peak",
+            "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le", trim_wav,
+        ],
+        check=True, capture_output=True,
+    )
+    raw_dur = get_wav_duration(trim_wav)
+    tempo = 1.0
+    if target_dur and raw_dur > target_dur:
+        tempo = min(1.20, (raw_dur / target_dur) * 1.01)
+
+    subprocess.run(
+        [ffmpeg_bin, "-y", "-i", trim_wav, "-af", f"atempo={tempo:.4f}", "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le", fit_wav],
+        check=True, capture_output=True,
+    )
+    actual_dur = get_wav_duration(fit_wav)
+    words = align_words_rms(fit_wav, display_text)
+    return fit_wav, actual_dur, words
+
+
 async def synth_edge_clip(idx: int, cid: str, text: str, voice: str, rate: str, clips_dir: str, ffmpeg_bin: str):
     import edge_tts
 
@@ -266,16 +380,56 @@ async def synth_edge_clip(idx: int, cid: str, text: str, voice: str, rate: str, 
     return wav_path, actual_dur, adjusted
 
 
-async def build(spec_path: str, out_dir: str, ffmpeg_bin: str = "ffmpeg", engine: str = "auto", voice_override: str = None):
+async def build(
+    spec_path: str,
+    out_dir: str,
+    ffmpeg_bin: str = "ffmpeg",
+    engine: str = "auto",
+    voice_override: str = None,
+    vs_url: str = None,
+    ref_audio: str = None,
+    ref_text: str = None,
+    language: str = "hi",
+    speed: float = 0.96,
+):
     with open(spec_path, "r", encoding="utf-8") as f:
         spec = json.load(f)
 
+    vs_endpoint = vs_url or os.environ.get("VOICESTUDIO_URL", "http://127.0.0.1:3900")
     api_key = load_gemini_api_key()
-    use_gemini = (engine == "gemini") or (engine == "auto" and bool(api_key))
-    if use_gemini and not api_key:
-        raise RuntimeError("GEMINI_API_KEY is required when --engine gemini is forced")
+    vs_alive = is_voicestudio_alive(vs_endpoint)
 
-    voice = voice_override or (spec.get("geminiVoice", "Charon") if use_gemini else spec.get("voice", "en-IN-PrabhatNeural"))
+    if engine == "voicestudio":
+        if not vs_alive:
+            raise RuntimeError(
+                f"VoiceStudio server not reachable at {vs_endpoint}. Start VoiceStudio or pass --engine gemini with GEMINI_API_KEY."
+            )
+        chosen_engine = "voicestudio"
+    elif engine == "gemini":
+        if not api_key:
+            raise RuntimeError("GEMINI_API_KEY is required when --engine gemini is set")
+        chosen_engine = "gemini"
+    elif engine == "edge":
+        chosen_engine = "edge"
+    else:
+        if vs_alive:
+            chosen_engine = "voicestudio"
+        elif api_key:
+            chosen_engine = "gemini"
+        else:
+            chosen_engine = "edge"
+
+    if chosen_engine == "voicestudio":
+        voice = voice_override or spec.get("voicestudioVoice", "test-1")
+    elif chosen_engine == "gemini":
+        voice = voice_override or spec.get("geminiVoice", "Charon")
+    else:
+        voice = voice_override or spec.get("voice", "en-IN-PrabhatNeural")
+
+    spec_ref_audio = ref_audio or spec.get("refAudio")
+    spec_ref_text = ref_text or spec.get("refText")
+    spec_lang = language or spec.get("language", "hi")
+    spec_speed = float(spec.get("speed", speed))
     rate = spec.get("rate", "+13%")
     segments_spec = spec["segments"]
 
@@ -299,10 +453,17 @@ async def build(spec_path: str, out_dir: str, ffmpeg_bin: str = "ffmpeg", engine
         role = seg.get("role", cid)
         display_text = seg["text"]
         tts_text = seg.get("ttsText") or display_text
-        gap_after = float(seg.get("gapAfter", 0.20))
+        gap_after = float(seg.get("gapAfter", 0.28 if chosen_engine == "voicestudio" else 0.20))
         target_dur = seg.get("targetDuration")
+        seg_seed = int(seg.get("seed", 100 * idx + 5))
+        seg_speed = float(seg.get("speed", spec_speed))
 
-        if use_gemini:
+        if chosen_engine == "voicestudio":
+            wav_path, clip_dur, words = synth_voicestudio_clip(
+                idx, cid, tts_text, display_text, voice, clips_dir, ffmpeg_bin,
+                vs_endpoint, spec_lang, seg_speed, seg_seed, spec_ref_audio, spec_ref_text, target_dur
+            )
+        elif chosen_engine == "gemini":
             wav_path, clip_dur, words = synth_gemini_clip(idx, cid, tts_text, display_text, voice, clips_dir, ffmpeg_bin, api_key, target_dur)
         else:
             wav_path, clip_dur, words = await synth_edge_clip(idx, cid, display_text, voice, rate, clips_dir, ffmpeg_bin)
@@ -349,12 +510,19 @@ async def build(spec_path: str, out_dir: str, ffmpeg_bin: str = "ffmpeg", engine
     voice_dur = get_wav_duration(voice_wav)
     total_dur = round(max(12.0, voice_dur + 0.6), 2)
 
+    engine_name = {
+        "voicestudio": "voicestudio-omnivoice",
+        "gemini": "gemini-2.5-flash-preview-tts",
+        "edge": "edge-tts",
+    }[chosen_engine]
+    rate_label = f"{spec_speed:.2f}x" if chosen_engine == "voicestudio" else ("0.96x" if chosen_engine == "gemini" else rate)
+
     timing_json = os.path.join(out_dir, "timing.json")
     with open(timing_json, "w", encoding="utf-8") as f:
         json.dump({
-            "engine": "gemini-2.5-flash-preview-tts" if use_gemini else "edge-tts",
+            "engine": engine_name,
             "voice": voice,
-            "rate": "0.96x" if use_gemini else rate,
+            "rate": rate_label,
             "voiceDuration": round(voice_dur, 3),
             "totalDuration": total_dur,
             "segments": segments,
@@ -366,7 +534,7 @@ async def build(spec_path: str, out_dir: str, ffmpeg_bin: str = "ffmpeg", engine
     with open(captions_js, "w", encoding="utf-8") as f:
         f.write("window.__CAPTIONS = " + json.dumps(captions, indent=2, ensure_ascii=False) + ";\n")
 
-    mode_lbl = f"Gemini TTS ({voice})" if use_gemini else f"Edge-TTS ({voice})"
+    mode_lbl = f"{engine_name} ({voice})"
     print(f"[StudioVoice] {mode_lbl} -> voice_clean.wav ({total_dur:.2f}s) | segments={len(segments)} | words={len(all_words)} | captions={len(captions)}")
 
 
@@ -375,7 +543,15 @@ if __name__ == "__main__":
     parser.add_argument("--spec", required=True)
     parser.add_argument("--out-dir", required=True)
     parser.add_argument("--ffmpeg", default="ffmpeg")
-    parser.add_argument("--engine", default="auto", choices=["auto", "gemini", "edge"])
+    parser.add_argument("--engine", default="auto", choices=["auto", "voicestudio", "gemini", "edge"])
     parser.add_argument("--voice", default=None)
+    parser.add_argument("--voicestudio-url", default=None)
+    parser.add_argument("--ref-audio", default=None)
+    parser.add_argument("--ref-text", default=None)
+    parser.add_argument("--language", default="hi")
+    parser.add_argument("--speed", type=float, default=0.96)
     args = parser.parse_args()
-    asyncio.run(build(args.spec, args.out_dir, args.ffmpeg, args.engine, args.voice))
+    asyncio.run(build(
+        args.spec, args.out_dir, args.ffmpeg, args.engine, args.voice,
+        args.voicestudio_url, args.ref_audio, args.ref_text, args.language, args.speed,
+    ))

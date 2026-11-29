@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "total_skills": 42,
+  "total_skills": 43,
   "categories": {
     "01-video-production": [
       "argo-guide",
@@ -58,7 +58,8 @@
     "08-clients-and-brands": [
       "starlight-doc-style",
       "starlight-hybrid-visual",
-      "starlight-tech-services"
+      "starlight-tech-services",
+      "starlight-white-ui-morph"
     ]
   },
   "skills": [
@@ -429,7 +430,7 @@
       "path": "08-clients-and-brands/starlight-hybrid-visual/SKILL.md",
       "files": 1,
       "has_resources": false,
-      "description": "Combined visual storytelling and production skill for Starlight Tech Services (starlight-india.com) vertical 9:16 reels combining tactile documentary depth (starlight-doc-style principles), dual-world frosted/obsidian UI explainers (learned frame-by-frame from Video-20691, Video-62639, Video-62659), and video-editing-visual-language. Use when producing Starlight SaaS/AI/real-estate POV reels, WhatsApp & calendar automation demos, or hybrid documentary-meets-UI vertical videos."
+      "description": "Combined documentary and ui-morph-reel storytelling system for Starlight Tech Services (starlight-india.com) using Helvetica typography strictly, a disciplined 3-4 color palette, Starlight rainbow progress HUD, symmetric component padding, shallow DoF background focus separation, and HyperFrames + VoiceStudio/Gemini TTS."
     },
     {
       "id": "starlight-tech-services",
@@ -438,7 +439,16 @@
       "path": "08-clients-and-brands/starlight-tech-services/SKILL.md",
       "files": 5,
       "has_resources": true,
-      "description": "Master creative and technical brand skill for Starlight Tech Services Pvt Ltd (starlight-india.com) vertical 9:16 documentary and motion-graphics reels, color tokens, typography, HyperFrames, VoiceStudio SAHU, and real recorded Foley."
+      "description": "Master creative and technical brand skill for Starlight Tech Services Pvt Ltd (starlight-india.com) vertical 9:16 documentary, UI-morph, and motion-graphics reels using Helvetica typography only, disciplined 3-4 color palette, Starlight rainbow progress HUD, symmetric layouts, HyperFrames, VoiceStudio/Gemini TTS, and real recorded Foley."
+    },
+    {
+      "id": "starlight-white-ui-morph",
+      "folder": "starlight-white-ui-morph",
+      "category": "08-clients-and-brands",
+      "path": "08-clients-and-brands/starlight-white-ui-morph/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Current production visual and motion style for Starlight Tech Services (starlight-india.com) clean White Studio UI-Morph vertical 9:16 reels (validated on OmniOne Smart Real Estate OS). Uses pure white dot-matrix canvas, exact Starlight logo spectrum colors, Helvetica Neue only, card-free floating top captions, expanded IG Reels safe zone (y=436..1396px), zero slide numbers or unverified TM marks, fluid cross-act morphs, and dual VoiceStudio or Google AI Studio Gemini TTS narration at -14 LUFS."
     }
   ]
 }

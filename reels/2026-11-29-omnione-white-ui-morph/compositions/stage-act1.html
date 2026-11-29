@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en" data-composition-id="stage-act1" data-composition-duration="37.20">
+  <head>
+    <meta charset="UTF-8" />
+    <title>White Studio UI-Morph Act 1 (Beats 01–05)</title>
+  </head>
+  <body>
+    <template>
+      <div id="root" data-composition-id="stage-act1" data-duration="37.20" data-fps="30">
+        <style>
+          * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Helvetica Neue", sans-serif; }
+          #root {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            perspective: 1400px;
+            background: transparent;
+          }
+          .bloom { position: absolute; left: 50%; top: 48%; width: 880px; height: 880px; transform: translate(-50%, -50%); border-radius: 50%; filter: blur(78px); opacity: 0.9; pointer-events: none; }
+          .stage { position: absolute; top: 436px; left: 72px; width: 880px; height: 960px; transform-style: preserve-3d; }
+          .layer { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; opacity: 0; visibility: hidden; }
+          .ui-card { background: #FFFFFF; border: 1.5px solid #E2E8F0; border-radius: 28px; box-shadow: 0 24px 52px rgba(15, 23, 42, 0.09); }
+
+          .b1-wrap { width: 100%; height: 840px; display: flex; align-items: center; justify-content: space-between; gap: 26px; }
+          .b1-os { flex: 1.15; height: 790px; padding: 26px; border: 2.5px solid #24AEDE; display: flex; flex-direction: column; justify-content: space-between; transform: perspective(1000px) rotateY(4deg); }
+          .b1-crm { flex: 0.85; height: 670px; padding: 24px; background: #FFFDFD; border: 2px solid #FCA5A5; display: flex; flex-direction: column; justify-content: space-between; transform: perspective(1000px) rotateY(-5deg); }
+
+          .b2-wrap { width: 100%; height: 870px; display: flex; flex-direction: column; justify-content: space-between; gap: 28px; }
+          .b2-fan { display: flex; justify-content: space-between; align-items: center; gap: 20px; height: 430px; }
+          .b2-card { flex: 1; height: 390px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; }
+
+          .b3-wrap { position: relative; width: 880px; height: 900px; }
+          .b3-hub { position: absolute; left: 292px; top: 278px; width: 296px; height: 296px; border-radius: 56px; border: 3px solid #E2E8F0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 10px; z-index: 6; }
+          .b3-mod { position: absolute; width: 274px; padding: 22px 20px; border-radius: 22px; z-index: 8; }
+
+          .b4-wrap { width: 100%; height: 860px; display: flex; align-items: center; justify-content: space-between; gap: 26px; }
+          .b4-left { width: 320px; height: 740px; display: flex; flex-direction: column; justify-content: space-between; }
+          .b4-portal { flex: 1; height: 800px; padding: 22px; border: 2.5px solid #24AEDE; display: flex; flex-direction: column; justify-content: space-between; }
+
+          .b5-wrap { width: 100%; height: 880px; display: flex; align-items: center; justify-content: space-between; gap: 26px; }
+          .phone-shell { width: 492px; height: 870px; border-radius: 44px; border: 4.5px solid #0F172A; padding: 14px; background: #FFFFFF; box-shadow: 0 28px 64px rgba(15, 23, 42, 0.14); display: flex; flex-direction: column; flex-shrink: 0; }
+          .phone-scr { flex: 1; border-radius: 32px; background: #F8FAFC; border: 1.5px solid #E2E8F0; display: flex; flex-direction: column; overflow: hidden; }
+          .reply-slot { position: relative; width: 100%; height: 220px; }
+          .wa-msg-in { align-self: flex-start; max-width: 88%; background: #FFFFFF; border: 1.5px solid #E2E8F0; padding: 16px 20px; border-radius: 20px 20px 20px 6px; box-shadow: 0 6px 16px rgba(15,23,42,0.06); opacity: 0; }
+          .wa-typing { position: absolute; top: 0; right: 0; display: inline-flex; align-items: center; gap: 10px; padding: 14px 20px; border-radius: 20px 20px 6px 20px; background: rgba(36,174,222,0.14); border: 1.5px solid #24AEDE; opacity: 0; }
+          .wa-bot-msg { position: absolute; top: 0; right: 0; width: 95%; background: #0284C7; color: #FFFFFF; padding: 16px 18px; border-radius: 20px 20px 6px 20px; box-shadow: 0 12px 28px rgba(2,132,199,0.28); opacity: 0; }
+          .wa-slot-msg { align-self: flex-end; width: 94%; background: #FFFFFF; border: 3px solid #00BA90; padding: 16px 20px; border-radius: 20px 20px 6px 20px; box-shadow: 0 10px 24px rgba(0,186,144,0.16); opacity: 0; }
+        </style>
+
+        <div id="act1-clip" class="clip" data-start="0" data-duration="37.20" data-track-index="0">
+          <div id="halo-1" class="bloom" style="background: rgba(36,174,222,0.14);" data-layout-ignore></div>
+
+          <div class="stage" data-layout-allow-overflow>
+            <!-- BEAT 01: 2.5D SPLIT RACE -->
+            <div id="layer-01" class="layer" style="opacity: 1; visibility: visible;">
+              <div class="b1-wrap">
+                <div id="b1-os" class="ui-card b1-os" data-layout-allow-overlap>
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="padding: 8px 16px; border-radius: 999px; background: rgba(36,174,222,0.12); color: #0284C7; font-size: 20px; font-weight: 700;" data-layout-ignore>AI REAL ESTATE OS</span>
+                    <span style="padding: 8px 16px; border-radius: 999px; background: #00BA90; color: #FFFFFF; font-size: 20px; font-weight: 700;" data-layout-ignore>● AHEAD</span>
+                  </div>
+                  <img src="assets/media/white_tower_cantilever.jpg" alt="Modern white tower" style="width: 100%; height: 390px; object-fit: cover; border-radius: 20px;" />
+                  <div style="padding: 18px; border-radius: 18px; background: #F8FAFC; border: 1.5px solid #E2E8F0;">
+                    <svg viewBox="0 0 380 120" width="380" height="120" style="width: 100%; height: auto;">
+                      <defs><linearGradient id="b1g" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#00BA90" stop-opacity="0.34" /><stop offset="100%" stop-color="#24AEDE" stop-opacity="0.02" /></linearGradient></defs>
+                      <path d="M12 102 C90 96, 175 72, 245 44 C295 26, 336 16, 368 12 L368 112 L12 112 Z" fill="url(#b1g)" />
+                      <path id="b1-line" d="M12 102 C90 96, 175 72, 245 44 C295 26, 336 16, 368 12" fill="none" stroke="#00BA90" stroke-width="6" stroke-linecap="round" />
+                      <circle id="b1-dot" cx="368" cy="12" r="10" fill="#24AEDE" stroke="#FFFFFF" stroke-width="4" />
+                    </svg>
+                    <div style="font-size: 29px; font-weight: 700; color: #0F172A; margin-top: 6px;">Market Leaders Ahead</div>
+                  </div>
+                </div>
+
+                <div id="b1-crm" class="ui-card b1-crm" data-layout-allow-overlap>
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="padding: 8px 16px; border-radius: 999px; background: rgba(174,0,30,0.10); color: #AE001E; font-size: 20px; font-weight: 700;" data-layout-ignore>BASIC CRM</span>
+                    <span style="font-size: 20px; font-weight: 700; color: #AE001E;" data-layout-ignore>LAG</span>
+                  </div>
+                  <div style="display: flex; flex-direction: column; gap: 14px;">
+                    <div style="padding: 16px; border-radius: 14px; background: #F8FAFC; border: 1px solid #E2E8F0; font-size: 23px; font-weight: 500; color: #475569;" data-layout-ignore>Lead #402 · Unsynced</div>
+                    <div style="padding: 16px; border-radius: 14px; background: #F8FAFC; border: 1px solid #E2E8F0; font-size: 23px; font-weight: 500; color: #475569;" data-layout-ignore>WhatsApp · Manual</div>
+                    <div style="padding: 16px; border-radius: 14px; background: #FEF2F2; border: 1.5px solid #FCA5A5; font-size: 24px; color: #AE001E; font-weight: 700;" data-layout-ignore>Follow-up Dropped</div>
+                  </div>
+                  <svg viewBox="0 0 280 90" width="280" height="90" style="width: 100%; height: auto;">
+                    <path id="b1-bad" d="M12 24 C80 30, 165 54, 266 76" fill="none" stroke="#AE001E" stroke-width="5.5" stroke-dasharray="12 10" stroke-linecap="round" />
+                  </svg>
+                  <div id="b1-fail" style="text-align: center; padding: 14px; border-radius: 14px; background: #AE001E; color: #FFFFFF; font-size: 28px; font-weight: 700;">Not Enough</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- BEAT 02: EXPLODED FAN -> RAINBOW SLIDER -->
+            <div id="layer-02" class="layer">
+              <div class="b2-wrap">
+                <div class="b2-fan">
+                  <div id="b2-c1" class="ui-card b2-card" style="border-top: 7px solid #FC8A0C; transform: rotate(-3deg);" data-layout-allow-overlap>
+                    <img src="assets/media/white_skyline_modern.jpg" alt="Ad portals" style="width: 100%; height: 185px; object-fit: cover; border-radius: 16px;" />
+                    <div style="font-size: 28px; font-weight: 700; color: #0F172A;">Ad Portals</div>
+                    <div style="padding: 8px 12px; border-radius: 999px; background: rgba(174,0,30,0.10); color: #AE001E; font-size: 20px; font-weight: 700; text-align: center;" data-layout-ignore>SILOED CSV</div>
+                  </div>
+                  <div id="b2-c2" class="ui-card b2-card" style="border-top: 7px solid #00BA90;" data-layout-allow-overlap>
+                    <div style="height: 185px; border-radius: 16px; background: #ECFDF5; border: 1.5px solid #A7F3D0; padding: 16px; display: flex; flex-direction: column; justify-content: center; gap: 12px;">
+                      <div style="background: #FFFFFF; padding: 10px 14px; border-radius: 12px; font-size: 21px; font-weight: 700; color: #0F172A;" data-layout-ignore>“Site visit kab?”</div>
+                      <div style="background: #FEE2E2; padding: 8px 12px; border-radius: 10px; font-size: 20px; font-weight: 700; color: #AE001E;" data-layout-ignore>No reply 4 hrs</div>
+                    </div>
+                    <div style="font-size: 28px; font-weight: 700; color: #0F172A;">WhatsApp</div>
+                    <div style="padding: 8px 12px; border-radius: 999px; background: rgba(174,0,30,0.10); color: #AE001E; font-size: 20px; font-weight: 700; text-align: center;" data-layout-ignore>UNTRACKED</div>
+                  </div>
+                  <div id="b2-c3" class="ui-card b2-card" style="border-top: 7px solid #AE001E; transform: rotate(3deg);" data-layout-allow-overlap>
+                    <div style="height: 185px; border-radius: 16px; background: #FEF2F2; border: 1.5px solid #FECACA; padding: 18px; display: flex; flex-direction: column; justify-content: center; gap: 14px;">
+                      <div style="display: flex; justify-content: space-between; font-size: 22px; font-weight: 700; color: #AE001E;" data-layout-ignore><span>BILLING</span><span>WAIT</span></div>
+                      <div style="height: 12px; border-radius: 6px; background: #FCA5A5;"></div>
+                      <div style="height: 12px; border-radius: 6px; background: #FECACA; width: 72%;"></div>
+                    </div>
+                    <div style="font-size: 28px; font-weight: 700; color: #0F172A;">Billing</div>
+                    <div style="padding: 8px 12px; border-radius: 999px; background: rgba(174,0,30,0.10); color: #AE001E; font-size: 20px; font-weight: 700; text-align: center;" data-layout-ignore>MANUAL</div>
+                  </div>
+                </div>
+
+                <div id="b2-slider-card" class="ui-card" style="padding: 38px 36px; display: flex; flex-direction: column; gap: 32px;" data-layout-allow-overlap>
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="font-size: 22px; font-weight: 700; letter-spacing: 0.08em; color: #475569;" data-layout-ignore>AUTOMATION SHIFT</span>
+                    <span style="padding: 8px 20px; border-radius: 999px; background: #24AEDE; color: #FFFFFF; font-size: 21px; font-weight: 700;" data-layout-ignore>FULL NECESSITY</span>
+                  </div>
+                  <div style="position: relative; height: 28px; border-radius: 999px; background: #E2E8F0;">
+                    <div id="b2-sfill" style="width: 100%; height: 100%; border-radius: 999px; transform-origin: 0% 50%; background: linear-gradient(90deg, #AE001E 0%, #FC8A0C 32%, #A8CC0C 60%, #00BA90 80%, #24AEDE 100%);"></div>
+                    <div id="b2-thumb" style="position: absolute; left: 20px; top: -15px; width: 58px; height: 58px; border-radius: 50%; background: #FFFFFF; border: 6px solid #24AEDE; box-shadow: 0 10px 24px rgba(36,174,222,0.38);"></div>
+                  </div>
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="font-size: 24px; font-weight: 700; color: #64748B;" data-layout-ignore>01 LUXURY</span>
+                    <span style="font-size: 24px; font-weight: 700; color: #0284C7;" data-layout-ignore>02 ADVANTAGE</span>
+                    <span style="font-size: 30px; font-weight: 700; color: #0F172A;">03 NECESSITY</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- BEAT 03: STARLIGHT HEX CREST & 6 MODULES -->
+            <div id="layer-03" class="layer">
+              <div class="b3-wrap">
+                <svg viewBox="0 0 880 900" width="880" height="900" style="position: absolute; inset: 0;">
+                  <circle id="b3-ring" cx="440" cy="426" r="290" fill="none" stroke="#E2E8F0" stroke-width="2.5" stroke-dasharray="10 10" style="transform-origin: 440px 426px;" />
+                  <g id="b3-spokes">
+                    <line x1="440" y1="426" x2="156" y2="128" stroke="#24AEDE" stroke-width="4.5" />
+                    <line x1="440" y1="426" x2="724" y2="128" stroke="#0284C7" stroke-width="4.5" />
+                    <line x1="440" y1="426" x2="126" y2="426" stroke="#00BA90" stroke-width="4.5" />
+                    <line x1="440" y1="426" x2="754" y2="426" stroke="#A8CC0C" stroke-width="4.5" />
+                    <line x1="440" y1="426" x2="156" y2="724" stroke="#FC8A0C" stroke-width="4.5" />
+                    <line x1="440" y1="426" x2="724" y2="724" stroke="#AE001E" stroke-width="4.5" />
+                  </g>
+                </svg>
+
+                <div id="b3-hub" class="ui-card b3-hub" data-layout-allow-overlap>
+                  <img src="assets/media/logo-mark.png" alt="Starlight Mark" style="width: 86px; height: 86px; object-fit: contain;" />
+                  <div style="font-size: 44px; font-weight: 700; color: #0F172A;">OmniOne</div>
+                  <div style="padding: 6px 16px; border-radius: 999px; background: #F1F5F9; font-size: 18px; font-weight: 700; color: #475569; letter-spacing: 0.08em;" data-layout-ignore>SMART REAL ESTATE OS</div>
+                </div>
+
+                <div id="b3-m1" class="ui-card b3-mod" style="left: 16px; top: 54px; border-left: 8px solid #24AEDE;" data-layout-allow-overlap>
+                  <div style="font-size: 19px; font-weight: 700; color: #0284C7;" data-layout-ignore>ACQUIRE &amp; SYNC</div>
+                  <div style="font-size: 28px; font-weight: 700; margin-top: 4px;">Portals &amp; Ads</div>
+                </div>
+                <div id="b3-m2" class="ui-card b3-mod" style="right: 16px; top: 54px; border-left: 8px solid #0284C7;" data-layout-allow-overlap>
+                  <div style="font-size: 19px; font-weight: 700; color: #0284C7;" data-layout-ignore>DISCOVER &amp; BOOK</div>
+                  <div style="font-size: 28px; font-weight: 700; margin-top: 4px;">3D Buyer Portal</div>
+                </div>
+                <div id="b3-m3" class="ui-card b3-mod" style="left: 0px; top: 356px; width: 258px; border-left: 8px solid #00BA90;" data-layout-allow-overlap>
+                  <div style="font-size: 19px; font-weight: 700; color: #047857;" data-layout-ignore>24/7 ENGAGE</div>
+                  <div style="font-size: 28px; font-weight: 700; margin-top: 4px;">AI Chatbot</div>
+                </div>
+                <div id="b3-m4" class="ui-card b3-mod" style="right: 0px; top: 356px; width: 258px; border-left: 8px solid #A8CC0C;" data-layout-allow-overlap>
+                  <div style="font-size: 19px; font-weight: 700; color: #4D7C0F;" data-layout-ignore>SMART ROUTE</div>
+                  <div style="font-size: 28px; font-weight: 700; margin-top: 4px;">CRM Pipeline</div>
+                </div>
+                <div id="b3-m5" class="ui-card b3-mod" style="left: 16px; top: 658px; border-left: 8px solid #FC8A0C;" data-layout-allow-overlap>
+                  <div style="font-size: 19px; font-weight: 700; color: #EA580C;" data-layout-ignore>UPDATE &amp; BILL</div>
+                  <div style="font-size: 28px; font-weight: 700; margin-top: 4px;">Site Progress</div>
+                </div>
+                <div id="b3-m6" class="ui-card b3-mod" style="right: 16px; top: 658px; border-left: 8px solid #AE001E;" data-layout-allow-overlap>
+                  <div style="font-size: 19px; font-weight: 700; color: #AE001E;" data-layout-ignore>MEASURE ROI</div>
+                  <div style="font-size: 28px; font-weight: 700; margin-top: 4px;">Sales &amp; MIS</div>
+                </div>
+
+                <div id="b3-pill" style="position: absolute; bottom: 18px; left: 90px; width: 700px; padding: 18px 28px; border-radius: 999px; background: #0F172A; color: #FFFFFF; text-align: center; font-size: 24px; font-weight: 700; letter-spacing: 0.08em;" data-layout-ignore>1 ECOSYSTEM · 6 UNIFIED REAL ESTATE MODULES</div>
+              </div>
+            </div>
+
+            <!-- BEAT 04: PORTALS SYNC + 3D INTERIOR PORTAL -->
+            <div id="layer-04" class="layer">
+              <div class="b4-wrap">
+                <div class="b4-left">
+                  <div id="b4-p1" class="ui-card" style="padding: 26px; border-left: 8px solid #FC8A0C; border-radius: 22px;" data-layout-allow-overlap>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                      <span style="font-size: 30px; font-weight: 700;">99acres</span>
+                      <span style="padding: 6px 14px; border-radius: 999px; background: #FFF7ED; color: #EA580C; font-size: 18px; font-weight: 700;" data-layout-ignore>SYNC</span>
+                    </div>
+                    <div style="font-size: 22px; color: #475569; margin-top: 8px;" data-layout-ignore>Enquiries Auto-Synced</div>
+                  </div>
+                  <div id="b4-p2" class="ui-card" style="padding: 26px; border-left: 8px solid #00BA90; border-radius: 22px;" data-layout-allow-overlap>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                      <span style="font-size: 30px; font-weight: 700;">MagicBricks</span>
+                      <span style="padding: 6px 14px; border-radius: 999px; background: #ECFDF5; color: #047857; font-size: 18px; font-weight: 700;" data-layout-ignore>LIVE</span>
+                    </div>
+                    <div style="font-size: 22px; color: #475569; margin-top: 8px;" data-layout-ignore>Inventory Connected</div>
+                  </div>
+                  <div id="b4-p3" class="ui-card" style="padding: 26px; border-left: 8px solid #24AEDE; border-radius: 22px;" data-layout-allow-overlap>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                      <span style="font-size: 28px; font-weight: 700;">Meta Ads</span>
+                      <span style="padding: 6px 14px; border-radius: 999px; background: #F0F9FF; color: #0284C7; font-size: 18px; font-weight: 700;" data-layout-ignore>DIRECT</span>
+                    </div>
+                    <div style="font-size: 22px; color: #475569; margin-top: 8px;" data-layout-ignore>Seedhe Campaign Feed</div>
+                  </div>
+                </div>
+
+                <div id="b4-portal" class="ui-card b4-portal" data-layout-allow-overlap>
+                  <div style="display: flex; justify-content: space-between; align-items: center; padding: 6px 8px;">
+                    <span style="font-size: 21px; font-weight: 700; color: #0284C7; letter-spacing: 0.06em;" data-layout-ignore>3D BUYER PORTAL</span>
+                    <span style="padding: 6px 14px; border-radius: 999px; background: #F1F5F9; font-size: 18px; font-weight: 700; color: #0F172A;" data-layout-ignore>360° LIVE</span>
+                  </div>
+                  <div style="position: relative; width: 100%; height: 470px; border-radius: 20px; overflow: hidden; border: 1.5px solid #E2E8F0;">
+                    <img id="b4-img" src="assets/media/white_interior_3d.jpg" alt="3D Walkthrough Living Room" style="width: 100%; height: 100%; object-fit: cover;" />
+                    <div id="b4-fp" style="position: absolute; right: 16px; bottom: 16px; width: 196px; padding: 14px; border-radius: 16px; background: rgba(255,255,255,0.96); border: 2px solid #24AEDE; box-shadow: 0 10px 24px rgba(15,23,42,0.16);">
+                      <svg viewBox="0 0 140 86" width="166" height="82">
+                        <rect x="4" y="4" width="132" height="78" fill="none" stroke="#0F172A" stroke-width="2.5" />
+                        <line x1="66" y1="4" x2="66" y2="82" stroke="#24AEDE" stroke-width="2.5" />
+                        <line x1="66" y1="44" x2="136" y2="44" stroke="#00BA90" stroke-width="2.5" />
+                      </svg>
+                      <div style="font-size: 16px; font-weight: 700; text-align: center; color: #0F172A;" data-layout-ignore>3BHK FLOORPLAN</div>
+                    </div>
+                  </div>
+                  <div id="b4-ebk" style="display: flex; justify-content: space-between; align-items: center; gap: 14px; padding: 18px 20px; border-radius: 18px; background: #0F172A; color: #FFFFFF;">
+                    <div>
+                      <div style="font-size: 28px; font-weight: 700;">Unit 1402</div>
+                      <div style="font-size: 19px; color: #38BDF8;" data-layout-ignore>Direct Booking Portal</div>
+                    </div>
+                    <div id="b4-btn" style="padding: 12px 20px; border-radius: 14px; background: #047857; color: #FFFFFF; font-size: 28px; font-weight: 700; white-space: nowrap;">✓ e-Book</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- BEAT 05: LIVE MOBILE WHATSAPP AI CHAT + 2.0s DIAL -->
+            <div id="layer-05" class="layer">
+              <div class="b5-wrap">
+                <div id="b5-phone" class="phone-shell" data-layout-allow-overlap>
+                  <div class="phone-scr" data-layout-ignore>
+                    <div style="padding: 18px 20px; background: #FFFFFF; border-bottom: 1.5px solid #E2E8F0; display: flex; justify-content: space-between; align-items: center;">
+                      <div style="display: flex; align-items: center; gap: 12px;">
+                        <div style="width: 48px; height: 48px; border-radius: 50%; background: #F0F9FF; border: 2px solid #24AEDE; display: flex; align-items: center; justify-content: center;">
+                          <img src="assets/media/logo-mark.png" alt="OmniOne AI" style="width: 30px; height: 30px;" />
+                        </div>
+                        <div>
+                          <div style="font-size: 24px; font-weight: 700; color: #0F172A;">OmniOne AI Bot</div>
+                          <div style="font-size: 16px; font-weight: 700; color: #00BA90;">● WHATSAPP &amp; WEB 24/7</div>
+                        </div>
+                      </div>
+                      <span style="padding: 6px 12px; border-radius: 999px; background: #ECFDF5; color: #047857; font-size: 16px; font-weight: 700;">LIVE</span>
+                    </div>
+
+                    <div style="flex: 1; padding: 20px; display: flex; flex-direction: column; justify-content: flex-start; gap: 18px;">
+                      <div id="b5-msg1" class="wa-msg-in">
+                        <div style="font-size: 16px; font-weight: 700; color: #0284C7;">BUYER · WHATSAPP</div>
+                        <div style="font-size: 25px; font-weight: 700; margin-top: 4px; color: #0F172A;">3BHK price &amp; brochure?</div>
+                      </div>
+
+                      <div class="reply-slot">
+                        <div id="b5-typing" class="wa-typing">
+                          <div class="b5-tdot" style="width: 11px; height: 11px; border-radius: 50%; background: #0284C7;"></div>
+                          <div class="b5-tdot" style="width: 11px; height: 11px; border-radius: 50%; background: #0284C7;"></div>
+                          <div class="b5-tdot" style="width: 11px; height: 11px; border-radius: 50%; background: #0284C7;"></div>
+                          <span style="font-size: 20px; font-weight: 700; color: #0284C7;">Fetching instant rate…</span>
+                        </div>
+                        <div id="b5-msg2" class="wa-bot-msg">
+                          <div style="font-size: 16px; font-weight: 700; color: #BAE6FD;">OMNIONE AI · 2.0s  ✓✓</div>
+                          <div style="display: flex; gap: 14px; align-items: center; margin-top: 8px;">
+                            <img src="assets/media/white_tower_thumb.jpg" alt="Tower B Preview" style="width: 82px; height: 82px; object-fit: cover; border-radius: 12px; border: 2px solid #FFFFFF; flex-shrink: 0;" />
+                            <div>
+                              <div style="font-size: 26px; font-weight: 700;">₹85L · Tower B</div>
+                              <div style="font-size: 19px; color: #E0F2FE; margin-top: 4px;">📄 Rate &amp; Floorplan Sent</div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div id="b5-msg3" class="wa-slot-msg">
+                        <div style="font-size: 16px; font-weight: 700; color: #047857;">VISIT SCHEDULED · ✓✓</div>
+                        <div style="font-size: 25px; font-weight: 700; color: #0F172A; margin-top: 4px;">📅 Sat · 4:00 PM Slot</div>
+                      </div>
+                    </div>
+
+                    <div style="padding: 16px 18px; background: #FFFFFF; border-top: 1.5px solid #E2E8F0; display: flex; align-items: center; gap: 12px;">
+                      <div style="flex: 1; padding: 12px 18px; border-radius: 999px; background: #F1F5F9; font-size: 19px; color: #475569;">Qualified automatically 24/7…</div>
+                      <div style="width: 44px; height: 44px; border-radius: 50%; background: #00BA90; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 700;">✓</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div style="flex: 1; height: 870px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px;">
+                  <div id="b5-dial" class="ui-card" style="padding: 28px; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; flex: 1;" data-layout-allow-overlap>
+                    <svg width="210" height="210" viewBox="0 0 180 180">
+                      <circle cx="90" cy="90" r="70" fill="none" stroke="#E2E8F0" stroke-width="14" />
+                      <circle id="b5-arc" cx="90" cy="90" r="70" fill="none" stroke="#24AEDE" stroke-width="14" stroke-dasharray="439.8" stroke-dashoffset="439.8" stroke-linecap="round" transform="rotate(-90 90 90)" />
+                      <text id="b5-sec" x="90" y="96" text-anchor="middle" fill="#0F172A" font-size="44" font-weight="700">0.0s</text>
+                      <text x="90" y="124" text-anchor="middle" fill="#0284C7" font-size="16" font-weight="700" data-layout-ignore>DB REPLY</text>
+                    </svg>
+                    <div style="font-size: 29px; font-weight: 700; color: #0F172A;">24/7 Instant Rate</div>
+                  </div>
+
+                  <div id="b5-cal" class="ui-card" style="padding: 32px 24px; border-top: 8px solid #00BA90; text-align: center; display: flex; flex-direction: column; justify-content: center; gap: 12px;" data-layout-allow-overlap>
+                    <div style="font-size: 20px; font-weight: 700; color: #047857; letter-spacing: 0.08em;" data-layout-ignore>SITE VISIT SYNCED</div>
+                    <div style="font-size: 40px; font-weight: 700; color: #0F172A;">SAT 4 PM</div>
+                    <div style="padding: 12px; border-radius: 14px; background: #ECFDF5; color: #047857; font-size: 23px; font-weight: 700;" data-layout-ignore>✓ Calendar Locked</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+        <script>
+          (function () {
+            function prepDraw(sel) {
+              var p = document.querySelector(sel), l = p.getTotalLength();
+              gsap.set(p, { strokeDasharray: l, strokeDashoffset: l });
+              return { p: p, l: l };
+            }
+            var b1Line = prepDraw("#b1-line"), b1Bad = prepDraw("#b1-bad");
+            var secEl = document.getElementById("b5-sec"), secVal = { v: 0.0 };
+
+            var tl = gsap.timeline({ paused: true });
+            tl.to("#halo-1", { background: "rgba(252,138,12,0.12)", duration: 2.0 }, 6.3);
+            tl.to("#halo-1", { background: "rgba(0,186,144,0.14)", duration: 2.0 }, 12.2);
+            tl.to("#halo-1", { background: "rgba(36,174,222,0.14)", duration: 2.0 }, 19.1);
+            tl.to("#halo-1", { background: "rgba(0,186,144,0.14)", duration: 2.0 }, 28.5);
+
+            // BEAT 01 (0.28..6.09s)
+            tl.fromTo("#b1-os", { x: -44, opacity: 0, scale: 0.92 }, { x: 0, opacity: 1, scale: 1, duration: 0.55, ease: "power3.out" }, 0.05);
+            tl.fromTo("#b1-crm", { x: 44, opacity: 0, scale: 0.92 }, { x: 0, opacity: 1, scale: 1, duration: 0.55, ease: "power3.out" }, 0.25);
+            tl.to(b1Line.p, { strokeDashoffset: 0, duration: 1.25, ease: "power2.out" }, 1.25);
+            tl.fromTo("#b1-dot", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.7)" }, 2.35);
+            tl.to(b1Bad.p, { strokeDashoffset: 0, duration: 1.1, ease: "power2.out" }, 4.25);
+            tl.fromTo("#b1-fail", { scale: 0.85, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.5)" }, 5.15);
+
+            // Morph 01 -> 02
+            tl.to("#b1-os", { y: -155, x: -30, scale: 0.68, rotation: -3, opacity: 0, duration: 0.58, ease: "power3.inOut" }, 6.18);
+            tl.to("#b1-crm", { y: -155, x: 30, scale: 0.68, rotation: 3, opacity: 0, duration: 0.58, ease: "power3.inOut" }, 6.18);
+            tl.set("#layer-01", { visibility: "hidden" }, 6.82);
+
+            // BEAT 02 (6.44..12.00s)
+            tl.set("#layer-02", { visibility: "visible" }, 6.28);
+            tl.to("#layer-02", { opacity: 1, duration: 0.35 }, 6.28);
+            tl.fromTo("#b2-c1", { y: 80, scale: 0.85, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.42, ease: "back.out(1.3)" }, 6.50);
+            tl.fromTo("#b2-c2", { y: 95, scale: 0.85, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.42, ease: "back.out(1.3)" }, 6.85);
+            tl.fromTo("#b2-c3", { y: 80, scale: 0.85, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.42, ease: "back.out(1.3)" }, 7.65);
+            tl.fromTo("#b2-slider-card", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "power3.out" }, 9.45);
+            tl.fromTo("#b2-sfill", { scaleX: 0.08 }, { scaleX: 0.94, duration: 1.45, ease: "power2.inOut" }, 9.85);
+            tl.fromTo("#b2-thumb", { x: 0 }, { x: 705, duration: 1.45, ease: "power2.inOut" }, 9.85);
+
+            // Morph 02 -> 03
+            tl.to("#b2-thumb", { x: 350, y: -275, scale: 3.4, opacity: 0, duration: 0.60, ease: "power3.inOut" }, 12.15);
+            tl.to(["#b2-c1", "#b2-c2", "#b2-c3", "#b2-slider-card"], { scale: 0.86, opacity: 0, filter: "blur(8px)", duration: 0.55, ease: "power2.inOut" }, 12.15);
+            tl.set("#layer-02", { visibility: "hidden" }, 12.80);
+
+            // BEAT 03 (12.35..18.83s)
+            tl.set("#layer-03", { visibility: "visible" }, 12.42);
+            tl.to("#layer-03", { opacity: 1, duration: 0.35 }, 12.42);
+            tl.fromTo("#b3-hub", { scale: 0.45, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.55, ease: "back.out(1.5)" }, 13.75);
+            tl.to("#b3-ring", { rotation: 36, svgOrigin: "440 426", duration: 6.5, ease: "none" }, 12.6);
+            tl.fromTo("#b3-pill", { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 15.05);
+            tl.fromTo("#b3-spokes line", { opacity: 0 }, { opacity: 1, duration: 0.3, stagger: 0.08 }, 17.05);
+            tl.fromTo(["#b3-m1", "#b3-m2", "#b3-m3", "#b3-m4", "#b3-m5", "#b3-m6"], { scale: 0.72, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.32, stagger: 0.14, ease: "back.out(1.4)" }, 17.20);
+
+            // Morph 03 -> 04
+            tl.to("#b3-m1", { x: -30, y: 40, scale: 1.08, opacity: 0, duration: 0.55, ease: "power2.inOut" }, 19.00);
+            tl.to("#b3-m2", { x: -20, y: 120, scale: 1.25, opacity: 0, duration: 0.55, ease: "power2.inOut" }, 19.00);
+            tl.to(["#b3-hub", "#b3-m3", "#b3-m4", "#b3-m5", "#b3-m6", "#b3-pill", "#b3-spokes", "#b3-ring"], { opacity: 0, scale: 0.88, duration: 0.50 }, 19.00);
+            tl.set("#layer-03", { visibility: "hidden" }, 19.65);
+
+            // BEAT 04 (19.23..28.29s)
+            tl.set("#layer-04", { visibility: "visible" }, 19.15);
+            tl.to("#layer-04", { opacity: 1, duration: 0.35 }, 19.15);
+            tl.fromTo("#b4-p1", { x: -34, opacity: 0 }, { x: 0, opacity: 1, duration: 0.36, ease: "back.out(1.4)" }, 19.95);
+            tl.fromTo("#b4-p2", { x: -34, opacity: 0 }, { x: 0, opacity: 1, duration: 0.36, ease: "back.out(1.4)" }, 21.55);
+            tl.fromTo("#b4-p3", { x: -34, opacity: 0 }, { x: 0, opacity: 1, duration: 0.36, ease: "back.out(1.4)" }, 23.15);
+            tl.fromTo("#b4-portal", { scale: 0.9, opacity: 0, x: 24 }, { scale: 1, opacity: 1, x: 0, duration: 0.5, ease: "power3.out" }, 24.95);
+            tl.fromTo("#b4-img", { scale: 1.0 }, { scale: 1.08, duration: 3.4, ease: "none" }, 25.0);
+            tl.fromTo("#b4-fp", { y: 18, opacity: 0, scale: 0.9 }, { y: 0, opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.4)" }, 25.60);
+            tl.fromTo("#b4-ebk", { y: 16, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 26.75);
+            tl.to("#b4-btn", { scale: 0.92, duration: 0.1 }, 27.10);
+            tl.to("#b4-btn", { scale: 1.0, duration: 0.14 }, 27.20);
+
+            // Morph 04 -> 05
+            tl.to("#b4-portal", { x: -320, scaleX: 0.92, opacity: 0, duration: 0.58, ease: "power3.inOut" }, 28.45);
+            tl.to(["#b4-p1", "#b4-p2", "#b4-p3"], { x: 380, opacity: 0, scale: 0.85, duration: 0.52, ease: "power2.inOut" }, 28.45);
+            tl.set("#layer-04", { visibility: "hidden" }, 29.12);
+
+            // BEAT 05 (28.64..36.30s)
+            tl.set("#layer-05", { visibility: "visible" }, 28.60);
+            tl.to("#layer-05", { opacity: 1, duration: 0.35 }, 28.60);
+            tl.fromTo("#b5-phone", { x: 80, opacity: 0, scale: 0.94 }, { x: 0, opacity: 1, scale: 1, duration: 0.52, ease: "power3.out" }, 28.75);
+            tl.fromTo("#b5-dial", { x: 30, opacity: 0 }, { x: 0, opacity: 1, duration: 0.45, ease: "back.out(1.4)" }, 29.55);
+            tl.fromTo("#b5-msg1", { x: -24, scale: 0.9, opacity: 0 }, { x: 0, scale: 1, opacity: 1, duration: 0.36, ease: "back.out(1.5)" }, 30.85);
+            tl.fromTo("#b5-typing", { y: 12, opacity: 0 }, { y: 0, opacity: 1, duration: 0.24 }, 31.45);
+            tl.fromTo(".b5-tdot", { opacity: 0.25, y: 0 }, { opacity: 1, y: -4, stagger: 0.12, repeat: 5, yoyo: true, duration: 0.18 }, 31.55);
+            tl.to(secVal, { v: 2.0, duration: 1.25, ease: "power1.out", onUpdate: function () {
+              secEl.textContent = secVal.v.toFixed(1) + "s";
+            }}, 31.85);
+            tl.to("#b5-arc", { strokeDashoffset: 56, duration: 1.25, ease: "power2.out" }, 31.85);
+
+            tl.to("#b5-typing", { opacity: 0, scale: 0.85, y: -8, duration: 0.18 }, 32.72);
+            tl.fromTo("#b5-msg2", { x: 24, scale: 0.9, opacity: 0 }, { x: 0, scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.5)" }, 32.85);
+            tl.fromTo("#b5-msg3", { x: 24, scale: 0.9, opacity: 0 }, { x: 0, scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.5)" }, 34.35);
+            tl.fromTo("#b5-cal", { y: 24, scale: 0.92, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.42, ease: "back.out(1.4)" }, 34.48);
+
+            // Morph 05 -> 06 seamlessly across 36.45..37.15s
+            tl.to("#b5-msg3", { x: -120, y: 100, scale: 0.85, opacity: 0, duration: 0.55, ease: "power3.inOut" }, 36.45);
+            tl.to(["#b5-phone", "#b5-dial", "#b5-cal"], { opacity: 0, scale: 0.92, filter: "blur(6px)", duration: 0.52 }, 36.48);
+            tl.to("#halo-1", { opacity: 0, duration: 0.52 }, 36.48);
+
+            tl.seek(0);
+            window.__timelines = window.__timelines || {};
+            window.__timelines["stage-act1"] = tl;
+          })();
+        </script>
+      </div>
+    </template>
+  </body>
+</html>

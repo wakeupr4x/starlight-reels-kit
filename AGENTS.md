@@ -1,15 +1,19 @@
 # Starlight AI Reels Kit — Agent Workflow Instructions
 
 This workspace is a self-contained **AI Reel Ideation & Production Kit** for **Starlight Tech Services Pvt Ltd** (`starlight-india.com`).
-It is designed to run **100% inside the user's AI coding assistant** (Antigravity, Claude Code, Cursor, Codex, or Gemini CLI)—with no external web dashboard or server required.
+It is designed to run **100% inside the user's AI coding assistant** (Antigravity, Claude Code, Cursor, Codex, or Gemini CLI).
 
 ---
 
 ## Step 0 — Prompt-Driven Folder Setup (First Run Inside Antigravity)
 When the user opens this shared kit inside Antigravity and asks *"Help me set up this folder"* / *"Check setup"*:
-1. Run one verification check confirming `python`, `node`, `ffmpeg`, `Pillow`, `edge-tts`, `npx -y hyperframes --version`, and bundled `assets/fonts/` + `assets/images/` are available. (If `Pillow` or `edge-tts` is missing, offer/run `pip install Pillow edge-tts`.)
-2. Check if `GEMINI_API_KEY` is set in environment variables or a local root `.env` file (`GEMINI_API_KEY=...`, already `.gitignore`d). If missing, ask the user once if they want to paste a Gemini API key so `scripts/studio_voice.py` uses natural **`gemini-2.5-flash-preview-tts` (`Charon`)** Hinglish speech automatically instead of `edge-tts`. (If they pass a key in chat, save it only to local gitignored `.env`, never inside tracked scripts/docs.)
-3. Confirm readiness in a brief checklist and tell the user they are ready for **Step 1 (Research & Ideas)**.
+1. Run one verification check confirming `python`, `node`, `ffmpeg`, `Pillow`, `edge-tts`, `npx -y hyperframes --version`, `assets/fonts/` (`HelveticaNeue*.ttf` + bundled font suite), `assets/images/`, and `references/` are available. (If `Pillow` or `edge-tts` is missing, offer/run `pip install Pillow edge-tts`.)
+2. **ALWAYS Ask the User to Choose Between BOTH Voiceover Options:**
+   Present both supported voiceover engines clearly and let the user pick (or configure both):
+   - **Option A — VoiceStudio (Local Voice Cloning at `http://localhost:3900`):** Best for custom cloned brand/creator voices (e.g., `"test-1"`, `"SAHU"`) with $0 cloud API cost. Verify if VoiceStudio is running (`voicestudio status` or `http://127.0.0.1:3900`) and check available voice profiles (`voicestudio --json voices list`). *(Tip: If a cloned profile lacks `ref_text` or exceeds `20s`, pass a clean `10–15s` reference sample + verbatim `ref_text` via `/generate` or `--ref-audio` / `--ref-text` in `scripts/studio_voice.py`.)*
+   - **Option B — Google AI Studio API Key (`GEMINI_API_KEY`):** Best cross-platform cloud option across Windows, macOS, and Linux (`gemini-2.5-flash-preview-tts` / `Charon`) with zero local GPU/VoiceStudio installation required. Check env or local gitignored `.env` (`GEMINI_API_KEY=...`); if missing and chosen, ask the user to paste their Google AI Studio key and write it **only** to `.env` (never tracked files).
+   *(Note: If the user configures neither yet, `scripts/studio_voice.py` automatically falls back to `edge-tts` `en-IN-PrabhatNeural`.)*
+3. Confirm readiness in a brief checklist (`references/contact-sheets/` benchmarks visible, selected VO option verified) and tell the user they are ready for **Step 1 (Research & Ideas)**.
 
 ---
 
@@ -24,10 +28,10 @@ When the user asks something like:
 Follow this sequence:
 1. **Check `knowledge/used-ideas.md` FIRST (No-Repeat Rule):** Read every logged reel angle and hook already used. Never suggest the same idea, hook+product angle, or core feature story twice.
 2. Check **`knowledge/categories.json`** to match the request to one of the **3 Categories**:
-   - **`products`** — Showcasing one of Starlight's products (4 live chatbots + Business Agent Platform + OmniOne Virtual Viewing features).
+   - **`products`** — Showcasing Starlight's products (**OmniOne Smart Real Estate OS**, 4 live chatbots + Business Agent Platform + Virtual Viewing features).
    - **`starlight`** — About Starlight Tech Services (`Connected Ecosystem`, `5 Quick Tech Fixes`, `If Starlight Built Your System`, `15 Ready Systems / 6 Industries`), modeled after **`knowledge/company/starlight-reels-blueprint.md`**.
    - **`general-tech`** — Timely AI/tech news & automation trends framed for Indian SMEs via **`knowledge/general-tech/trends-playbook.md`** + live web/Instagram research. *(Auto-freshness rule: check the `Last Auto-Updated` date inside `trends-playbook.md`; if >3 days old, run `python scripts/update_tech_trends.py` or `search_web` to refresh Section 5 automatically before pitching ideas.)*
-3. Read the `knowledgeFiles` listed for that category and **`.agents/skills/07-strategy-and-ideation/starlight-viral-research/SKILL.md`** (plus `generate-fresh-ideas/SKILL.md` for `general-tech`).
+3. Read the `knowledgeFiles` listed for that category, **`references/README.md`**, and **`.agents/skills/07-strategy-and-ideation/starlight-viral-research/SKILL.md`** (plus `generate-fresh-ideas/SKILL.md` for `general-tech`).
 4. **Run Live Splitscreen Instagram Research (`browser` subagent, `Model: "flash"`):**
    - Launch `browser` to `https://www.instagram.com/` visibly in Antigravity's splitscreen browser pane so the user sees the research live.
    - **Login Prompt Rule:** If Instagram displays a login screen or guest wall, pause immediately, **ask the user clearly in chat to log in to Instagram inside the visible Antigravity browser pane and reply once logged in**, and then call `send_message` on that **same open browser subagent (`conversationId`)** to resume browsing target creator pages/tags/reels (`>= 3.0x` outlier math).
@@ -42,24 +46,26 @@ When the user replies:
 - *"Make a reel using idea 2"* (or *"Make a reel on idea 1"*, *"Build idea 3"*)
 
 Follow this sequence:
-1. **Record Selected Idea Immediately (`knowledge/used-ideas.md`):** Append the chosen idea (`Date`, `Category`, `Idea Title`, `Spoken Hook`, `Core Angle & Features Highlighted`, `CTA Keyword`, `Reel Output Folder`) as a new row in **`knowledge/used-ideas.md`** so it can never be recommended again.
-2. Look up the chosen idea's category (`products`, `starlight`, or `general-tech`) in **`knowledge/categories.json`**.
-2. Read **ONLY that category's assigned `visualSkills`** + **`engineSkills`** (`.agents/skills/03-motion-and-code/hyperframes/SKILL.md`), keeping context lean per `.agents/skills/ROUTING.md`:
-   - For **`products`**: load `starlight-hybrid-visual` (reference baseline: **`reels/2026-11-27-real-estate-viewing-vr/index.html`**) OR `starlight-doc-style` / `starlight-tech-services` — never mix unrelated themes.
-   - For **`starlight`**: load `saas-explainer-motion` (light-mode connected ecosystem UI matching `starlight-reels-blueprint.md`).
-   - For **`general-tech`**: load `editorial-motion-reels` (clean editorial diagram/news breakdown).
-3. Produce the reel locally inside **`reels/<YYYY-MM-DD>-<slug>/`**, matching the reference craft bar in **`reels/2026-11-27-real-estate-viewing-vr/`**:
-   - **Voice & Synced Captions:** Author `voice_spec.json` with tight Hinglish `text` (for captions) AND crisp Devanagari-Hindi + English `ttsText` per segment (e.g. `"AI खुद answer करता है और suggestions भी देता है."`). Run **`python scripts/studio_voice.py --spec voice_spec.json --out-dir assets/audio`** (automatically uses **`gemini-2.5-flash-preview-tts` `Charon`** whenever `GEMINI_API_KEY` is in `.env` or environment, else `edge-tts`).
-   - **Audio Mix (`-14 LUFS`):** Mix voice + procedural UI SFX + sidechain-ducked BGM via **`node scripts/studio_audio.js --timing assets/audio/timing.json --voice assets/audio/voice_clean.wav --out assets/audio/master.wav`** (verify `I ~ -14 LUFS`, `TP <= -1.5 dBFS`).
-   - **Visual & Brand Rules:** Build `1080×1920` (`30 fps`) HyperFrames composition using bundled fonts (`Plus Jakarta Sans` + `Instrument Serif` + `JetBrains Mono` from `assets/fonts/`), `>= 28px` text everywhere, crisp inline SVGs (no missing unicode glyphs), centered **`@starlighttech.in`** pill below captions, **NO `01 / 05` page numberings**, and **`Star One` / `Ask Star`** client-safe naming (never `Avinash`, `Avinash Chitwan`, or `Ask Avi`).
-   - **Validate, Render & Inspect:** Run `npx -y hyperframes check . --safe-zone reels` -> `npx -y hyperframes render . -o renders/<slug>.mp4 --fps 30 --workers 2` -> extract `contact_sheet.jpg` + key frames via `ffmpeg` and inspect images + audio via `read_file` before delivering the final MP4.
+1. **Voiceover Engine Confirmation Gate:** If not already confirmed in this session, **explicitly ask the user which Voiceover Option to generate with**:
+   - **Option A: VoiceStudio** (local cloned voice such as `test-1` / `SAHU` at `http://localhost:3900`), OR
+   - **Option B: Google AI Studio API Key (`GEMINI_API_KEY`)** (`gemini-2.5-flash-preview-tts`).
+2. **Record Selected Idea Immediately (`knowledge/used-ideas.md`):** Append the chosen idea (`Date`, `Category`, `Idea Title`, `Spoken Hook`, `Core Angle & Features Highlighted`, `CTA Keyword`, `Reel Output Folder`) as a new row in **`knowledge/used-ideas.md`** so it can never be recommended again.
+3. Look up the chosen idea's category (`products`, `starlight`, or `general-tech`) in **`knowledge/categories.json`**, and inspect visual benchmarks inside **`references/contact-sheets/`** + **`references/ig-reels-9x16-safe-zone-guide.png`** via `read_file`.
+4. Read **ONLY that category's assigned `visualSkills`** + **`engineSkills`** (`.agents/skills/03-motion-and-code/hyperframes/SKILL.md`), keeping context lean per `.agents/skills/ROUTING.md`:
+   - **Default Current Benchmark Style (`products` & UI showcase reels):** **`.agents/skills/08-clients-and-brands/starlight-white-ui-morph/SKILL.md`** — clean pure White Studio dot-matrix ground (`reels/2026-11-29-omnione-white-ui-morph/`), exact Starlight logo colors (`#AE001E`, `#FC8A0C`, `#A8CC0C`, `#00BA90`, `#24AEDE`, `#0F172A`), `Helvetica Neue` only, **card-free floating `42px` top captions**, expanded IG Reels safe zone (`y = 436..1396px`), fluid zero-cut cross-act morphs, zero slide numbers, and zero `™` marks.
+   - *(Alternate styles available when requested: `starlight-hybrid-visual` / `starlight-doc-style` for dark/archival documentary (`reels/2026-11-27-real-estate-viewing-vr/`), `saas-explainer-motion` for `starlight` company checklists, `editorial-motion-reels` for `general-tech`.)*
+5. Produce the reel locally inside **`reels/<YYYY-MM-DD>-<slug>/`**:
+   - **Voice & Synced Captions:** Author `voice_spec.json` (`text` for display captions + calm Hinglish/Devanagari `ttsText` per segment, `~0.94–0.98x` clear pacing). Run **`python scripts/studio_voice.py --engine <voicestudio|gemini|auto> --voice <voice> --spec voice_spec.json --out-dir assets/audio`**. Verify every spoken clip clearly before final mix!
+   - **Audio Mix (`-14 LUFS`):** Mix voice + UI/Foley SFX + chill sidechain-ducked BGM (`-14 LUFS`, `TP <= -1.5 dBFS`) via **`node scripts/studio_audio.js --timing assets/audio/timing.json --voice assets/audio/voice_clean.wav --out assets/audio/master.wav`** (or layered `ffmpeg` mix matching `reels/2026-11-29-omnione-white-ui-morph/scripts/build_omnione_white_audio.py`).
+   - **Visual & Brand Rules (`1080×1920`, `30 fps`):** Follow **`references/ig-reels-9x16-safe-zone-guide.png`** (`>= 220px` top, `>= 35px` sides, `100px` bottom-right exclusion, `>= 450px` bottom clear), bundled fonts from `assets/fonts/` (`HelveticaNeue*.ttf` for White UI-Morph & Starlight styles), `>= 28px` UI copy/buttons, crisp inline SVGs, **NO `01 / 10` slide/page numbering**, **NO `@starlight.slts` IG handle**, **NO unverified `™` marks** (`OmniOne`), and **`Star One` / `Ask Star`** client-safe naming.
+   - **Validate, Render & Inspect:** Run `npx -y hyperframes check . --safe-zone reels` (`0` errors) -> `npx -y hyperframes render . -o renders/<slug>.mp4 --fps 30` -> extract `contact_sheet.jpg` + key transition frames via `ffmpeg` and inspect images + audio via `read_file` before delivering the final MP4.
 
 ---
 
-## Knowledge Scaling Rules
+## Knowledge & Reference Scaling Rules
 
-- **Adding a New Product**: Create `knowledge/products/<product-slug>.md` (following the template in `knowledge/products/_index.md`) and add 1 row in `knowledge/products/_index.md`.
-- **Adding New Category Visual Skills**: Place `<category>/<skill-name>/SKILL.md` under `.agents/skills/`, update `.agents/skills/CATALOG.json`, and register it in `knowledge/categories.json` + `.agents/skills/ROUTING.md`.
+- **Adding a New Product:** Create `knowledge/products/<product-slug>.md` (following the template in `knowledge/products/_index.md`) and add 1 row in `knowledge/products/_index.md`.
+- **Adding New Category Visual Skills / References:** Place `<category>/<skill-name>/SKILL.md` under `.agents/skills/`, register in `.agents/skills/CATALOG.json`, `.agents/skills/ROUTING.md`, and `knowledge/categories.json`, and save a verified `6×5` contact sheet in `references/contact-sheets/`.
 
 ## Truthfulness Rules
 

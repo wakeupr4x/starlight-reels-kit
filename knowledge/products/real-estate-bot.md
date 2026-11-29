@@ -26,7 +26,7 @@
   - Analyzes every incoming buyer message semantically. If a buyer suddenly asks a general project question in the middle of booking a site visit, **AI answers directly and also gives helpful proactive suggestions** (*"AI khud answer karta hai aur suggestions bhi deta hai"*) **without losing their booking progress**—or lets them smoothly switch workflows.
 - **Speaks English, Hindi & Hinglish 24/7**: Captures qualified buyer leads and answers inquiries around the clock on Website Chat and WhatsApp.
 
-### Add-On Real Estate Experience: Combined Virtual Viewing Experience (`OmniOne™`)
+### Add-On Real Estate Experience: Combined Virtual Viewing Experience (`OmniOne`)
 *(Live showcase link: `https://vidyashree.starlight-india.com/?invite=453b5deb08ecac2a79844d6f8a70c0681cfbeb776ad522b4e6163314222f9ac9`)*
 - An invite-only **VIP Private Property Showroom Portal** turning scattered WhatsApp photos and raw text into one sleek interactive experience:
   - **Interactive Architectural Floor Plan**: Buyers inspect room-by-room carpet areas (*Living & dining 23.4 m², Kitchen 9.6 m², Bedrooms 15.8 m² / 12.2 m², Bath & utility 7.1 m², Balcony 6.0 m²*).

@@ -1,6 +1,6 @@
 # Master Skills Library
 
-A structured, AI-and-human-ready library of **40 skills** organized into **8 domain categories** for video production, motion design, audio/voice, media analysis, creative strategy, and client brand work.
+A structured, AI-and-human-ready library of **43 skills** organized into **8 domain categories** for video production, motion design, audio/voice, media analysis, creative strategy, and client brand work.
 
 > **For AI Agents:** Read [`CATALOG.json`](./CATALOG.json) and [`ROUTING.md`](./ROUTING.md) first to select the exact skill(s) needed without loading unrelated files.
 
@@ -12,15 +12,15 @@ A structured, AI-and-human-ready library of **40 skills** organized into **8 dom
 skills/
 ├── README.md                      # Human master index & production stacks
 ├── ROUTING.md                     # AI agent routing & disambiguation rules
-├── CATALOG.json                   # Machine-readable registry of all 40 skills
+├── CATALOG.json                   # Machine-readable registry of all 43 skills
 ├── 01-video-production/           # End-to-end direction, explainers & product demos (8)
-├── 02-short-form-reels/           # 9:16 social reels, editorial explainers & grammar (4)
+├── 02-short-form-reels/           # 9:16 social reels, editorial explainers & grammar (5)
 ├── 03-motion-and-code/            # Remotion, HyperFrames, GSAP, cloning & AE export (9)
 ├── 04-2d-3d-and-vfx/              # Three.js, 3D physics, shaders, 2D illustration & VFX (6)
 ├── 05-audio-and-voice/            # VoiceStudio TTS, SFX/foley, beat sync & captions (4)
 ├── 06-media-and-analysis/         # Video breakdown, FFmpeg pipeline & media sourcing (4)
 ├── 07-strategy-and-ideation/      # Viral outlier research, fresh angles & perspectives (3)
-├── 08-clients-and-brands/         # Client brand kits & documentary style systems (2)
+├── 08-clients-and-brands/         # Starlight white UI-morph, hybrid, brand & doc systems (4)
 └── _archives/                     # Backup zip archives
 ```
 
@@ -38,10 +38,11 @@ skills/
 - **`diffusion-studio`** — Analyze footage and compose programmatic multi-track timelines.
 - **`openmontage-video`** — Multi-agent pipeline combining 3D assets, AI video/avatars, music/SFX, and timeline assembly.
 
-### `02-short-form-reels/` — Vertical 9:16 Reels & Editing Grammar (4)
+### `02-short-form-reels/` — Vertical 9:16 Reels & Editing Grammar (5)
 - **`instagram-editing`** *(15 files)* — Full talking-head & reference-matched IG/TikTok/Shorts editor (MP4 or Premiere Pro XML).
 - **`editorial-motion-reels`** — Clean light-mode 9:16 editorial explainers (kinetic sans+serif, highlighter sweeps, pinned cards).
 - **`saas-explainer-motion`** — Light-mode 9:16 SaaS & developer tip reels (blur-reveal words, squircle icons, Before/After UI).
+- **`ui-morph-reel`** *(12 files)* — Continuous zero-cut one-scene UI morph grammar learned frame-by-frame across 6 reference reels.
 - **`video-editing-visual-language`** — Universal visual storytelling grammar (hierarchy, motivated motion, cut-on-change rules).
 
 ### `03-motion-and-code/` — Coded Motion & Export Engines (9)
@@ -80,8 +81,10 @@ skills/
 - **`generate-fresh-ideas`** — Remix articles, briefs, or notes into 5 sharp angles (Contrarian, Story, Data, Playbook, Missed).
 - **`get-more-perspectives`** — Stress-test decisions across 5 expert lenses (Operator, Skeptic, Visionary, Customer, Finance).
 
-### `08-clients-and-brands/` — Client Brand & Style Systems (2)
-- **`starlight-tech-services`** *(5 files)* — Master brand & reel production skill for Starlight Tech Services Pvt Ltd (`starlight-india.com`).
+### `08-clients-and-brands/` — Client Brand & Style Systems (4)
+- **`starlight-white-ui-morph`** — **Current Flagship Style:** Pure white dot-matrix canvas, exact Starlight logo palette, `Helvetica Neue` only, card-free floating top captions, expanded IG safe zone (`y=436..1396px`), continuous cross-act morphs, zero slide numbers / zero `™` marks.
+- **`starlight-hybrid-visual`** — Combined documentary + UI-morph system (`Helvetica Neue`, 3–4 colors, shallow DoF background separation).
+- **`starlight-tech-services`** *(5 files)* — Master brand identity, HUD lockup, and Starlight asset tokens for Starlight Tech Services Pvt Ltd (`starlight-india.com`).
 - **`starlight-doc-style`** — Portable tactile Vox/archival documentary motion & Foley grammar (`v3`) for Starlight reels.
 
 ---
@@ -90,8 +93,9 @@ skills/
 
 | Goal | Primary Skill | Supporting Skills |
 |---|---|---|
-| **Viral Research $\rightarrow$ StarLight Brief** | `07-strategy-and-ideation/starlight-viral-research` | Hands off to `08-clients-and-brands/starlight-tech-services` + `video-editing-visual-language` |
-| **Client Documentary Reel (StarLight)** | `08-clients-and-brands/starlight-tech-services` | `starlight-doc-style` + `video-editing-visual-language` + `hyperframes` + `voicestudio` |
+| **White Studio UI-Morph Reel (Current Default)** | `08-clients-and-brands/starlight-white-ui-morph` | `ui-morph-reel` + `video-editing-visual-language` + `hyperframes` + `studio_voice.py` (`VoiceStudio` or `GEMINI_API_KEY`) |
+| **Viral Research $\rightarrow$ StarLight Brief** | `07-strategy-and-ideation/starlight-viral-research` | Hands off to `08-clients-and-brands/starlight-white-ui-morph` or `starlight-hybrid-visual` |
+| **Client Documentary / Hybrid Reel (StarLight)** | `08-clients-and-brands/starlight-tech-services` | `starlight-hybrid-visual` / `starlight-doc-style` + `video-editing-visual-language` + `hyperframes` + `voicestudio` |
 | **Talking-Head / Reference-Matched IG Reel** | `02-short-form-reels/instagram-editing` | `video-watch` + `whisper-captions` + `ffmpeg-video-pipeline` |
 | **Light-Mode SaaS / Tech Explainer Reel** | `02-short-form-reels/saas-explainer-motion` | `editorial-motion-reels` + `remotion-best-practices` + `earshot` |
 | **Live Web App Product Demo** | `01-video-production/argo-guide` or `video-shotcraft` | `voicestudio` + `librosa-audio-sync` + `ffmpeg-video-pipeline` |

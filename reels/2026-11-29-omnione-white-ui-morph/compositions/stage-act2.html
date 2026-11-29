@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en" data-composition-id="stage-act2" data-composition-duration="38.74">
+  <head>
+    <meta charset="UTF-8" />
+    <title>White Studio UI-Morph Act 2 (Beats 06–10)</title>
+  </head>
+  <body>
+    <template>
+      <div id="root" data-composition-id="stage-act2" data-duration="38.74" data-fps="30">
+        <style>
+          * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Helvetica Neue", sans-serif; }
+          #root {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            perspective: 1400px;
+            background: transparent;
+          }
+          .bloom { position: absolute; left: 50%; top: 48%; width: 880px; height: 880px; transform: translate(-50%, -50%); border-radius: 50%; filter: blur(78px); opacity: 0; pointer-events: none; }
+          .stage { position: absolute; top: 436px; left: 72px; width: 880px; height: 960px; transform-style: preserve-3d; }
+          .layer { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; opacity: 0; visibility: hidden; }
+          .ui-card { background: #FFFFFF; border: 1.5px solid #E2E8F0; border-radius: 28px; box-shadow: 0 24px 52px rgba(15, 23, 42, 0.09); }
+
+          .b6-wrap { position: relative; width: 880px; height: 900px; }
+          .b6-step { position: absolute; height: 158px; padding: 20px; border-radius: 24px; display: flex; align-items: center; gap: 16px; }
+
+          .b7-wrap { width: 100%; height: 870px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+          .b7-gauge { width: 240px; height: 830px; padding: 26px 18px; display: flex; flex-direction: column; justify-content: space-between; align-items: center; text-align: center; }
+          .b7-col { flex: 1; height: 830px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
+
+          .b8-wrap { width: 100%; height: 860px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+          .b8-bar-card { width: 472px; height: 810px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; }
+          .b8-rcol { flex: 1; height: 810px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
+
+          .b9-wrap { width: 100%; height: 860px; display: flex; flex-direction: column; justify-content: space-between; gap: 26px; }
+          .b9-towers { display: flex; justify-content: center; align-items: flex-end; gap: 26px; height: 530px; }
+
+          .b10-wrap { width: 100%; height: 880px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; position: relative; }
+          .b10-bar { padding: 18px 22px 18px 34px; border-radius: 999px; border: 3px solid #24AEDE; display: flex; justify-content: space-between; align-items: center; }
+          .b10-send { width: 74px; height: 74px; border-radius: 50%; background: linear-gradient(135deg, #00BA90, #24AEDE); display: flex; align-items: center; justify-content: center; position: relative; box-shadow: 0 12px 26px rgba(36,174,222,0.3); }
+          .b10-rip { position: absolute; inset: 0; border-radius: 50%; border: 4px solid #24AEDE; opacity: 0; }
+          .b10-box { flex: 1; padding: 26px; border: 2px solid #E2E8F0; display: flex; flex-direction: column; justify-content: space-between; }
+        </style>
+
+        <!-- Starts at 36.40s inside index.html; local t = global_t - 36.40 -->
+        <div id="act2-clip" class="clip" data-start="0" data-duration="38.74" data-track-index="0">
+          <div id="halo-2" class="bloom" style="background: rgba(168,204,12,0.12);" data-layout-ignore></div>
+
+          <div class="stage" data-layout-allow-overflow>
+            <!-- BEAT 06: ANCHORED BOTTOM-UP CRM ROUTING STEPS (local 0..8.90s) -->
+            <div id="layer-06" class="layer">
+              <div class="b6-wrap">
+                <svg viewBox="0 0 880 900" width="880" height="900" style="position: absolute; inset: 0;">
+                  <defs><linearGradient id="b6grad" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#FC8A0C" /><stop offset="50%" stop-color="#24AEDE" /><stop offset="100%" stop-color="#00BA90" /></linearGradient></defs>
+                  <path d="M24 720 L310 720 L310 470 L586 470 L586 220 L856 220" fill="none" stroke="#E2E8F0" stroke-width="11" stroke-dasharray="12 10" stroke-linejoin="round" stroke-linecap="round" />
+                  <path id="b6-beam" d="M24 720 L310 720 L310 470 L586 470 L586 220 L856 220" fill="none" stroke="url(#b6grad)" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
+                  <circle cx="24" cy="720" r="15" fill="#FC8A0C" stroke="#FFFFFF" stroke-width="4" />
+                  <circle id="b6-dot" cx="24" cy="720" r="16" fill="#0284C7" stroke="#FFFFFF" stroke-width="4" />
+                </svg>
+
+                <!-- STEP 01 squarely anchored DOWN on starting baseline y=720 -->
+                <div id="b6-st1" class="ui-card b6-step" style="left: 24px; top: 554px; width: 296px; border: 2.5px solid #FC8A0C;" data-layout-allow-overlap>
+                  <img src="assets/media/white_agent_avatar.jpg" alt="Sales Rep" style="width: 78px; height: 78px; border-radius: 50%; object-fit: cover; border: 3px solid #FC8A0C; flex-shrink: 0;" />
+                  <div>
+                    <div style="font-size: 18px; font-weight: 700; color: #EA580C;" data-layout-ignore>01 · ROUTING</div>
+                    <div style="font-size: 28px; font-weight: 700; margin-top: 2px;">Assigned</div>
+                    <div style="font-size: 20px; color: #475569;" data-layout-ignore>Rep: Rahul M.</div>
+                  </div>
+                </div>
+
+                <!-- STEP 02 on middle tread y=470 -->
+                <div id="b6-st2" class="ui-card b6-step" style="left: 316px; top: 304px; width: 284px; border: 2.5px solid #24AEDE;" data-layout-allow-overlap>
+                  <img src="assets/media/white_visit_thumb.jpg" alt="Site Visit Thumb" style="width: 78px; height: 78px; border-radius: 16px; object-fit: cover; border: 2.5px solid #24AEDE; flex-shrink: 0;" />
+                  <div>
+                    <div style="font-size: 18px; font-weight: 700; color: #0284C7;" data-layout-ignore>02 · VISITS</div>
+                    <div style="font-size: 28px; font-weight: 700; margin-top: 2px;">Logs Live</div>
+                    <div style="font-size: 20px; color: #475569;" data-layout-ignore>Site Timeline</div>
+                  </div>
+                </div>
+
+                <!-- STEP 03 on top tread y=220 -->
+                <div id="b6-st3" class="ui-card b6-step" style="left: 586px; top: 54px; width: 286px; border: 3px solid #00BA90; background: #ECFDF5; flex-direction: column; align-items: flex-start; justify-content: center; gap: 6px;" data-layout-allow-overlap>
+                  <div style="font-size: 19px; font-weight: 700; color: #047857;" data-layout-ignore>03 · NEXT STEPS</div>
+                  <div style="font-size: 29px; font-weight: 700; color: #0F172A;">100% Visible</div>
+                  <div style="font-size: 19px; font-weight: 700; color: #00BA90;" data-layout-ignore>ALL SALES REPS ✓</div>
+                </div>
+
+                <div id="b6-pill" style="position: absolute; bottom: 26px; left: 90px; width: 700px; padding: 18px 28px; border-radius: 999px; background: #0F172A; color: #FFFFFF; text-align: center; font-size: 24px; font-weight: 700; letter-spacing: 0.08em;" data-layout-ignore>ZERO LOST FOLLOW-UPS ACROSS EVERY REP</div>
+              </div>
+            </div>
+
+            <!-- BEAT 07: TOWER PROGRESS PHOTOS + STAGE BILLING + HANDOVER (local 8.40..16.25s) -->
+            <div id="layer-07" class="layer">
+              <div class="b7-wrap">
+                <div id="b7-gauge" class="ui-card b7-gauge" data-layout-allow-overlap>
+                  <div style="font-size: 20px; font-weight: 700; color: #EA580C; letter-spacing: 0.08em;" data-layout-ignore>TOWER RISE</div>
+                  <div style="width: 48px; height: 550px; border-radius: 999px; background: #F1F5F9; border: 1.5px solid #E2E8F0; position: relative; overflow: hidden;">
+                    <div id="b7-fill" style="position: absolute; bottom: 0; left: 0; right: 0; height: 86%; border-radius: 999px; transform-origin: bottom center; background: linear-gradient(180deg, #00BA90 0%, #24AEDE 52%, #FC8A0C 100%);"></div>
+                  </div>
+                  <div>
+                    <div id="b7-fl" style="font-size: 46px; font-weight: 700; color: #0F172A; white-space: nowrap;">1st FL</div>
+                    <div style="font-size: 19px; font-weight: 700; color: #00BA90; margin-top: 4px;" data-layout-ignore>MILESTONE</div>
+                  </div>
+                </div>
+
+                <div class="b7-col">
+                  <div id="b7-pol" class="ui-card" style="flex: 1; padding: 24px; border: 2.5px solid #FC8A0C; display: flex; flex-direction: column; justify-content: space-between;" data-layout-allow-overlap>
+                    <div style="width: 100%; height: 470px; border-radius: 20px; overflow: hidden;">
+                      <img id="b7-img" src="assets/media/white_const_crane.jpg" alt="Daytime construction progress" style="width: 100%; height: 100%; object-fit: cover;" />
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 12px;">
+                      <span style="font-size: 28px; font-weight: 700; color: #0F172A;">Buyer Progress Photos</span>
+                      <span style="padding: 8px 16px; border-radius: 999px; background: #FFF7ED; color: #EA580C; font-size: 19px; font-weight: 700;" data-layout-ignore>LIVE SYNC</span>
+                    </div>
+                  </div>
+
+                  <div id="b7-bill" class="ui-card" style="padding: 28px 30px; border: 2.5px solid #00BA90; display: flex; justify-content: space-between; align-items: center;" data-layout-allow-overlap>
+                    <div>
+                      <div style="font-size: 20px; font-weight: 700; color: #047857; letter-spacing: 0.06em;" data-layout-ignore>DEMAND + HANDOVER</div>
+                      <div style="font-size: 32px; font-weight: 700; color: #0F172A; margin-top: 4px;">₹12.5L Automated</div>
+                    </div>
+                    <div id="b7-tog" style="width: 106px; height: 54px; border-radius: 999px; background: #E2E8F0; padding: 6px; display: flex; align-items: center;">
+                      <div id="b7-knob" style="width: 42px; height: 42px; border-radius: 50%; background: #FFFFFF; box-shadow: 0 4px 10px rgba(0,0,0,0.2);"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- BEAT 08: 2.0X DOUBLE DEALS + MIS DONUT + 3D STACK (local 15.72..23.40s) -->
+            <div id="layer-08" class="layer">
+              <div class="b8-wrap">
+                <div id="b8-left" class="ui-card b8-bar-card" data-layout-allow-overlap>
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="font-size: 20px; font-weight: 700; color: #0284C7; letter-spacing: 0.06em;" data-layout-ignore>LIVE SALES MIS</span>
+                    <span id="b8-noise" style="padding: 8px 16px; border-radius: 999px; background: #ECFDF5; color: #047857; font-size: 19px; font-weight: 700;" data-layout-ignore>ZERO NOISE</span>
+                  </div>
+                  <svg viewBox="0 0 410 540" width="410" height="540" style="width: 100%; height: auto;">
+                    <defs><linearGradient id="b8g" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#00BA90" /><stop offset="100%" stop-color="#24AEDE" /></linearGradient></defs>
+                    <line x1="16" y1="490" x2="394" y2="490" stroke="#CBD5E1" stroke-width="4" />
+                    <g id="b8-b1" style="transform-origin: 104px 490px;">
+                      <rect x="34" y="290" width="140" height="200" rx="20" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2.5" />
+                      <text x="104" y="266" text-anchor="middle" fill="#64748B" font-size="44" font-weight="700">1.0x</text>
+                      <text x="104" y="395" text-anchor="middle" fill="#475569" font-size="28" font-weight="700">Plain CRM</text>
+                    </g>
+                    <g id="b8-b2" style="transform-origin: 298px 490px;">
+                      <rect x="218" y="96" width="160" height="394" rx="22" fill="url(#b8g)" />
+                      <text id="b8-num" x="298" y="70" text-anchor="middle" fill="#0F172A" font-size="56" font-weight="700">1.0x</text>
+                      <text x="298" y="248" text-anchor="middle" fill="#FFFFFF" font-size="30" font-weight="700">OmniOne</text>
+                      <text x="298" y="290" text-anchor="middle" fill="#E0F2FE" font-size="22" font-weight="700" data-layout-ignore>Double Deals</text>
+                    </g>
+                  </svg>
+                  <div style="padding: 16px; border-radius: 16px; background: #F8FAFC; border: 1.5px solid #E2E8F0; text-align: center; font-size: 28px; font-weight: 700; color: #0F172A;">Small Team · Double ROI</div>
+                </div>
+
+                <div class="b8-rcol">
+                  <div id="b8-donut-card" class="ui-card" style="padding: 26px; display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center;" data-layout-allow-overlap>
+                    <svg width="164" height="164" viewBox="0 0 120 120">
+                      <circle cx="60" cy="60" r="44" fill="none" stroke="#E2E8F0" stroke-width="16" />
+                      <circle cx="60" cy="60" r="44" fill="none" stroke="#24AEDE" stroke-width="16" stroke-dasharray="144 276" transform="rotate(-90 60 60)" />
+                      <circle cx="60" cy="60" r="44" fill="none" stroke="#00BA90" stroke-width="16" stroke-dasharray="80 276" stroke-dashoffset="-146" transform="rotate(-90 60 60)" />
+                      <circle cx="60" cy="60" r="44" fill="none" stroke="#FC8A0C" stroke-width="16" stroke-dasharray="48 276" stroke-dashoffset="-228" transform="rotate(-90 60 60)" />
+                    </svg>
+                    <div>
+                      <div style="font-size: 28px; font-weight: 700; color: #0F172A;">Channel Partner MIS</div>
+                      <div style="font-size: 21px; font-weight: 700; color: #00BA90; margin-top: 6px;" data-layout-ignore>Live Revenue Synced</div>
+                    </div>
+                  </div>
+
+                  <div id="b8-stack" class="ui-card" style="flex: 1; padding: 24px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);" data-layout-allow-overlap>
+                    <div id="b8-s1" style="width: 286px; padding: 18px 20px; border-radius: 18px; background: #24AEDE; color: #FFFFFF; font-size: 24px; font-weight: 700; text-align: center; box-shadow: 0 8px 0 #0284C7, 0 20px 30px rgba(2,132,199,0.22); transform: perspective(750px) rotateX(38deg) rotateZ(-14deg); margin-bottom: -8px;" data-layout-ignore>Live Revenue</div>
+                    <div id="b8-s2" style="width: 286px; padding: 18px 20px; border-radius: 18px; background: #00BA90; color: #FFFFFF; font-size: 24px; font-weight: 700; text-align: center; box-shadow: 0 8px 0 #047857, 0 20px 30px rgba(0,186,144,0.20); transform: perspective(750px) rotateX(38deg) rotateZ(-14deg); margin-bottom: -8px;" data-layout-ignore>Partner MIS</div>
+                    <div id="b8-s3" style="width: 286px; padding: 18px 20px; border-radius: 18px; background: #0F172A; color: #FFFFFF; font-size: 24px; font-weight: 700; text-align: center; box-shadow: 0 8px 0 #020617, 0 20px 30px rgba(15,23,42,0.24); transform: perspective(750px) rotateX(38deg) rotateZ(-14deg);" data-layout-ignore>Unit Inventory</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- BEAT 09: APERTURE SKYLINE TOWERS + OVERTAKE (local 22.90..30.60s) -->
+            <div id="layer-09" class="layer">
+              <div class="b9-wrap">
+                <div style="padding: 18px 28px; border-radius: 999px; background: #0F172A; color: #FFFFFF; text-align: center; font-size: 24px; font-weight: 700; letter-spacing: 0.08em;" data-layout-ignore>TOP BUILDERS SILENTLY SHIFTING TO OMNIONE</div>
+
+                <div class="b9-towers">
+                  <div id="b9-t1" class="ui-card" style="width: 262px; height: 420px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between; border-top: 8px solid #FC8A0C;" data-layout-allow-overlap>
+                    <img src="assets/media/white_skyline_modern.jpg" alt="Tower 1" style="width: 100%; height: 260px; object-fit: cover; border-radius: 16px;" />
+                    <div class="b9-wins" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;">
+                      <div style="height: 32px; border-radius: 8px; background: #24AEDE;"></div>
+                      <div style="height: 32px; border-radius: 8px; background: #FC8A0C;"></div>
+                      <div style="height: 32px; border-radius: 8px; background: #00BA90;"></div>
+                    </div>
+                    <div style="font-size: 28px; font-weight: 700; text-align: center;">West Tower</div>
+                  </div>
+
+                  <div id="b9-t2" class="ui-card" style="width: 292px; height: 500px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; border: 3px solid #24AEDE;" data-layout-allow-overlap>
+                    <img src="assets/media/white_tower_flagship.jpg" alt="Flagship OS" style="width: 100%; height: 320px; object-fit: cover; border-radius: 18px;" />
+                    <div class="b9-wins" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px;">
+                      <div style="height: 34px; border-radius: 8px; background: #00BA90;"></div>
+                      <div style="height: 34px; border-radius: 8px; background: #24AEDE;"></div>
+                      <div style="height: 34px; border-radius: 8px; background: #A8CC0C;"></div>
+                      <div style="height: 34px; border-radius: 8px; background: #FC8A0C;"></div>
+                    </div>
+                    <div style="font-size: 29px; font-weight: 700; color: #0284C7; text-align: center;">OmniOne OS</div>
+                  </div>
+
+                  <div id="b9-t3" class="ui-card" style="width: 262px; height: 390px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between; border-top: 8px solid #00BA90;" data-layout-allow-overlap>
+                    <img src="assets/media/white_const_towers.jpg" alt="East Wing" style="width: 100%; height: 230px; object-fit: cover; border-radius: 16px;" />
+                    <div class="b9-wins" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;">
+                      <div style="height: 32px; border-radius: 8px; background: #00BA90;"></div>
+                      <div style="height: 32px; border-radius: 8px; background: #24AEDE;"></div>
+                      <div style="height: 32px; border-radius: 8px; background: #E2E8F0;"></div>
+                    </div>
+                    <div style="font-size: 28px; font-weight: 700; text-align: center;">East Wing</div>
+                  </div>
+                </div>
+
+                <div class="ui-card" style="padding: 34px 36px;" data-layout-allow-overlap>
+                  <div style="position: relative; height: 16px; border-radius: 999px; background: #E2E8F0;">
+                    <div id="b9-fill" style="width: 100%; height: 100%; border-radius: 999px; transform-origin: 0% 50%; background: linear-gradient(90deg, #00BA90, #24AEDE);"></div>
+                    <div style="position: absolute; left: 26%; top: -10px; width: 36px; height: 36px; border-radius: 50%; background: #94A3B8; border: 4px solid #FFFFFF;"></div>
+                    <div id="b9-lead" style="position: absolute; left: 120px; top: -14px; width: 44px; height: 44px; border-radius: 50%; background: #0284C7; border: 5px solid #FFFFFF; box-shadow: 0 8px 18px rgba(2,132,199,0.35);"></div>
+                  </div>
+                  <div style="display: flex; justify-content: space-between; margin-top: 22px; font-size: 24px; font-weight: 700;" data-layout-ignore>
+                    <span style="color: #64748B;">LEGACY CRM ▼</span>
+                    <span style="color: #0284C7;">OMNIONE OS LEAD ▲</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- BEAT 10: OMNIONE COMMENT CTA + POP-OPEN OS BOX (local 30.08..38.74s) -->
+            <div id="layer-10" class="layer">
+              <div class="b10-wrap">
+                <div id="b10-bar" class="ui-card b10-bar" data-layout-allow-overlap>
+                  <div style="font-size: 50px; font-weight: 700; letter-spacing: 0.12em; color: #0F172A;"><span id="b10-typed"></span><span id="b10-caret" style="color: #AE001E;">|</span></div>
+                  <div id="b10-send" class="b10-send">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13M22 2L15 22L11 13M22 2L2 9L11 13" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                    <div id="b10-rip" class="b10-rip"></div>
+                  </div>
+                </div>
+
+                <div id="b10-box" class="ui-card b10-box" data-layout-allow-overlap>
+                  <div id="b10-lid" style="height: 18px; border-radius: 999px; background: linear-gradient(90deg, #AE001E, #FC8A0C, #A8CC0C, #00BA90, #24AEDE); transform-origin: right center;"></div>
+                  <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px;">
+                    <div class="b10-mod" style="padding: 22px 18px; border-radius: 18px; background: #F0F9FF; border: 2px solid #24AEDE; text-align: center; font-size: 28px; font-weight: 700; color: #0369A1;">Portals Sync</div>
+                    <div class="b10-mod" style="padding: 22px 18px; border-radius: 18px; background: #ECFDF5; border: 2px solid #00BA90; text-align: center; font-size: 28px; font-weight: 700; color: #047857;">3D Portal</div>
+                    <div class="b10-mod" style="padding: 22px 18px; border-radius: 18px; background: #F7FEE7; border: 2px solid #A8CC0C; text-align: center; font-size: 28px; font-weight: 700; color: #3F6212;">24/7 AI Bot</div>
+                    <div class="b10-mod" style="padding: 22px 18px; border-radius: 18px; background: #FFF7ED; border: 2px solid #FC8A0C; text-align: center; font-size: 28px; font-weight: 700; color: #C2410C;">Smart CRM</div>
+                    <div class="b10-mod" style="padding: 22px 18px; border-radius: 18px; background: #FEF2F2; border: 2px solid #AE001E; text-align: center; font-size: 28px; font-weight: 700; color: #AE001E;">Site Progress</div>
+                    <div class="b10-mod" style="padding: 22px 18px; border-radius: 18px; background: #F1F5F9; border: 2px solid #0F172A; text-align: center; font-size: 28px; font-weight: 700; color: #0F172A;">Sales &amp; MIS</div>
+                  </div>
+                  <div id="b10-dm" style="display: flex; justify-content: space-between; align-items: center; padding-top: 8px;">
+                    <img src="assets/media/white_demo_thumb.jpg" alt="OmniOne Demo Preview" style="width: 120px; height: 84px; object-fit: cover; border-radius: 14px; border: 1.5px solid #E2E8F0;" />
+                    <div style="flex: 1; padding-left: 20px;">
+                      <div style="font-size: 29px; font-weight: 700; color: #0F172A;">OmniOne OS Demo Link</div>
+                      <div style="font-size: 22px; font-weight: 700; color: #00BA90; margin-top: 4px;" data-layout-ignore>✓ Sent Straight to Your DM Inbox</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div id="b10-foot" class="ui-card" style="padding: 22px 32px; display: flex; justify-content: space-between; align-items: center;" data-layout-allow-overlap>
+                  <img src="assets/media/logo-primary.png" alt="Starlight Tech Services Pvt Ltd" style="height: 62px; width: auto;" />
+                  <div style="text-align: right;">
+                    <div style="font-size: 28px; font-weight: 700; color: #0284C7;">www.starlight-india.com</div>
+                    <div style="font-size: 18px; font-weight: 700; color: #64748B; margin-top: 2px;" data-layout-ignore>SMART REAL ESTATE OS</div>
+                  </div>
+                </div>
+
+                <svg id="b10-cur" viewBox="0 0 36 36" fill="none" style="position: absolute; top: 150px; right: 20px; width: 54px; height: 54px; z-index: 40; filter: drop-shadow(0 8px 16px rgba(15,23,42,0.28)); opacity: 0;">
+                  <path d="M5 4L15 31L19.5 19.5L31 15L5 4Z" fill="#0F172A" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+        <script>
+          (function () {
+            var p6 = document.querySelector("#b6-beam"), l6 = p6.getTotalLength();
+            gsap.set(p6, { strokeDasharray: l6, strokeDashoffset: l6 });
+
+            var flEl = document.getElementById("b7-fl"), flVal = { n: 1 };
+            var numEl = document.getElementById("b8-num"), numVal = { v: 1.0 };
+            var typedEl = document.getElementById("b10-typed"), word = "OMNIONE", stVal = { i: 0 };
+
+            var tl = gsap.timeline({ paused: true });
+            tl.fromTo("#halo-2", { opacity: 0 }, { opacity: 0.9, duration: 0.55, ease: "power2.out" }, 0.12);
+            tl.to("#halo-2", { background: "rgba(252,138,12,0.13)", duration: 2.0 }, 8.3);
+            tl.to("#halo-2", { background: "rgba(36,174,222,0.14)", duration: 2.0 }, 15.6);
+            tl.to("#halo-2", { background: "rgba(0,186,144,0.12)", duration: 2.0 }, 22.8);
+            tl.to("#halo-2", { background: "rgba(36,174,222,0.16)", duration: 2.0 }, 29.9);
+
+            // BEAT 06 (global 36.65..44.51 -> local 0.25..8.11s)
+            tl.set("#layer-06", { visibility: "visible" }, 0.18);
+            tl.fromTo("#layer-06", { opacity: 0, y: 18, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.50, ease: "power3.out" }, 0.18);
+            tl.fromTo("#b6-st1", { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.42, ease: "back.out(1.4)" }, 2.55);
+            tl.to(p6, { strokeDashoffset: l6 * 0.62, duration: 0.85, ease: "power2.out" }, 2.65);
+            tl.to("#b6-dot", { attr: { cx: 310, cy: 720 }, duration: 0.85, ease: "power2.out" }, 2.65);
+
+            tl.to(p6, { strokeDashoffset: l6 * 0.30, duration: 0.85, ease: "power2.inOut" }, 3.75);
+            tl.to("#b6-dot", { attr: { cx: 310, cy: 470 }, duration: 0.36, ease: "power2.in" }, 3.75);
+            tl.to("#b6-dot", { attr: { cx: 586, cy: 470 }, duration: 0.49, ease: "power2.out" }, 4.11);
+            tl.fromTo("#b6-st2", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.42, ease: "back.out(1.4)" }, 4.00);
+
+            tl.to(p6, { strokeDashoffset: 0, duration: 0.90, ease: "power2.inOut" }, 5.15);
+            tl.to("#b6-dot", { attr: { cx: 586, cy: 220 }, duration: 0.36, ease: "power2.in" }, 5.15);
+            tl.to("#b6-dot", { attr: { cx: 856, cy: 220 }, duration: 0.54, ease: "power2.out" }, 5.51);
+            tl.fromTo("#b6-st3", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.42, ease: "back.out(1.4)" }, 5.40);
+            tl.fromTo("#b6-pill", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 6.40);
+
+            // Morph 06 -> 07 (local 8.25..8.88s)
+            tl.to("#b6-st2", { x: 160, y: -120, scale: 1.25, opacity: 0, duration: 0.56, ease: "power3.inOut" }, 8.25);
+            tl.to(["#b6-st1", "#b6-st3", "#b6-pill"], { opacity: 0, scale: 0.92, duration: 0.52 }, 8.25);
+            tl.set("#layer-06", { visibility: "hidden" }, 8.92);
+
+            // BEAT 07 (global 44.86..51.83 -> local 8.46..15.43s)
+            tl.set("#layer-07", { visibility: "visible" }, 8.40);
+            tl.to("#layer-07", { opacity: 1, duration: 0.35 }, 8.40);
+            tl.fromTo("#b7-gauge", { x: -30, opacity: 0 }, { x: 0, opacity: 1, duration: 0.45, ease: "power3.out" }, 8.55);
+            tl.fromTo("#b7-fill", { scaleY: 0.1 }, { scaleY: 1.0, duration: 2.5, ease: "power2.out" }, 8.95);
+            tl.to(flVal, { n: 14, duration: 2.5, ease: "steps(13)", onUpdate: function () {
+              flEl.textContent = Math.round(flVal.n) + "th FL";
+            }}, 8.95);
+            tl.fromTo("#b7-pol", { scale: 0.92, y: 24, opacity: 0 }, { scale: 1, y: 0, opacity: 1, duration: 0.48, ease: "back.out(1.4)" }, 10.55);
+            tl.fromTo("#b7-bill", { y: 28, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "back.out(1.4)" }, 12.05);
+            tl.to("#b7-knob", { x: 52, duration: 0.36, ease: "back.out(1.5)" }, 13.45);
+            tl.to("#b7-tog", { backgroundColor: "#00BA90", duration: 0.32 }, 13.45);
+
+            // Morph 07 -> 08 (local 15.60..16.22s)
+            tl.to("#b7-gauge", { x: 110, scaleX: 1.25, opacity: 0, duration: 0.56, ease: "power3.inOut" }, 15.60);
+            tl.to(["#b7-pol", "#b7-bill"], { opacity: 0, scale: 0.92, duration: 0.52 }, 15.60);
+            tl.set("#layer-07", { visibility: "hidden" }, 16.25);
+
+            // BEAT 08 (global 52.18..59.01 -> local 15.78..22.61s)
+            tl.set("#layer-08", { visibility: "visible" }, 15.72);
+            tl.to("#layer-08", { opacity: 1, duration: 0.35 }, 15.72);
+            tl.fromTo("#b8-donut-card", { y: -24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "back.out(1.4)" }, 15.95);
+            tl.fromTo(["#b8-s3", "#b8-s2", "#b8-s1"], { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, stagger: 0.16, ease: "back.out(1.4)" }, 16.65);
+            tl.fromTo("#b8-b1", { scaleY: 0.1, opacity: 0 }, { scaleY: 1, opacity: 1, duration: 0.45, ease: "back.out(1.2)" }, 18.05);
+            tl.fromTo("#b8-b2", { scaleY: 0.15, opacity: 0 }, { scaleY: 1, opacity: 1, duration: 1.4, ease: "power3.out" }, 18.95);
+            tl.to(numVal, { v: 2.0, duration: 1.4, ease: "power2.out", onUpdate: function () {
+              numEl.textContent = numVal.v.toFixed(1) + "x";
+            }}, 19.05);
+            tl.fromTo("#b8-noise", { scale: 0.75, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.6)" }, 21.50);
+
+            // Morph 08 -> 09 (local 22.80..23.42s)
+            tl.to(["#b8-left", "#b8-donut-card", "#b8-stack"], { y: -30, scale: 0.94, opacity: 0, duration: 0.56, ease: "power3.inOut" }, 22.80);
+            tl.set("#layer-08", { visibility: "hidden" }, 23.45);
+
+            // BEAT 09 (global 59.36..66.16 -> local 22.96..29.76s)
+            tl.set("#layer-09", { visibility: "visible" }, 22.90);
+            tl.to("#layer-09", { opacity: 1, duration: 0.35 }, 22.90);
+            tl.fromTo(["#b9-t1", "#b9-t2", "#b9-t3"], { y: 36, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, stagger: 0.16, ease: "back.out(1.3)" }, 23.15);
+            tl.fromTo(".b9-wins div", { opacity: 0.12 }, { opacity: 1, duration: 0.1, stagger: 0.14, ease: "steps(1)" }, 25.70);
+            tl.fromTo("#b9-fill", { scaleX: 0.25 }, { scaleX: 0.86, duration: 1.85, ease: "power3.inOut" }, 26.95);
+            tl.to("#b9-lead", { x: 540, duration: 1.85, ease: "power3.inOut" }, 26.95);
+
+            // Morph 09 -> 10 (local 29.95..30.60s)
+            tl.to("#b9-t2", { y: -260, scaleX: 1.45, scaleY: 0.35, opacity: 0, duration: 0.58, ease: "power3.inOut" }, 29.95);
+            tl.to(["#b9-t1", "#b9-t3"], { scale: 0.85, opacity: 0, duration: 0.52 }, 29.95);
+            tl.set("#layer-09", { visibility: "hidden" }, 30.62);
+
+            // BEAT 10 (global 66.51..75.14 -> local 30.11..38.74s)
+            tl.set("#layer-10", { visibility: "visible" }, 30.08);
+            tl.to("#layer-10", { opacity: 1, duration: 0.35 }, 30.08);
+            tl.fromTo("#b10-bar", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "back.out(1.4)" }, 30.35);
+            tl.fromTo("#b10-box", { y: 28, opacity: 0 }, { y: 0, opacity: 1, duration: 0.42, ease: "power3.out" }, 30.85);
+            tl.to(stVal, { i: word.length, duration: 1.05, ease: "steps(" + word.length + ")", onUpdate: function () {
+              typedEl.textContent = word.slice(0, Math.round(stVal.i));
+            }}, 32.95);
+            tl.fromTo("#b10-cur", { x: 40, y: 70, opacity: 0 }, { x: -40, y: -96, opacity: 1, duration: 0.35, ease: "power3.out" }, 33.90);
+            tl.to("#b10-send", { scale: 0.86, duration: 0.08 }, 34.28);
+            tl.to("#b10-send", { scale: 1.0, duration: 0.14 }, 34.36);
+            tl.to("#b10-caret", { opacity: 0, duration: 0.08 }, 34.32);
+            tl.fromTo("#b10-rip", { scale: 0.8, opacity: 0.95 }, { scale: 2.3, opacity: 0, duration: 0.5, ease: "power2.out" }, 34.30);
+
+            tl.to("#b10-lid", { rotation: -2.8, y: -8, duration: 0.42, ease: "back.out(1.6)" }, 34.65);
+            tl.fromTo(".b10-mod", { y: -14, scale: 0.88, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.32, stagger: 0.08, ease: "back.out(1.5)" }, 34.75);
+            tl.fromTo("#b10-dm", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 35.75);
+            tl.fromTo("#b10-foot", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.42, ease: "back.out(1.3)" }, 36.05);
+
+            tl.seek(0);
+            window.__timelines = window.__timelines || {};
+            window.__timelines["stage-act2"] = tl;
+          })();
+        </script>
+      </div>
+    </template>
+  </body>
+</html>
