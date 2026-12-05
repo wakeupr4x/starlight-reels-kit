@@ -9,7 +9,7 @@ Before brainstorming or creating ANY reel, check **`knowledge/categories.json`**
 
 | Category | When Used | Knowledge & Visual References to Load | Default Visual & Motion Skills *(Plug Editor's Custom Skills Here)* |
 | :--- | :--- | :--- | :--- |
-| **`products`** | Showcasing **OmniOne Smart Real Estate OS**, a Starlight chatbot (`Real Estate`, `Hospital`, `Retail Customer`, `Retail Staff`), or a BAP feature | `knowledge/products/_index.md` + matching `knowledge/products/*.md` + `references/contact-sheets/omnione-white-ui-morph-final-sheet.jpg` + `references/ig-reels-9x16-safe-zone-guide.png` | **Default: `08-clients-and-brands/starlight-white-ui-morph`** *(White Studio UI-Morph style)* · Alternates: `08-clients-and-brands/starlight-hybrid-visual` *(POV/dark hybrid)*, `08-clients-and-brands/starlight-doc-style` *(archival documentary)* + `08-clients-and-brands/starlight-tech-services` + `02-short-form-reels/video-editing-visual-language` + `03-motion-and-code/hyperframes` |
+| **`products`** | Showcasing **OmniOne Smart Real Estate OS**, a Starlight chatbot (`Real Estate`, `Hospital`, `Retail Customer`, `Retail Staff`), or a BAP feature | `knowledge/products/_index.md` + matching `knowledge/products/*.md` + `references/ig-reels-9x16-safe-zone-guide.png` + `references/starlight-hud-lockup-reference.jpg` | **Theme Direction: `08-clients-and-brands/starlight-white-ui-morph`** *(theme/palette/safe-zones ONLY — generate fresh bespoke visuals every time)* + creatively combine `02-short-form-reels/ui-morph-reel`, `saas-explainer-motion`, `editorial-motion-reels`, `03-motion-and-code/gsap-animation`, `motion-graphics`, `04-2d-3d-and-vfx/three-js`, `06-media-and-analysis/image-fetcher` + `hyperframes` |
 | **`starlight`** | About Starlight Tech Services as a company (`Connected Ecosystem`, `5 Quick Tech Fixes`, `If Starlight Built Your System`, `15 Ready Systems / 6 Industries`) | `knowledge/company/starlight-profile.md` + `knowledge/company/starlight-reels-blueprint.md` + `references/README.md` | `08-clients-and-brands/starlight-white-ui-morph` OR `02-short-form-reels/ui-morph-reel` / `saas-explainer-motion` + `02-short-form-reels/video-editing-visual-language` + `03-motion-and-code/hyperframes` |
 | **`general-tech`** | Latest AI/tech news, WhatsApp/Meta shifts, or tech explainers translated for Indian businesses | `knowledge/general-tech/trends-playbook.md` + `search_web` live trends + `07-strategy-and-ideation/generate-fresh-ideas` | `02-short-form-reels/editorial-motion-reels` + `02-short-form-reels/ui-morph-reel` + `02-short-form-reels/video-editing-visual-language` + `03-motion-and-code/hyperframes` |
 
@@ -18,7 +18,7 @@ Before brainstorming or creating ANY reel, check **`knowledge/categories.json`**
 2. **Always check `knowledge/used-ideas.md` first** before brainstorming, and record newly selected ideas into `knowledge/used-ideas.md` in Step 2.
 3. **Inspect `CATALOG.json`, `references/`, & `knowledge/categories.json` next.**
 4. **For `general-tech`:** Verify `trends-playbook.md` Section 5 freshness (auto-updated twice weekly via `.github/workflows/update-tech-trends.yml` / `scripts/update_tech_trends.py`; refresh via `search_web` if >3 days old).
-5. **Load 1 category knowledge set + 1 visual reference sheet + 1 primary visual style (`starlight-white-ui-morph`, `starlight-hybrid-visual`, or `starlight-doc-style`) + `hyperframes`.** Never mix conflicting visual themes in one reel.
+5. **Load 1 category knowledge set + `references/ig-reels-9x16-safe-zone-guide.png` + 1 primary visual theme (`starlight-white-ui-morph`, `starlight-hybrid-visual`, or `starlight-doc-style`) + diverse creative graphic skills (`three-js`, `gsap-animation`, `motion-graphics`, `ui-morph-reel`, `editorial-motion-reels`, `saas-explainer-motion`, `image-fetcher`) + `hyperframes`.** Never clone layouts, scenes, or contact sheets from past reels; always invent fresh script-native visuals.
 6. **Check `has_resources: true`** in `CATALOG.json`—skills like `instagram-editing`, `motion-studio`, `ui-morph-reel`, and `starlight-tech-services` contain bundled assets and reference sheets.
 
 ---
@@ -33,7 +33,7 @@ Before brainstorming or creating ANY reel, check **`knowledge/categories.json`**
 - **Want a full multi-role agency production workflow?** -> `01-video-production/motion-studio` or `take-one`
 
 ### Short-Form 9:16 Reels
-- **Current Starlight flagship minimal White Studio UI-Morph (`products` & `starlight` default)?** -> `08-clients-and-brands/starlight-white-ui-morph` (`reels/2026-11-29-omnione-white-ui-morph/` + `references/contact-sheets/omnione-white-ui-morph-final-sheet.jpg`)
+- **Starlight White Studio UI-Morph theme direction (`products` & `starlight` default)?** -> `08-clients-and-brands/starlight-white-ui-morph` *(Design system, palette & safe zones ONLY — always invent 100% fresh bespoke visuals & multi-skill graphics per reel; never clone prior reels)*
 - **Hybrid Documentary + Kinetic Split UI (`Helvetica Neue`, 3–4 colors, shallow DoF)?** -> `08-clients-and-brands/starlight-hybrid-visual` + `08-clients-and-brands/starlight-tech-services`
 - **Tactile dark/archival audit editorial?** -> `08-clients-and-brands/starlight-doc-style` + `08-clients-and-brands/starlight-tech-services`
 - **One-scene continuous UI morph study reference (`6-reel grammar`)?** -> `02-short-form-reels/ui-morph-reel`

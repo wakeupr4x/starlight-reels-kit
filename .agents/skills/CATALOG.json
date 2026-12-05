@@ -79,7 +79,7 @@
       "path": "01-video-production/diffusion-studio/SKILL.md",
       "files": 1,
       "has_resources": false,
-      "description": "Understand, generate, and compose video edits using Diffusion Studio (diffusionstudio/skills) — analyze video/audio/images, locate scenes and moments, and build programmatic timeline compositions. Use when composing multi-track edits or analyzing footage with Diffusion Studio."
+      "description": "Understand, generate, and compose video edits using Diffusion Studio (diffusionstudio/skills) \u2014 analyze video/audio/images, locate scenes and moments, and build programmatic timeline compositions. Use when composing multi-track edits or analyzing footage with Diffusion Studio."
     },
     {
       "id": "explainroo",
@@ -169,7 +169,7 @@
       "path": "02-short-form-reels/ui-morph-reel/SKILL.md",
       "files": 12,
       "has_resources": true,
-      "description": "The 'one-scene UI morph' explainer Reel style learned frame by frame from six reference Reels (Nov 2026) - a vertical 9:16, 55-95 s continuous video with no cuts. One hero object stays in the middle of the screen and keeps morphing into the next one (YouTube to Instagram, card to vault, database to server stack). Features word-by-word wipe captions with serif italic underlines and tinted pills, isometric clay 3D props, realistic micro-UI data, and 4 proven formats (news explainer, story walkthrough, system build, and Claude checklist with orange pixel mascot and ticking counter)."
+      "description": "Continuous zero-cut one-scene UI morph grammar and timing discipline (morph physics, word-by-word captions with keyword treatments, beat pacing, -14 LUFS). Direction and motion reference only\u2014always invent 100% original hero objects, bespoke imagery/3D props, and domain-specific scenes per script rather than copying reference layouts."
     },
     {
       "id": "video-editing-visual-language",
@@ -448,7 +448,7 @@
       "path": "08-clients-and-brands/starlight-white-ui-morph/SKILL.md",
       "files": 1,
       "has_resources": false,
-      "description": "Current production visual and motion style for Starlight Tech Services (starlight-india.com) clean White Studio UI-Morph vertical 9:16 reels (validated on OmniOne Smart Real Estate OS). Uses pure white dot-matrix canvas, exact Starlight logo spectrum colors, Helvetica Neue only, card-free floating top captions, expanded IG Reels safe zone (y=436..1396px), zero slide numbers or unverified TM marks, fluid cross-act morphs, and dual VoiceStudio or Google AI Studio Gemini TTS narration at -14 LUFS."
+      "description": "Creative theme, Starlight logo color palette, Helvetica Neue typography, IG safe-zone envelope (y=436..1396px), and -14 LUFS audio direction for Starlight Tech Services White Studio UI-Morph vertical 9:16 reels. Defines ONLY the visual theme and direction\u2014never a scene template. Every reel must generate 100% fresh bespoke visuals, metaphors, and multi-skill graphic techniques across the skill library."
     }
   ]
 }

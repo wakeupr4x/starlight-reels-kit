@@ -34,7 +34,7 @@ If Instagram shows a login wall, Antigravity opens `instagram.com` in the splits
 Just reply:
 - *"Make a reel using idea 2"*
 
-Antigravity confirms your **Voiceover choice (`VoiceStudio` or `Google AI Studio API Key`)**, loads the matching category knowledge + visual benchmarks from **`references/`** + **`.agents/skills/08-clients-and-brands/starlight-white-ui-morph/SKILL.md`** (`Helvetica Neue` only, Starlight logo palette, card-free top captions, IG safe-zone framing, zero slide numbers / zero `™` marks), synthesizes calm clear narration + `-14 LUFS` SFX/BGM mix, runs `hyperframes check --safe-zone reels`, renders `renders/<slug>.mp4`, and inspects the contact sheet + close-up frames before delivery.
+Antigravity confirms your **Voiceover choice (`VoiceStudio` or `Google AI Studio API Key`)**, loads the matching category knowledge + **`.agents/skills/08-clients-and-brands/starlight-white-ui-morph/SKILL.md`** theme direction (`Helvetica Neue`, Starlight logo palette, card-free top captions, IG safe-zone framing) + creative graphic skills across `.agents/skills/` (`three-js`, `gsap-animation`, `motion-graphics`, `ui-morph-reel`, `image-fetcher`, etc.) to design **100% fresh, script-specific visuals** (never cloning past contact sheets), synthesizes calm clear narration + `-14 LUFS` SFX/BGM mix, runs `hyperframes check --safe-zone reels`, renders `renders/<slug>.mp4`, and inspects the storyboard/contact sheet before delivery.
 
 ---
 

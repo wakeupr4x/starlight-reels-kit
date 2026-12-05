@@ -23,6 +23,10 @@ All six references were 720x1280, 30 fps and mastered to **-14 LUFS**.
 | 20691 Data safety checklist | 75 s | dark navy/indigo | "Claude! … so please:" checklist with 20 items, NN/20 counter |
 | 62659 App speed checklist | 86 s | dark navy, teal/orange glows | same format with 31 items, NN/31 counter |
 
+
+> **CRITICAL — Direction & Morph Grammar ONLY (Never Copy Reference Scenes):**
+> The six reference videos and `references/` stills exist solely to teach **morph physics, caption timing, spacing, and visual hierarchy**. **NEVER clone, trace, or repeat the same hero objects, UI cards, or scene layouts across new videos.** Always invent **100% fresh visual metaphors, bespoke illustrations/3D props/photography, and creative multi-skill compositions** tailored uniquely to the new script.
+
 ## The core idea
 **There are no cuts and no slides.** The whole Reel is one continuous stage. A single **hero object** sits in the centre (about the middle 45% of the frame, y ≈ 35-75%). When the script moves on, that object **morphs, splits, flies or opens** into the next object. For example:
 - YouTube logo → Instagram logo, which then becomes a door that opens to show a video card.
@@ -97,7 +101,7 @@ The viewer's eye never has to look for the new thing, because it grows out of th
 1. Get the script (or VO) from the user. If there is no VO, ask which voice/TTS to use. Run Whisper (whisper.cpp `whisper-cli -oj`, or openai-whisper with word timestamps) to get word timings.
 2. Choose the format and theme (light or dark), plus the client's brand colours and font.
 3. Write a **beat sheet**: for every caption phrase, give the time, the hero object, how it morphs from the previous one, the keyword treatment and the SFX.
-4. **Make a storyboard with one still per beat and send it for approval. Do not render before approval.**
+4. **Make a fresh, original storyboard with one still per beat (verifying ZERO cloned layouts or recycled assets from prior reels or reference sheets) and send it for approval. Do not render before approval.**
 5. Build it in Remotion, HyperFrames, or any code-based video tool you have. Make one continuous composition with persistent elements whose props tween, never separate scenes. Captions come from the word timings.
 6. Render at 1080x1920, 30 fps (the references are 720 wide, so use 1.5x every px value above).
 7. **Two reviewer agents check it frame by frame.** They look for:
