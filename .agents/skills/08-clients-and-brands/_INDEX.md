@@ -13,7 +13,7 @@
 
 | # | Folder Name (`08-clients-and-brands/`) | Visual Format & Feel | Reference Sheet | Best For |
 | :---: | :--- | :--- | :--- | :--- |
-| **1** | **`editorial-comic-host`** | Bottom-right reactive cartoon host + cream/black/signal-red halftone polarity flips + corner step badges + comic speech/isometric props | `editorial-comic-host/references/sheet.jpg` (+ `sheet_v2.jpg`) | Myth-busting, tech explainers, single-host direct breakdowns |
+| **1** | **`editorial-comic-host`** | Bottom-right realistic talking Pixar host (`VO_ENV` chin/lip rig) + cream/obsidian/signal-red halftone polarity + boosted Starlight watermark + V1 bold editorial & V5 sleek SaaS feature-synced cards/diagrams (zero slide numbers, zero cartoon SFX) | `editorial-comic-host/references/v1_heavy_sheet.jpg` (+ `v5_heavy_sheet.jpg`, `sheet.jpg`) | Tech explainers, SaaS product breakdowns, single-host direct pitches |
 | **2** | **`dialogue-duo-stage`** | Two full-body characters conversing on a dark sapphire lower stage + upper storyboard screen + active speaker pill + gold Hinglish highlights | `dialogue-duo-stage/references/sheet.jpg` | Founder-vs-Expert Hinglish skits, relatable client pain stories |
 | **3** | **`paper-figma-editorial`** | Warm cream paper + italic serif inside animated orange Figma selection handles + terracotta starbursts & curved dashed arrows | `paper-figma-editorial/references/sheet.jpg` | Crisp tool/feature roundups, serene modern editorial reels |
 | **4** | **`pixel-flip-tech-breakdown`** | Pixel-tile mosaic wipes (Light ↔ Dark polarity flips), oversized Cobalt keywords, `STEP 1–3` badges & 3D hardware/folder props | `pixel-flip-tech-breakdown/references/sheet.jpg` | System architecture explainers, AI workflows, product comparisons |
