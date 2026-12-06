@@ -1,9 +1,9 @@
 # Starlight AI Reels Kit (Claude Code / Multi-IDE Entry)
 
-Read and follow **`AGENTS.md`**, **`references/STYLE-CATALOG.md`**, **`knowledge/categories.json`**, **`knowledge/company/engineering-pillars.md`**, and **`.agents/skills/ROUTING.md`** before creating any reel.
+Read **`AGENTS.md`** and **`.agents/skills/08-clients-and-brands/_INDEX.md`** FIRST.
 
-Non-negotiable rules:
-- **Ask Clarifying Intake Questions First:** Before scripting or generating visuals, ALWAYS ask the user to select **Visual Style Format** (`references/STYLE-CATALOG.md`), **Language**, **Voiceover Engine (`VoiceStudio` vs `Google AI Studio GEMINI_API_KEY`) & Music/SFX**, **Graphics/Media approach** (metaphors, 3D, character presenter, or real captures in `assets/product-media/`), **Hook/Flow**, and **Duration**.
-- **Anti-Website-Slop Mandate:** Stop animating generic HTML cards/buttons on every beat. Depict what the voiceover actually says using bespoke visual storytelling across all **50 skills** (`three-js`, `motion-studio`, `editorial-motion-reels`, `character-explainer-reel`, `starlight-doc-style`, `gsap-animation`, `image-fetcher`, real `assets/product-media/`, etc.).
-- **Only Cross-Video Constant = Starlight Branding:** Keep styles distinct and isolated (`character-explainer-reel` never clashes with other formats).
-- **Living Knowledge (No Closed Limits):** Combine `knowledge/` (`.md` product/pillar/company docs) + `assets/product-media/` + live **`https://starlight-india.com/`** + live web/IG trend research (`search_web` / `starlight-viral-research`).
+Mandatory rules:
+1. **ALL Selectable Video Templates Live in `.agents/skills/08-clients-and-brands/`:** Always read `.agents/skills/08-clients-and-brands/_INDEX.md`, list EVERY template folder inside `08-clients-and-brands/`, and **ASK the user to choose one (plus language, VO engine `VoiceStudio` vs `GEMINI_API_KEY`, music/SFX, graphics/real screenshots in `assets/product-media/`, hook, and duration)** BEFORE creating scripts or visuals.
+2. **Never Generate Website-Card Slop:** Visually depict what the spoken voiceover says using the chosen template's exact craft + helper skills across `01`–`07` (`three-js`, `gsap-animation`, `motion-graphics`, `motion-studio`, `image-fetcher`, etc.) and real captures in `assets/product-media/`.
+3. **Only Common Constant = Starlight Branding:** Keep every style in `08-clients-and-brands/` strictly isolated.
+4. **Living Knowledge:** Always check `knowledge/company/starlight-profile.md`, `knowledge/company/engineering-pillars.md`, `knowledge/products/`, `assets/product-media/`, and live **`https://starlight-india.com/`**.

@@ -1,0 +1,31 @@
+# Starlight Video Style Templates (`08-clients-and-brands/`)
+
+> **⛔ MANDATORY FOR ALL AI AGENTS (READ BEFORE BUILDING ANY REEL):**
+> **EVERY selectable Starlight reel template lives inside THIS folder (`.agents/skills/08-clients-and-brands/`).**
+> Before writing a script, choosing visuals, or generating code, you **MUST**:
+> 1. Show ALL selectable templates below to the user and **ASK them which template to use** (plus clarifying questions on language, VO/music, graphics/screenshots, hook, and duration).
+> 2. **NEVER** auto-pick `starlight-white-ui-morph` or repeat the same animated-website cards/buttons across scenes.
+> 3. **Keep templates strictly isolated:** Load **ONLY** the chosen template's `SKILL.md` (alongside Starlight brand mark `assets/images/logo-mark.png`, shared technical/motion helpers from `01`–`06`, and real product captures in `assets/product-media/`).
+
+---
+
+## All Selectable Starlight Video Templates (10 Isolated Templates + 1 Brand Base)
+
+| # | Folder Name (`08-clients-and-brands/`) | Visual Format & Feel | Reference Sheet | Best For |
+| :---: | :--- | :--- | :--- | :--- |
+| **1** | **`editorial-comic-host`** | Bottom-right reactive cartoon host + cream/black/signal-red halftone polarity flips + corner step badges + comic speech/isometric props | `editorial-comic-host/references/sheet.jpg` (+ `sheet_v2.jpg`) | Myth-busting, tech explainers, single-host direct breakdowns |
+| **2** | **`dialogue-duo-stage`** | Two full-body characters conversing on a dark sapphire lower stage + upper storyboard screen + active speaker pill + gold Hinglish highlights | `dialogue-duo-stage/references/sheet.jpg` | Founder-vs-Expert Hinglish skits, relatable client pain stories |
+| **3** | **`paper-figma-editorial`** | Warm cream paper + italic serif inside animated orange Figma selection handles + terracotta starbursts & curved dashed arrows | `paper-figma-editorial/references/sheet.jpg` | Crisp tool/feature roundups, serene modern editorial reels |
+| **4** | **`pixel-flip-tech-breakdown`** | Pixel-tile mosaic wipes (Light ↔ Dark polarity flips), oversized Cobalt keywords, `STEP 1–3` badges & 3D hardware/folder props | `pixel-flip-tech-breakdown/references/sheet.jpg` | System architecture explainers, AI workflows, product comparisons |
+| **5** | **`voxel-step-switcher`** | Dark 3D voxel opener → Warm stone canvas + `[1→5]` horizontal pill stepper, blue selection-cursor captions & retro pixel arcade cutaways | `voxel-step-switcher/references/sheet.jpg` | Multi-step tutorials, feature checklists, playful product demos |
+| **6** | **`voxel-diorama-split`** | Dark dust ground split: Upper condensed `Impact` display + proof / Mid coral-pill captions / Lower 3D block-world diorama acting out every beat | `voxel-diorama-split/references/sheet.jpg` | Dynamic metaphor-heavy stories, security/vault/pipeline reels |
+| **7** | **`starlight-white-ui-morph`** | Clean White Studio dot-matrix canvas (`Helvetica Neue` + Starlight spectrum) with continuous 3D/SVG/photo metaphors morphing per VO line (**no website-card slop**) | `references/contact-sheets/omnione-white-ui-morph-final-sheet.jpg` | Clean flagship Starlight product storytelling with visual metaphors |
+| **8** | **`starlight-doc-style`** | Tactile archival documentary: obsidian/warm ivory paper, condensed Didone (`Bodoni Moda`) + Helvetica, `8–12 fps` stop-motion props & real Foley | `references/contact-sheets/visicalc-documentary-v3-sheet.jpg` | Deep-dive origin stories, legacy chaos vs. engineered order |
+| **9** | **`starlight-hybrid-visual`** | Dark matte (`#141210` / `#B86B22` amber / sapphire) + shallow DoF (`8px`) fresh photography + symmetric CAD diagrams & real Foley | `references/contact-sheets/omnione-hybrid-visual-sheet.jpg` | Executive/enterprise B2B explainers & real-estate/industrial POV |
+| **10** | **`character-explainer-reel`** | Isolation router guarding single-host (`editorial-comic-host`) vs. two-character (`dialogue-duo-stage`) vs. future character styles | — | Safety router when user says "use a character style" |
+| **Base** | **`starlight-tech-services`** | **Shared Brand Assets Only** (`assets/logo-mark.png`, official colors, zero `@starlight.slts` IG handle, `-14 LUFS`, IG safe-zone discipline) | — | Loaded strictly for Starlight branding constants alongside whichever template #1–#9 the user picks |
+
+> **Plus 3 Cross-Category Creative Modes (Also Offer in Intake):**
+> - **Real Product Media Showcase** (`.agents/skills/01-video-production/video-shotcraft/SKILL.md` + `assets/product-media/` real screenshots)
+> - **3D Spatial Showreel** (`.agents/skills/04-2d-3d-and-vfx/three-js/SKILL.md` + `01-video-production/motion-studio/SKILL.md`)
+> - **Editorial Magazine Ink** (`.agents/skills/02-short-form-reels/editorial-motion-reels/SKILL.md`)
