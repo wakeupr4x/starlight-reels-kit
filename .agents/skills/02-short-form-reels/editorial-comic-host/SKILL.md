@@ -5,7 +5,7 @@ description: Single-Host Comic Ink & Tri-Polarity Halftone Editorial format (lea
 
 # Editorial Comic Host Explainer (`editorial-comic-host`)
 
-**Reference Study:** `references/sheet.jpg` (`720×1280` / render at `1080×1920`, `30 fps`, ~50–60s).
+**Reference Studies:** `references/sheet.jpg` (`Video-1484`, 52.6s) & `references/sheet_v2.jpg` (`Video-48737`, 38.4s) (`1080×1920`, `30 fps`).
 **Isolation Rule:** Keep strictly separate from dual-character skits (`dialogue-duo-stage`), paper Figma reels, and clean studio morphs. Only **Starlight branding** (`logo-mark.png`) carries across when creating Starlight reels.
 
 ---
@@ -28,3 +28,8 @@ Uses **dramatic full-screen polarity flips** rather than one flat background:
 ## 3. Signature Transitions & Audio
 - **Halftone Mosaic Invert Transition:** Expanding black/white Ben-Day dot grid wipes between light and dark acts cleanly without abrupt empty frames.
 - **Audio & Pacing:** Crisp, fast-paced conversational VO (~14–16 short micro-pauses across ~52s, `0.3s` avg gap) backed by comic pops, error thuds, page flips, shutter ticks, and low driving beat mastered to **`-14.0 LUFS`**.
+
+## 4. Step Number Tabs & Isometric Inset Metaphors (Learned from `Video-48737`)
+- **Pinned Black Step Square Tabs (`1..5`):** Attach a crisp dark square step counter badge (`#121212`, white bold digit + subtle dot progress row) onto the top-right corner of hero terminal/device frames (`00:06.4` – `00:17.6`).
+- **Physical Metaphors Inside Dark Prompt Windows:** When narrating a business/product insight (`"makes more money from real estate than burgers"`), render **isometric 3D architectural buildings, weighing scales (`LAND` vs `PRODUCT`), or progress flag climbs (`1 -> EASY`)** *inside* or breaking out of the focal frame—never dry text bullets.
+- **Red Slanted Stamp Pills & Starburst Reveals:** Use tilted crimson status pills (`✓ Setup complete`, `RED HIGHLIGHT`) and exploding starbursts for payoff moments before the halftone Ben-Day transition into social proof / CTA.

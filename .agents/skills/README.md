@@ -1,6 +1,6 @@
 # Master Skills Library
 
-A structured, AI-and-human-ready library of **48 skills** organized into **8 domain categories** for video production, motion design, audio/voice, media analysis, creative strategy, and client brand work.
+A structured, AI-and-human-ready library of **50 skills** organized into **8 domain categories** for video production, motion design, audio/voice, media analysis, creative strategy, and client brand work.
 
 > **For AI Agents:** Read [`CATALOG.json`](./CATALOG.json) and [`ROUTING.md`](./ROUTING.md) first to select the exact skill(s) needed without loading unrelated files.
 
@@ -12,11 +12,11 @@ A structured, AI-and-human-ready library of **48 skills** organized into **8 dom
 skills/
 ├── README.md                      # Human master index & production stacks
 ├── ROUTING.md                     # AI agent routing & disambiguation rules
-├── CATALOG.json                   # Machine-readable registry of all 48 skills
+├── CATALOG.json                   # Machine-readable registry of all 50 skills
 ├── 01-video-production/           # End-to-end direction, explainers & product demos (8)
-├── 02-short-form-reels/           # 9:16 social reels, editorial explainers & grammar (10)
+├── 02-short-form-reels/           # 9:16 social reels, editorial explainers & grammar (12)
 ├── 03-motion-and-code/            # Remotion, HyperFrames, GSAP, cloning & AE export (9)
-├── 04-2d-3d-and-vfx/              # Three.js, 3D physics, shaders, 2D illustration & VFX (10)
+├── 04-2d-3d-and-vfx/              # Three.js, 3D physics, shaders, 2D illustration & VFX (12)
 ├── 05-audio-and-voice/            # VoiceStudio TTS, SFX/foley, beat sync & captions (4)
 ├── 06-media-and-analysis/         # Video breakdown, FFmpeg pipeline & media sourcing (4)
 ├── 07-strategy-and-ideation/      # Viral outlier research, fresh angles & perspectives (3)
@@ -38,11 +38,13 @@ skills/
 - **`diffusion-studio`** — Analyze footage and compose programmatic multi-track timelines.
 - **`openmontage-video`** — Multi-agent pipeline combining 3D assets, AI video/avatars, music/SFX, and timeline assembly.
 
-### `02-short-form-reels/` — Vertical 9:16 Reels & Editing Grammar (10)
+### `02-short-form-reels/` — Vertical 9:16 Reels & Editing Grammar (12)
 - **`editorial-comic-host`** *(2 files)* — Single bottom-right reactive comic host + tri-polarity halftone editorial format.
 - **`dialogue-duo-stage`** *(2 files)* — Two full-body characters conversing on a dark sapphire stage beneath an upper storyboard.
 - **`paper-figma-editorial`** *(2 files)* — Warm cream paper + serif inside animated Figma handles + terracotta starbursts & dashed arrows.
 - **`pixel-flip-tech-breakdown`** *(2 files)* — Light/dark pixel-mosaic flip wipes + Cobalt keywords + STEP badges & 3D hardware.
+- **`voxel-step-switcher`** *(2 files)* — Warm stone `[1..5]` stepper + blue cursor-select captions + retro pixel-art arcade cutaways.
+- **`voxel-diorama-split`** *(2 files)* — Upper condensed display & proof + lower rounded 3D block-world mascot mini-stages.
 - **`character-explainer-reel`** — Character archetype isolation router (`editorial-comic-host` vs. `dialogue-duo-stage`).
 - **`instagram-editing`** *(15 files)* — Full talking-head & reference-matched IG/TikTok/Shorts editor (MP4 or Premiere Pro XML).
 - **`editorial-motion-reels`** — Clean light-mode 9:16 editorial explainers (kinetic sans+serif, highlighter sweeps, pinned cards).
@@ -61,7 +63,7 @@ skills/
 - **`reanimate`** — Clone any website section, widget, GIF, or reference video animation frame-by-frame into code.
 - **`oil-motion`** — Turn videos or frame sequences into interactive scroll/pointer/audio-driven web animations.
 
-### `04-2d-3d-and-vfx/` — 2D, 3D, Physics & VFX (10)
+### `04-2d-3d-and-vfx/` — 2D, 3D, Physics & VFX (12)
 - **`three-js`** — Deterministic 3D scenes, cameras, lighting, GLSL shaders, and particle systems.
 - **`react-three-rapier`** — 3D rigid-body physics, collisions, gravity, and joints for React Three Fiber / Remotion.
 - **`react-postprocessing`** — GPU Bloom, Depth of Field, Vignette, Chromatic Aberration, and Tone Mapping.

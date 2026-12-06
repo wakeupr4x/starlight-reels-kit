@@ -9,7 +9,7 @@ It runs inside **Antigravity**, **Claude Code**, **Cursor**, **Codex**, or **Gem
 
 1. **Starlight Branding Is the ONLY Cross-Video Constant:** Every reel belongs to Starlight (`assets/images/logo-mark.png` + accurate attribution), **but styles must NEVER repeat automatically**. Never default to one boring white-card/website-animation look.
 2. **Explore & Use the Connected Ecosystem (Stop Single-Skill Tunnel Vision):**
-   - You have **48 skills** (`01-video-production`, `02-short-form-reels`, `03-motion-and-code`, `04-2d-3d-and-vfx`, `05-audio-and-voice`, `06-media-and-analysis`, `07-strategy-and-ideation`, `08-clients-and-brands`), plus `references/STYLE-CATALOG.md`, `assets/product-media/`, `knowledge/`, and web/IG browsing tools. Use them together!
+   - You have **50 skills** (`01-video-production`, `02-short-form-reels`, `03-motion-and-code`, `04-2d-3d-and-vfx`, `05-audio-and-voice`, `06-media-and-analysis`, `07-strategy-and-ideation`, `08-clients-and-brands`), plus `references/STYLE-CATALOG.md`, `assets/product-media/`, `knowledge/`, and web/IG browsing tools. Use them together!
    - Treat `.md` files in `knowledge/` as a **living starting base — NEVER a fixed parameter boundary**. Always check **`https://starlight-india.com/`**, **`knowledge/company/engineering-pillars.md`**, **`assets/product-media/`**, newly added product `.md` files, and live web search (`search_web`) for up-to-date info and trendy inspiration.
 3. **Kill "Animated Website" Slop:** Never build walls of rounded boxes, HTML cards, pills, and buttons scene after scene. **Every frame and transition must visually depict what the spoken voiceover is saying** using custom metaphors, 3D objects (`three-js`), illustrations, dynamic camera motion, photography, or **real screenshots/photos from `assets/product-media/`**.
 4. **Never Mix Isolated Styles Without Consent:** Keep each format in **`references/STYLE-CATALOG.md`** (especially **`character-explainer-reel`**) cleanly isolated so styles never clash.
@@ -45,6 +45,8 @@ Before generating scripts, visuals, or code, ask the user a crisp, structured se
    - `Two-Character Dialogue Stage` (`dialogue-duo-stage` — 2 conversing actors + upper storyboard + gold Hinglish highlights)
    - `Warm Paper & Figma Handles` (`paper-figma-editorial` — warm cream paper, serif+Figma selection box, starbursts & dashed arrows)
    - `Pixel-Flip Dual-Polarity Tech` (`pixel-flip-tech-breakdown` — light/dark pixel-mosaic wipes, cobalt keywords & 3D hardware)
+   - `Warm Stone Stepper + Retro Arcade` (`voxel-step-switcher` — [1..5] horizontal step track, blue selection-cursor captions & pixel game cutaways)
+   - `3D Voxel Diorama Split-Stage` (`voxel-diorama-split` — upper condensed headline + proof over lower rounded 3D block-world character stages)
    - `Editorial Magazine & Ink` (`editorial-motion-reels`)
    - `Tactile Archival Documentary` (`starlight-doc-style` / `starlight-hybrid-visual`)
    - `3D Spatial & Volumetric` (`three-js` + `motion-studio`)

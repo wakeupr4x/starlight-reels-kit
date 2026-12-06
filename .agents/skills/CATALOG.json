@@ -464,9 +464,9 @@
       "folder": "editorial-comic-host",
       "category": "02-short-form-reels",
       "path": "02-short-form-reels/editorial-comic-host/SKILL.md",
-      "files": 2,
+      "files": 3,
       "has_resources": true,
-      "description": "Single-Host Comic Ink & Tri-Polarity Halftone Editorial vertical 9:16 format (calibrated from Video-1484): bottom-right illustrated reactive host, bottom-left kit folder badge, cream/obsidian/signal-red polarity flips with halftone wipes, monospace HUD, and comic-ink VO-synced props."
+      "description": "Single-Host Comic Ink & Tri-Polarity Halftone Editorial vertical 9:16 format (calibrated from Video-1484 & Video-48737): bottom-right reactive host, corner step badges [1..5], isometric building/scale metaphors inside frames, cream/obsidian/signal-red halftone polarity flips, monospace HUD, and starburst payoff badges."
     },
     {
       "id": "dialogue-duo-stage",
@@ -494,6 +494,24 @@
       "files": 2,
       "has_resources": true,
       "description": "Pixel-Mosaic Dual-Polarity Tech Explainer 9:16 format (calibrated from Video-35684): pixel-square grid canvas inverting Light <-> Dark via cascading mosaic flips, oversized Cobalt Blue keywords, STEP 1-2-3 tags, 3D hardware/folder props, and side-by-side comparisons."
+    },
+    {
+      "id": "voxel-step-switcher",
+      "folder": "voxel-step-switcher",
+      "category": "02-short-form-reels",
+      "path": "02-short-form-reels/voxel-step-switcher/SKILL.md",
+      "files": 2,
+      "has_resources": true,
+      "description": "Warm Stone Stepper & Retro Pixel Arcade Cutaway 9:16 format (calibrated from Video-71245): dark 3D voxel mascot intro, warm stone canvas with horizontal [1..5] pill stepper, blue text-cursor selection box captions, and pixel-art platformer diorama cutaways."
+    },
+    {
+      "id": "voxel-diorama-split",
+      "folder": "voxel-diorama-split",
+      "category": "02-short-form-reels",
+      "path": "02-short-form-reels/voxel-diorama-split/SKILL.md",
+      "files": 2,
+      "has_resources": true,
+      "description": "3D Voxel Block-World Split-Stage 9:16 format (calibrated from Video-97780): obsidian dust ground, upper condensed Impact display & proof, mid-horizon coral-pill captions, and lower rounded 3D diorama world where a blocky character physically acts out every beat."
     }
   ]
 }
