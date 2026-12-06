@@ -2,7 +2,7 @@
 
 Shareable local AI video production workspace for **Antigravity**, **Claude Code**, **Cursor**, **Codex**, and **Gemini CLI** built around **Starlight Tech Services Pvt Ltd** ([`https://starlight-india.com/`](https://starlight-india.com/)).
 
-- **44 Modular Skills (`01-video-production` → `08-clients-and-brands`)** — 3D (`three-js`, `react-three-rapier`), kinetic motion (`motion-studio`, `gsap-animation`, `motion-graphics`, `huashu-motion`), isolated style formats (`references/STYLE-CATALOG.md`, including `character-explainer-reel`, `editorial-motion-reels`, `starlight-doc-style`, `starlight-white-ui-morph`, `video-shotcraft`), audio/voice (`VoiceStudio`, `Gemini TTS`, `earshot`), and live Instagram/web trend analysis (`starlight-viral-research`, `video-watch`, `reanimate`).
+- **48 Modular Skills (`01-video-production` → `08-clients-and-brands`)** — 3D (`three-js`, `react-three-rapier`), kinetic motion (`motion-studio`, `gsap-animation`, `motion-graphics`, `huashu-motion`), isolated style formats (`references/STYLE-CATALOG.md`, including `editorial-comic-host`, `dialogue-duo-stage`, `paper-figma-editorial`, `pixel-flip-tech-breakdown`, `character-explainer-reel`, `editorial-motion-reels`, `starlight-doc-style`, `starlight-white-ui-morph`, `video-shotcraft`), audio/voice (`VoiceStudio`, `Gemini TTS`, `earshot`), and live Instagram/web trend analysis (`starlight-viral-research`, `video-watch`, `reanimate`).
 - **Only Common Constant = Starlight Branding:** Every style template produces a completely distinct visual language depicting what the voiceover actually says — **never repetitive website-card/button slop**.
 
 ---

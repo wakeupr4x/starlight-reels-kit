@@ -25,6 +25,10 @@
       ],
       "visualSkills": [
         "references/STYLE-CATALOG.md (user picks exact format below\u2014DO NOT auto-lock one style)",
+        ".agents/skills/02-short-form-reels/pixel-flip-tech-breakdown/SKILL.md",
+        ".agents/skills/02-short-form-reels/paper-figma-editorial/SKILL.md",
+        ".agents/skills/02-short-form-reels/dialogue-duo-stage/SKILL.md",
+        ".agents/skills/02-short-form-reels/editorial-comic-host/SKILL.md",
         ".agents/skills/08-clients-and-brands/starlight-white-ui-morph/SKILL.md",
         ".agents/skills/02-short-form-reels/character-explainer-reel/SKILL.md",
         ".agents/skills/02-short-form-reels/editorial-motion-reels/SKILL.md",
@@ -70,6 +74,10 @@
       ],
       "visualSkills": [
         "references/STYLE-CATALOG.md (user picks exact format below\u2014DO NOT auto-lock one style)",
+        ".agents/skills/02-short-form-reels/pixel-flip-tech-breakdown/SKILL.md",
+        ".agents/skills/02-short-form-reels/paper-figma-editorial/SKILL.md",
+        ".agents/skills/02-short-form-reels/dialogue-duo-stage/SKILL.md",
+        ".agents/skills/02-short-form-reels/editorial-comic-host/SKILL.md",
         ".agents/skills/08-clients-and-brands/starlight-white-ui-morph/SKILL.md",
         ".agents/skills/02-short-form-reels/character-explainer-reel/SKILL.md",
         ".agents/skills/02-short-form-reels/editorial-motion-reels/SKILL.md",
@@ -113,6 +121,10 @@
       ],
       "visualSkills": [
         "references/STYLE-CATALOG.md (user picks exact format below)",
+        ".agents/skills/02-short-form-reels/pixel-flip-tech-breakdown/SKILL.md",
+        ".agents/skills/02-short-form-reels/paper-figma-editorial/SKILL.md",
+        ".agents/skills/02-short-form-reels/dialogue-duo-stage/SKILL.md",
+        ".agents/skills/02-short-form-reels/editorial-comic-host/SKILL.md",
         ".agents/skills/02-short-form-reels/editorial-motion-reels/SKILL.md",
         ".agents/skills/02-short-form-reels/character-explainer-reel/SKILL.md",
         ".agents/skills/08-clients-and-brands/starlight-white-ui-morph/SKILL.md",
@@ -147,7 +159,7 @@
   "mandatoryIntakeGate": {
     "requiredBeforeProduction": true,
     "questions": [
-      "style_format (choose from references/STYLE-CATALOG.md: White Studio Kinetic Metaphor / Character Explainer / Editorial Magazine / Tactile Documentary / 3D Spatial / Real Product Media Showcase / Fresh Web Trend)",
+      "style_format (choose from references/STYLE-CATALOG.md: Single-Host Comic [editorial-comic-host] / Two-Character Hinglish Skit [dialogue-duo-stage] / Warm Paper Figma [paper-figma-editorial] / Pixel-Flip Tech Breakdown [pixel-flip-tech-breakdown] / White Studio Kinetic Metaphor [starlight-white-ui-morph] / Tactile Documentary [starlight-doc-style] / 3D Spatial [three-js] / Real Product Showcase [video-shotcraft] / Fresh Web Trend)",
       "language (Hinglish / Indian English / Hindi)",
       "voiceover_and_audio (VoiceStudio voice vs Google AI Studio GEMINI_API_KEY + BGM mood & SFX style)",
       "visual_storytelling_and_graphics (metaphors vs 3D objects vs real product screenshots from assets/product-media/ vs character host)",

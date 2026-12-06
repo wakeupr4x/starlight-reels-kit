@@ -457,7 +457,43 @@
       "path": "02-short-form-reels/character-explainer-reel/SKILL.md",
       "files": 1,
       "has_resources": false,
-      "description": "Dedicated standalone Character / Host Explainer vertical 9:16 reel format where a character/presenter speaks directly to the audience while synced visual metaphors and props illustrate every spoken line. Strictly isolated so it never clashes with non-character styles."
+      "description": "Character Explainer format router & isolation guard separating Single-Host Comic Explainers (editorial-comic-host) and Two-Character Dialogue Skits (dialogue-duo-stage) from each other and from non-character styles."
+    },
+    {
+      "id": "editorial-comic-host",
+      "folder": "editorial-comic-host",
+      "category": "02-short-form-reels",
+      "path": "02-short-form-reels/editorial-comic-host/SKILL.md",
+      "files": 2,
+      "has_resources": true,
+      "description": "Single-Host Comic Ink & Tri-Polarity Halftone Editorial vertical 9:16 format (calibrated from Video-1484): bottom-right illustrated reactive host, bottom-left kit folder badge, cream/obsidian/signal-red polarity flips with halftone wipes, monospace HUD, and comic-ink VO-synced props."
+    },
+    {
+      "id": "dialogue-duo-stage",
+      "folder": "dialogue-duo-stage",
+      "category": "02-short-form-reels",
+      "path": "02-short-form-reels/dialogue-duo-stage/SKILL.md",
+      "files": 2,
+      "has_resources": true,
+      "description": "Two-Character Dialogue Stage & Hinglish Problem-Storytelling 9:16 format (calibrated from Video-22328): two full-body actors conversing on a dark sapphire lower stage beneath an upper storyboard screen, speaker badge pill, gold-highlighted captions, and persistent footer."
+    },
+    {
+      "id": "paper-figma-editorial",
+      "folder": "paper-figma-editorial",
+      "category": "02-short-form-reels",
+      "path": "02-short-form-reels/paper-figma-editorial/SKILL.md",
+      "files": 2,
+      "has_resources": true,
+      "description": "Warm Editorial Paper + Serif/Sans + Animated Figma Selection Handles 9:16 format (calibrated from Video-23486): cream paper canvas, terracotta corner starbursts, serif emphasis words inside animated resize boxes, curved dashed arrows, and floating stacked pills."
+    },
+    {
+      "id": "pixel-flip-tech-breakdown",
+      "folder": "pixel-flip-tech-breakdown",
+      "category": "02-short-form-reels",
+      "path": "02-short-form-reels/pixel-flip-tech-breakdown/SKILL.md",
+      "files": 2,
+      "has_resources": true,
+      "description": "Pixel-Mosaic Dual-Polarity Tech Explainer 9:16 format (calibrated from Video-35684): pixel-square grid canvas inverting Light <-> Dark via cascading mosaic flips, oversized Cobalt Blue keywords, STEP 1-2-3 tags, 3D hardware/folder props, and side-by-side comparisons."
     }
   ]
 }
