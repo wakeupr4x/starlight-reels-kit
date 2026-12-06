@@ -1,6 +1,6 @@
 # Master Skills Library
 
-A structured, AI-and-human-ready library of **43 skills** organized into **8 domain categories** for video production, motion design, audio/voice, media analysis, creative strategy, and client brand work.
+A structured, AI-and-human-ready library of **44 skills** organized into **8 domain categories** for video production, motion design, audio/voice, media analysis, creative strategy, and client brand work.
 
 > **For AI Agents:** Read [`CATALOG.json`](./CATALOG.json) and [`ROUTING.md`](./ROUTING.md) first to select the exact skill(s) needed without loading unrelated files.
 
@@ -12,9 +12,9 @@ A structured, AI-and-human-ready library of **43 skills** organized into **8 dom
 skills/
 ├── README.md                      # Human master index & production stacks
 ├── ROUTING.md                     # AI agent routing & disambiguation rules
-├── CATALOG.json                   # Machine-readable registry of all 43 skills
+├── CATALOG.json                   # Machine-readable registry of all 44 skills
 ├── 01-video-production/           # End-to-end direction, explainers & product demos (8)
-├── 02-short-form-reels/           # 9:16 social reels, editorial explainers & grammar (5)
+├── 02-short-form-reels/           # 9:16 social reels, editorial explainers & grammar (6)
 ├── 03-motion-and-code/            # Remotion, HyperFrames, GSAP, cloning & AE export (9)
 ├── 04-2d-3d-and-vfx/              # Three.js, 3D physics, shaders, 2D illustration & VFX (6)
 ├── 05-audio-and-voice/            # VoiceStudio TTS, SFX/foley, beat sync & captions (4)
@@ -38,7 +38,8 @@ skills/
 - **`diffusion-studio`** — Analyze footage and compose programmatic multi-track timelines.
 - **`openmontage-video`** — Multi-agent pipeline combining 3D assets, AI video/avatars, music/SFX, and timeline assembly.
 
-### `02-short-form-reels/` — Vertical 9:16 Reels & Editing Grammar (5)
+### `02-short-form-reels/` — Vertical 9:16 Reels & Editing Grammar (6)
+- **`character-explainer-reel`** — Isolated host/character-led 9:16 explainer format (never clashes with non-character styles).
 - **`instagram-editing`** *(15 files)* — Full talking-head & reference-matched IG/TikTok/Shorts editor (MP4 or Premiere Pro XML).
 - **`editorial-motion-reels`** — Clean light-mode 9:16 editorial explainers (kinetic sans+serif, highlighter sweeps, pinned cards).
 - **`saas-explainer-motion`** — Light-mode 9:16 SaaS & developer tip reels (blur-reveal words, squircle icons, Before/After UI).

@@ -448,7 +448,16 @@
       "path": "08-clients-and-brands/starlight-white-ui-morph/SKILL.md",
       "files": 1,
       "has_resources": false,
-      "description": "Creative theme, Starlight logo color palette, Helvetica Neue typography, IG safe-zone envelope (y=436..1396px), and -14 LUFS audio direction for Starlight Tech Services White Studio UI-Morph vertical 9:16 reels. Defines ONLY the visual theme and direction\u2014never a scene template. Every reel must generate 100% fresh bespoke visuals, metaphors, and multi-skill graphic techniques across the skill library."
+      "description": "White Studio Kinetic Metaphor style for Starlight reels (ONLY when selected in Creative Intake). Strictly bans website-card/button slop; depicts voiceover via 3D props, custom SVG/editorial metaphors, or real media from assets/product-media/."
+    },
+    {
+      "id": "character-explainer-reel",
+      "folder": "character-explainer-reel",
+      "category": "02-short-form-reels",
+      "path": "02-short-form-reels/character-explainer-reel/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Dedicated standalone Character / Host Explainer vertical 9:16 reel format where a character/presenter speaks directly to the audience while synced visual metaphors and props illustrate every spoken line. Strictly isolated so it never clashes with non-character styles."
     }
   ]
 }

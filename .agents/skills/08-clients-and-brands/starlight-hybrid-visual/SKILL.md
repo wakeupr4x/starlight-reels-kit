@@ -30,3 +30,10 @@ description: Combined documentary and ui-morph-reel storytelling system for Star
 ## 2. Production & Pre-Render Sequence
 
 - Follow **Script → Morph Beat Sheet (`video-editing-visual-language`) → Visual `1080×1920` Storyboard Contact Sheet → Approval → VoiceStudio `SAHU` + Apple Foley (`-14 LUFS`) → `hyperframes check --safe-zone reels` (`0` errors) → `hyperframes render`**.
+
+---
+
+## Anti-Website-Slop & Creative Storytelling Rule (Mandatory Override)
+- **Never render repetitive walls of HTML cards, pills, and buttons** as a substitute for visual storytelling. Every single beat must **visually depict what the spoken voiceover is saying** using custom illustrations, physical/conceptual metaphors, archival or freshly generated photography, 3D scenes (`three-js`), spatial diagrams, or **real screenshots from `assets/product-media/`** (never fake placeholder mockups).
+- **Only Common Constant = Starlight Branding:** Preserve Starlight's brand mark and integrity, while freeing every reel to vary framing, visual metaphors, graphic techniques, and narrative rhythm using the full `.agents/skills/` ecosystem and fresh web/Instagram research.
+

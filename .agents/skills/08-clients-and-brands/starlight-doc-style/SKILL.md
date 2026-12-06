@@ -42,3 +42,10 @@ PATH="$HOME/.local/bin:/usr/local/bin:$PATH" hyperframes check --safe-zone reels
 PATH="$HOME/.local/bin:/usr/local/bin:$PATH" hyperframes render -o output/final.mp4 --fps 30 --workers 2
 ffmpeg -y -i output/final.mp4 -vf "fps=1/2,scale=360:640,tile=6x5" output/contact-sheet.jpg
 ```
+
+---
+
+## Anti-Website-Slop & Creative Storytelling Rule (Mandatory Override)
+- **Never render repetitive walls of HTML cards, pills, and buttons** as a substitute for visual storytelling. Every single beat must **visually depict what the spoken voiceover is saying** using custom illustrations, physical/conceptual metaphors, archival or freshly generated photography, 3D scenes (`three-js`), spatial diagrams, or **real screenshots from `assets/product-media/`** (never fake placeholder mockups).
+- **Only Common Constant = Starlight Branding:** Preserve Starlight's brand mark and integrity, while freeing every reel to vary framing, visual metaphors, graphic techniques, and narrative rhythm using the full `.agents/skills/` ecosystem and fresh web/Instagram research.
+

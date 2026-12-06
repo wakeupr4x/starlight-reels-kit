@@ -53,6 +53,9 @@ The viewer's eye never has to look for the new thing, because it grows out of th
 - Red means danger, blue/purple means the product or a positive term, and serif italic means emotional or abstract words.
 - Never use subtitles at the bottom, karaoke bars or full-sentence captions.
 
+## Anti-Website-Slop Rule (Important)
+- Do NOT stack generic website UI cards and buttons on every beat when the script is describing physical operations, money leaks, engineering pillars, or human pain. Translate each line into **visual metaphors, isometric 3D objects (`three-js`), kinetic diagrams, custom SVGs, or real product screenshots from `assets/product-media/`**—only using UI micro-scenes when the spoken line specifically highlights an interactive software action.
+
 ## Visual kit
 - **Backgrounds:**
   - Light: a near-white gradient (#F6F5FB to #EEF0F8) with one or two very soft colour blooms behind the hero, such as lavender, peach or pink.

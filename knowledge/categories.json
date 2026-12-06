@@ -1,10 +1,10 @@
 {
-  "$schema": "starlight-reel-categories-v1",
-  "description": "Central plug-and-play routing registry for Starlight's 3 reel categories. When your video editor creates a dedicated skill for a category, add its skill path under visualSkills and defaultVoice/theme without changing any application code.",
+  "$schema": "starlight-reel-categories-v2",
+  "description": "Living routing registry for Starlight's reel categories, multi-format visual style library (references/STYLE-CATALOG.md), mandatory pre-production Creative Intake Questions, and connected repo ecosystem. The ONLY cross-video constant is Starlight branding\u2014agents must never clone a previous video or fill reels with generic website-card slop.",
   "dedupRegistry": "knowledge/used-ideas.md",
   "workflowModes": {
     "ideationPrompt": "Reads knowledge/used-ideas.md + category knowledge + runs research skill -> outputs 3-5 fresh ranked reel ideas (never repeating recorded used ideas).",
-    "productionPrompt": "After user picks an idea (e.g. 'make a reel using idea 2'), records the chosen idea in knowledge/used-ideas.md, loads that category's knowledgeFiles + creative visualSkills + audioSkills, and designs 100% FRESH, original bespoke visuals, metaphors, and multi-skill graphic techniques from scratch (NEVER copying prior reel layouts or contact sheets)."
+    "productionPrompt": "1) Run the mandatory Creative Intake Questions so the user picks the style format, language, audio, graphics mode, hook/flow, and duration. 2) Record the chosen idea in knowledge/used-ideas.md. 3) Load matching knowledge, engineering pillars, assets/product-media/, live starlight-india.com data, the chosen isolated style skill, and multi-skill motion/3D/media helpers across .agents/skills/ to craft 100% original scenes depicting what the voiceover says."
   },
   "categories": {
     "products": {
@@ -12,49 +12,45 @@
       "description": "Reels showcasing any Starlight product (OmniOne Smart Real Estate OS, 4 live chatbots, or platform capabilities like Workflow Studio, Curveball Guardian, Bill OCR, Website RAG, WhatsApp Sandbox).",
       "knowledgeFiles": [
         "knowledge/used-ideas.md",
+        "knowledge/company/starlight-profile.md",
+        "knowledge/company/engineering-pillars.md",
         "knowledge/products/_index.md",
-        "knowledge/products/omnione-smart-real-estate-os.md",
-        "knowledge/products/bap-platform-core.md",
         "knowledge/products/*.md",
+        "assets/product-media/README.md",
+        "references/STYLE-CATALOG.md",
         "references/README.md"
       ],
       "researchSkills": [
         ".agents/skills/07-strategy-and-ideation/starlight-viral-research/SKILL.md"
       ],
       "visualSkills": [
+        "references/STYLE-CATALOG.md (user picks exact format below\u2014DO NOT auto-lock one style)",
         ".agents/skills/08-clients-and-brands/starlight-white-ui-morph/SKILL.md",
-        ".agents/skills/02-short-form-reels/ui-morph-reel/SKILL.md",
-        ".agents/skills/02-short-form-reels/saas-explainer-motion/SKILL.md",
+        ".agents/skills/02-short-form-reels/character-explainer-reel/SKILL.md",
         ".agents/skills/02-short-form-reels/editorial-motion-reels/SKILL.md",
-        ".agents/skills/02-short-form-reels/video-editing-visual-language/SKILL.md",
+        ".agents/skills/08-clients-and-brands/starlight-doc-style/SKILL.md",
+        ".agents/skills/08-clients-and-brands/starlight-hybrid-visual/SKILL.md",
+        ".agents/skills/04-2d-3d-and-vfx/three-js/SKILL.md",
+        ".agents/skills/01-video-production/video-shotcraft/SKILL.md",
+        ".agents/skills/01-video-production/motion-studio/SKILL.md",
         ".agents/skills/03-motion-and-code/gsap-animation/SKILL.md",
         ".agents/skills/03-motion-and-code/motion-graphics/SKILL.md",
-        ".agents/skills/04-2d-3d-and-vfx/three-js/SKILL.md",
-        ".agents/skills/06-media-and-analysis/image-fetcher/SKILL.md",
-        ".agents/skills/08-clients-and-brands/starlight-hybrid-visual/SKILL.md",
-        ".agents/skills/08-clients-and-brands/starlight-tech-services/SKILL.md",
-        ".agents/skills/08-clients-and-brands/starlight-doc-style/SKILL.md"
+        ".agents/skills/06-media-and-analysis/image-fetcher/SKILL.md"
       ],
       "engineSkills": [
         ".agents/skills/03-motion-and-code/hyperframes/SKILL.md"
       ],
       "visualTheme": {
-        "style": "white-studio-ui-morph",
-        "palette": [
-          "#FFFFFF",
-          "#F8FAFC",
-          "#0F172A",
-          "#AE001E",
-          "#FC8A0C",
-          "#A8CC0C",
-          "#00BA90",
-          "#24AEDE"
-        ],
-        "editorCustomSkillSlot": ".agents/skills/08-clients-and-brands/starlight-white-ui-morph/SKILL.md",
-        "creativePolicy": "theme-and-tokens-only-never-clone-prior-scenes-or-contact-sheets",
+        "style": "user-selected-from-style-catalog",
+        "brandConstant": "Starlight logo/attribution ONLY",
+        "creativePolicy": "intake-questions-first-anti-website-slop-depict-voiceover-literally",
         "safeZoneGuide": "references/ig-reels-9x16-safe-zone-guide.png"
       },
-      "ctaRule": "Comment product keyword (OMNIONE / ESTATE / DOCTOR / STOCK / STAFF / DEMO) -> DM interactive demo link"
+      "ctaRule": "Comment product keyword (OMNIONE / ESTATE / DOCTOR / STOCK / STAFF / DEMO) -> DM interactive demo link",
+      "liveSources": [
+        "https://starlight-india.com/products/",
+        "https://starlight-india.com/our-work/"
+      ]
     },
     "starlight": {
       "label": "About Starlight Company",
@@ -62,7 +58,10 @@
       "knowledgeFiles": [
         "knowledge/used-ideas.md",
         "knowledge/company/starlight-profile.md",
+        "knowledge/company/engineering-pillars.md",
         "knowledge/company/starlight-reels-blueprint.md",
+        "knowledge/products/_index.md",
+        "references/STYLE-CATALOG.md",
         "references/README.md"
       ],
       "researchSkills": [
@@ -70,35 +69,33 @@
         ".agents/skills/07-strategy-and-ideation/generate-fresh-ideas/SKILL.md"
       ],
       "visualSkills": [
+        "references/STYLE-CATALOG.md (user picks exact format below\u2014DO NOT auto-lock one style)",
         ".agents/skills/08-clients-and-brands/starlight-white-ui-morph/SKILL.md",
-        ".agents/skills/02-short-form-reels/ui-morph-reel/SKILL.md",
-        ".agents/skills/02-short-form-reels/saas-explainer-motion/SKILL.md",
+        ".agents/skills/02-short-form-reels/character-explainer-reel/SKILL.md",
         ".agents/skills/02-short-form-reels/editorial-motion-reels/SKILL.md",
-        ".agents/skills/02-short-form-reels/video-editing-visual-language/SKILL.md",
+        ".agents/skills/02-short-form-reels/saas-explainer-motion/SKILL.md",
+        ".agents/skills/08-clients-and-brands/starlight-doc-style/SKILL.md",
+        ".agents/skills/04-2d-3d-and-vfx/three-js/SKILL.md",
+        ".agents/skills/01-video-production/motion-studio/SKILL.md",
         ".agents/skills/03-motion-and-code/gsap-animation/SKILL.md",
-        ".agents/skills/03-motion-and-code/motion-graphics/SKILL.md",
-        ".agents/skills/04-2d-3d-and-vfx/three-js/SKILL.md"
+        ".agents/skills/03-motion-and-code/motion-graphics/SKILL.md"
       ],
       "engineSkills": [
         ".agents/skills/03-motion-and-code/hyperframes/SKILL.md"
       ],
       "visualTheme": {
-        "style": "white-studio-ui-morph-or-connected-ecosystem",
-        "palette": [
-          "#FFFFFF",
-          "#F8FAFC",
-          "#0F172A",
-          "#AE001E",
-          "#FC8A0C",
-          "#A8CC0C",
-          "#00BA90",
-          "#24AEDE"
-        ],
-        "editorCustomSkillSlot": ".agents/skills/08-clients-and-brands/starlight-white-ui-morph/SKILL.md",
-        "creativePolicy": "theme-and-tokens-only-never-clone-prior-scenes-or-contact-sheets",
+        "style": "user-selected-from-style-catalog",
+        "brandConstant": "Starlight logo/attribution ONLY",
+        "creativePolicy": "intake-questions-first-anti-website-slop-depict-voiceover-literally",
         "safeZoneGuide": "references/ig-reels-9x16-safe-zone-guide.png"
       },
-      "ctaRule": "Visit starlight-india.com OR comment SYSTEM / BUILD for custom consultation"
+      "ctaRule": "Visit starlight-india.com OR comment SYSTEM / BUILD for custom consultation",
+      "liveSources": [
+        "https://starlight-india.com/",
+        "https://starlight-india.com/about/",
+        "https://starlight-india.com/delivery-approach/",
+        "https://starlight-india.com/our-work/"
+      ]
     },
     "general-tech": {
       "label": "General & Trending Tech News",
@@ -106,16 +103,23 @@
       "knowledgeFiles": [
         "knowledge/used-ideas.md",
         "knowledge/general-tech/trends-playbook.md",
-        "knowledge/company/starlight-profile.md"
+        "knowledge/company/starlight-profile.md",
+        "knowledge/company/engineering-pillars.md",
+        "references/STYLE-CATALOG.md"
       ],
       "researchSkills": [
         ".agents/skills/07-strategy-and-ideation/generate-fresh-ideas/SKILL.md",
         ".agents/skills/07-strategy-and-ideation/starlight-viral-research/SKILL.md"
       ],
       "visualSkills": [
+        "references/STYLE-CATALOG.md (user picks exact format below)",
         ".agents/skills/02-short-form-reels/editorial-motion-reels/SKILL.md",
-        ".agents/skills/02-short-form-reels/ui-morph-reel/SKILL.md",
-        ".agents/skills/02-short-form-reels/video-editing-visual-language/SKILL.md"
+        ".agents/skills/02-short-form-reels/character-explainer-reel/SKILL.md",
+        ".agents/skills/08-clients-and-brands/starlight-white-ui-morph/SKILL.md",
+        ".agents/skills/08-clients-and-brands/starlight-doc-style/SKILL.md",
+        ".agents/skills/04-2d-3d-and-vfx/three-js/SKILL.md",
+        ".agents/skills/03-motion-and-code/motion-graphics/SKILL.md",
+        ".agents/skills/03-motion-and-code/reanimate/SKILL.md"
       ],
       "engineSkills": [
         ".agents/skills/03-motion-and-code/hyperframes/SKILL.md"
@@ -131,7 +135,25 @@
         ],
         "editorCustomSkillSlot": ".agents/skills/02-short-form-reels/ui-morph-reel/SKILL.md"
       },
-      "ctaRule": "Save / Share + Follow @starlighttech.in (soft optional bridge to Starlight)"
+      "ctaRule": "Save / Share + Follow @starlighttech.in (soft optional bridge to Starlight)",
+      "liveSources": [
+        "search_web live tech news",
+        "https://starlight-india.com/"
+      ]
     }
-  }
+  },
+  "brandConstantsRule": "Across all reels, ONLY Starlight branding (logo-mark.png / accurate brand attribution) is shared. Visual style, color world, typography, framing, motion physics, and storytelling structure MUST reflect the user's selected style format in references/STYLE-CATALOG.md and depict the spoken voiceover directly.",
+  "livingKnowledgeRule": "Markdown files in knowledge/ are living starting context\u2014NEVER closed parameter limits. Always combine knowledge/*.md + knowledge/company/engineering-pillars.md + assets/product-media/ + live https://starlight-india.com/ + live web/IG search.",
+  "mandatoryIntakeGate": {
+    "requiredBeforeProduction": true,
+    "questions": [
+      "style_format (choose from references/STYLE-CATALOG.md: White Studio Kinetic Metaphor / Character Explainer / Editorial Magazine / Tactile Documentary / 3D Spatial / Real Product Media Showcase / Fresh Web Trend)",
+      "language (Hinglish / Indian English / Hindi)",
+      "voiceover_and_audio (VoiceStudio voice vs Google AI Studio GEMINI_API_KEY + BGM mood & SFX style)",
+      "visual_storytelling_and_graphics (metaphors vs 3D objects vs real product screenshots from assets/product-media/ vs character host)",
+      "hook_flow_and_demo_depth (problem/story hook vs visual shock vs pillar reveal vs live walkthrough)",
+      "target_duration_and_pacing (30-40s punchy / 50-70s balanced / 75-90s deep dive)"
+    ]
+  },
+  "styleCatalog": "references/STYLE-CATALOG.md"
 }

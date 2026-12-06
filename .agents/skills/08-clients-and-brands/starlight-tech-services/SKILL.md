@@ -47,3 +47,10 @@ description: Master creative and technical brand skill for Starlight Tech Servic
 
 - **Voice & Mix:** VoiceStudio **`SAHU`** (`a641ce8f`, `omnivoice`, `language: "hi"`, `speed: 1.15–1.18`), `Perspectives Long.caf` / `Investigation Long.caf` sidechain-ducked bed + genuine Apple Foley (`-14 LUFS` integrated).
 - **Mandatory Approval Gate:** Produce written Script, Beat Sheet, and verified `1080×1920` Storyboard Contact Sheet for user review before VoiceStudio VO & final MP4 render.
+
+---
+
+## Anti-Website-Slop & Creative Storytelling Rule (Mandatory Override)
+- **Never render repetitive walls of HTML cards, pills, and buttons** as a substitute for visual storytelling. Every single beat must **visually depict what the spoken voiceover is saying** using custom illustrations, physical/conceptual metaphors, archival or freshly generated photography, 3D scenes (`three-js`), spatial diagrams, or **real screenshots from `assets/product-media/`** (never fake placeholder mockups).
+- **Only Common Constant = Starlight Branding:** Preserve Starlight's brand mark and integrity, while freeing every reel to vary framing, visual metaphors, graphic techniques, and narrative rhythm using the full `.agents/skills/` ecosystem and fresh web/Instagram research.
+

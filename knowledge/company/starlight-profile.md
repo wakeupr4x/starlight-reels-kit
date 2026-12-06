@@ -1,49 +1,58 @@
-# Starlight Tech Services Pvt Ltd — Company Profile & Capabilities
+# Starlight Tech Services Pvt Ltd — Company Profile & Living Capabilities
 
-> **Core Positioning:** *"Technology built around your business."*
-> **Websites referenced across assets:** `starlight-india.com` / `starlighttechservices.com`
-> **Flagship SaaS Product Suite:** **Starlight Business Agent Platform (BAP)** — Live Demo Hub: `https://business-agent-frontend.onrender.com/demo/index.html`
+> **Core Positioning:** *"Technology engineered around outcomes."* / *"Better information makes for better business decisions."*
+> **Official Website (Always Check Live for Updates):** **[https://starlight-india.com/](https://starlight-india.com/)**
+> **Headquarters:** Durg, Chhattisgarh, India
+> **Flagship AI Agent Hub (BAP Demo):** `https://business-agent-frontend.onrender.com/demo/index.html`
+
+> **Living Knowledge Rule:** This markdown file is a verified snapshot, **NEVER a closed limit**. Before creating reels about Starlight as a company or its offerings, always cross-check **`https://starlight-india.com/`** (`about/`, `products/`, `services/`, `delivery-approach/`, `our-work/`, `faq/`), **`knowledge/company/engineering-pillars.md`**, **`assets/product-media/`**, and web search for any newly launched solutions.
 
 ---
 
 ## 1. Who We Are & What We Solve
 
-Starlight Tech Services engineers connected digital infrastructure for growing Indian businesses, replacing scattered tools (isolated spreadsheets, WhatsApp chaos, legacy on-prem servers, manual approvals, slow reporting) with one unified, cloud-hosted ecosystem.
+Starlight Tech Services is a software engineering, data systems, AI automation, and IT consulting company based in Durg, Chhattisgarh. We help organisations across **real estate, retail & commerce, construction, manufacturing, healthcare, finance, and energy** build and run the applications and connected data infrastructure they depend on.
 
-### The Core Value Proposition
-1. **IT Consulting & Cloud DevOps** — Architecture design, cloud migration (`99.9%` uptime positioning), multi-device access across desktop team, mobile field ops, and remote branches.
-2. **Unified Data & Analytics** — Connecting APIs, apps, CRM, ERP, WhatsApp, and website leads into real-time dashboards instead of manual Friday Excel exports.
-3. **SaaS Engineering & AI Automation** — Custom workflow automation, instant first-response AI assistants (Customer & Staff bots), approval routing, and human handoff.
-
----
-
-## 2. Portfolio Breadth (From Starlight Company Literature & Reels)
-
-- **15 Ready Systems across 6+ Industries:**
-  - **Real Estate** (Property inquiries, site visit scheduling, floor-plan & brochure automation)
-  - **Healthcare & Clinics** (Symptom-to-doctor matching, OPD booking, health package guides)
-  - **Retail & Distribution** (Live inventory lookup, atomic order capture, staff Khata/challan/UPI QR billing copilot)
-  - **Manufacturing & Solar ERP** (Surveys-to-subsidy tracking, smart plant operations)
-  - **Enterprise ERP & CRM** (Lead pipelines, automated approvals, live executive analytics)
-  - **Field Ops & Civic Tech** (Cross-network mobile + branch sync)
-
-### Delivery Methodology (`01` → `05`)
-1. **Understand** — Map bottlenecks, disconnected data silos, and lead leakage.
-2. **Plan** — Architect the unified data model, guardrails, and workflow tree.
-3. **Build** — Configure AI agents, custom DB tables, RAG knowledge, and integrations.
-4. **Deploy** — Launch live across Webchat (`/webchat.js`), WhatsApp Cloud API, and Staff Copilot.
-5. **Scale** — Track missed intents, automate approvals, and expand workflows without tech chaos.
+### Core Challenges Starlight Eliminates
+1. **Disconnected Records:** Property, sales, and finance teams tracking the same information in separate spreadsheets and isolated apps.
+2. **Manual Handoffs:** Approvals, follow-ups, and reconciliations stalling because teams must chase updates manually.
+3. **Release Risk:** Critical workflows (bookings, payments, validations) breaking on rollout due to untested changes.
+4. **Unclear Priorities:** Bloated software scopes that fail to deliver one practical, usable workflow fast.
 
 ---
 
-## 3. Target Audience Profile
+## 2. Live Products & Services (`https://starlight-india.com/`)
 
-- **Primary**: Indian SME founders, directors, clinic owners, real-estate developers/brokers, wholesalers/retailers, and operations managers running Meta/Google ads or handling high daily WhatsApp/call volume.
-- **Language Fit**: Sharp urban **Hinglish** (conversational founder storytelling) and crisp **Indian English** (executive B2B clarity).
+### Featured Products
+- **OneData (`starlight-india.com/products/onedata/`):** Integrated CRM & ERP for real estate teams, builders, and corporate organisations — carrying a shared record from enquiry → follow-up → booking → approvals → operational milestones → handover.
+- **OmniOne Smart Real Estate OS (`knowledge/products/omnione-smart-real-estate-os.md`):** 6-module connected OS (Portal/Ad lead sync, 3D Buyer Portal + e-Booking, 24/7 AI Chatbot, Smart CRM Routing, Construction Progress & Stage Billing, Live MIS).
+- **Real Estate ERP (`starlight-india.com/products/real-estate-erp/`):** Manage properties, units, bookings, collections, and project records in one place.
+- **CRM (`starlight-india.com/products/crm/`):** Shared view of leads, conversations, follow-ups, and opportunities.
+- **AI Chatbots & BAP (`starlight-india.com/products/chatbot/` + `knowledge/products/`):** Customer & staff assistants across Real Estate ("Ask Star"), Healthcare/Clinics ("Asha"), Retail Storefront, and Retail Staff Ops.
+- **POS & QR Billing (`starlight-india.com/products/pos-qr-billing/`):** Connect counter sales, digital bills, QR payment confirmations, and end-of-day finance reconciliation.
+- **BOQ Calculator (`starlight-india.com/products/boq-calculator/`):** Group materials and labour by unit, quantity, and rate, calculate subtotals, and compare revisions before approval.
+
+### Services (Build & Operate + Deliver & Grow)
+- **Enterprise Software Development** · **IT Consulting & Strategy** · **Data & Analytics** · **Cloud & DevOps**
+- **Ultra-Fast Development** (tight first-release scoping, reusable components, short feedback cycles)
+- **Functional UI Testing** (validating critical user journeys, permissions, validations across browsers/devices)
+- **AEO & GEO Specialists** (Answer Engine Optimization & Generative Engine Optimization for discoverability in AI search)
+
+### 4-Step Delivery Approach (`starlight-india.com/delivery-approach/`)
+1. **Understand the workflow** — Map people, data, and decisions; agree on the first problem to solve.
+2. **Design the first release** — Prototype critical screens, confirm integrations, set acceptance criteria.
+3. **Build and validate** — Ship working increments in short cycles and test real journeys on target devices.
+4. **Roll out and improve** — Hand over with documentation, collect live feedback, prioritize the next iteration.
+
+### Published Case Studies (`starlight-india.com/our-work/`)
+- **Unified Asset Management (Real Estate):** Replaced multi-property spreadsheet chaos with one shared portal connecting asset records, maintenance alerts, and automated billing.
+- **Predictive Patient Flow Analytics (Healthcare):** Appointment analytics estimating busy clinic periods and no-show risk to boost throughput and reduce wait times.
+- **Legacy-to-Cloud Migration (Finance):** Cloud-native migration eliminating traffic-spike outages while lowering server costs.
 
 ---
 
-## 4. Truthfulness Rules for Content Agents
+## 3. Audience, Language & Truthfulness Rules
 
-- When citing flagship numbers from company materials (`15 Ready Systems`, `6 Industries`, `Up to 40% Higher Conversions / +40% Leads Closed`, `50% Faster Response`), frame them clearly as **Starlight system benchmarks / target outcomes**, never as fabricated audits of a named third-party customer.
-- Never claim unbuilt integrations or fictional clients; always anchor concrete feature claims to real modules listed in `knowledge/products/`.
+- **Primary Audience:** Indian SME founders, builders/developers, clinic directors, retailers, contractors, and operations leaders.
+- **Languages:** Conversational Hinglish, sharp Indian English, and Hindi (confirmed via Creative Intake before generating).
+- **Truthfulness:** Anchor claims to verified product specs, `engineering-pillars.md`, published case studies, or live `starlight-india.com` pages — never invent fake client names or unverified metrics.
