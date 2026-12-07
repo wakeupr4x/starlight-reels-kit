@@ -27,8 +27,9 @@ description: Single-Host Studio 3D/Pixar Character & Dual-Card (V1 Bold Editoria
    - Apply `assets/images/logo-mark.png` via CSS `background: url(...) center/contain no-repeat` on `#bg-starlight-watermark` with `data-layout-allow-overflow="true"` (prevents duplicate-`<img>` lint conflicts), radial soft mask (`18% -> 58% -> 84%`), and slow continuous rotation (`24°`, `scale 1.09`).
    - **Approved Opacity Levels:** `0.16` on Cream, `0.20` on Obsidian, `0.22` on Signal Red.
 
-3. **Zero Slide/Pillar Numbers & No Unrelated Generic 3D:**
+3. **Zero Slide/Pillar Numbers, Zero Phone Numbers (Email Only) & No Unrelated Generic 3D:**
    - **NEVER** render slide numbers, pillar numbers (`01`, `Pillar 2`, `Step 1`), or outer wrapper frames around motion graphic diagrams.
+   - **NEVER** include any phone number or mobile digits anywhere in scripts, voiceovers, UI mockups, or CTA screens — **only email (`hello.it@starlight-india.com`)** and/or `starlight-india.com` are allowed.
    - **NEVER** substitute generic disconnected 3D primitives (abstract crystals, spinning polyhedra, random spheres) or bare cardless flowcharts for concrete product visuals. Every motion graphic must directly visualize what the voiceover is explaining.
 
 ---

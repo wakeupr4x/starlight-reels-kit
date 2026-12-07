@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "total_skills": 43,
+  "total_skills": 44,
   "categories": {
     "01-video-production": [
       "argo-guide",
@@ -48,6 +48,7 @@
       "ffmpeg-video-pipeline",
       "image-fetcher",
       "openverse-media",
+      "tribev2-brain-eval",
       "video-watch"
     ],
     "07-strategy-and-ideation": [
@@ -379,6 +380,15 @@
       "description": "Search and source openly licensed (CC0, Public Domain, CC-BY) images and audio tracks from WordPress Openverse (WordPress/openverse) via the Openverse API for use in videos, motion graphics, B-roll, backgrounds, and soundtracks."
     },
     {
+      "id": "tribev2-brain-eval",
+      "folder": "tribev2-brain-eval",
+      "category": "06-media-and-analysis",
+      "path": "06-media-and-analysis/tribev2-brain-eval/SKILL.md",
+      "files": 1,
+      "has_resources": false,
+      "description": "Pre-production script and pre-publish video performance evaluation gate powered by Meta FAIR TRIBE v2 (https://github.com/facebookresearch/tribev2.git) + Starlight no-phone/email-only contact guardrail. Always runs before proceeding to render or publish."
+    },
+    {
       "id": "video-watch",
       "folder": "video-watch",
       "category": "06-media-and-analysis",
@@ -464,9 +474,9 @@
       "folder": "editorial-comic-host",
       "category": "08-clients-and-brands",
       "path": "08-clients-and-brands/editorial-comic-host/SKILL.md",
-      "files": 3,
+      "files": 6,
       "has_resources": true,
-      "description": "Single-Host Comic Ink & Tri-Polarity Halftone Editorial vertical 9:16 format (calibrated from Video-1484 & Video-48737): bottom-right reactive host, corner step badges [1..5], isometric building/scale metaphors inside frames, cream/obsidian/signal-red halftone polarity flips, monospace HUD, and starburst payoff badges."
+      "description": "Single-Host Studio 3D/Pixar Character & Dual-Card (V1 Bold Editorial + V5 Sleek SaaS) Motion Format with syllable-synced talking chin/mouth rig (VO_ENV), boosted Starlight watermark (0.16-0.22), zero slide numbers, email-only CTA, and zero-cartoon executive SaaS SFX."
     },
     {
       "id": "dialogue-duo-stage",

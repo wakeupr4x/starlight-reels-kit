@@ -12,6 +12,7 @@ description: Master creative and technical brand skill for Starlight Tech Servic
 ## 1. Client Branding & Top HUD Signature (Exact Reference Lockup)
 
 - **Never Mention Social Handles:** Never render `@starlight.slts` or IG handles anywhere on screen.
+- **No Phone Numbers — Email Only (Mandatory Contact Rule):** **NEVER** include any phone number, WhatsApp dial number, or `+91 ...` digits in any video script, VO, UI mockup, caption, or CTA. **Only include official email (`hello.it@starlight-india.com`)** and/or website (`starlight-india.com`).
 - **Exact Starlight Brand HUD (`left: 108px; width: 864px; top: 192px`):**
   - Dark warm capsule badge (`background: rgba(24, 18, 12, 0.78); border-radius: 999px; padding: 8px 22px 8px 12px;`): `[logo-mark.png]` + tracked uppercase **`S T A R L I G H T   T E C H   S E R V I C E S`** (`Helvetica Neue`, white `#FAF7F0`, `letter-spacing: 0.16em`).
   - Flush beneath the capsule: full-width subtle white track (`rgba(255,255,255,0.24)`) filled dynamically by the **signature Starlight rainbow gradient progress bar** (`linear-gradient(90deg, #E11D48, #EA580C, #F59E0B, #10B981, #0EA5E9, #6366F1)`), terminating into an amber-rimmed circular chapter icon badge on the far right (`x = 914..972px`).

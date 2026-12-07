@@ -2,6 +2,8 @@
 
 > **Core Positioning:** *"Technology engineered around outcomes."* / *"Better information makes for better business decisions."*
 > **Official Website (Always Check Live for Updates):** **[https://starlight-india.com/](https://starlight-india.com/)**
+> **Official Video Contact Email (ONLY Contact Allowed in Videos):** `hello.it@starlight-india.com`
+> **STRICT NO-PHONE-NUMBER RULE:** **NEVER** include any phone number, WhatsApp dial number, or `+91 ...` digits anywhere in any video script, voiceover, UI mockup, caption, or CTA end card. **Only include email (`hello.it@starlight-india.com`)** and/or website (`starlight-india.com`).
 > **Headquarters:** Durg, Chhattisgarh, India
 > **Flagship AI Agent Hub (BAP Demo):** `https://business-agent-frontend.onrender.com/demo/index.html`
 

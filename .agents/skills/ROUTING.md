@@ -17,7 +17,7 @@
 | **`03-motion-and-code/`** | Animation & rendering engines (`hyperframes`, `gsap-animation`, `motion-graphics`, `huashu-motion`, `reanimate`, `remotion-best-practices`) | Drive smooth timelines, SVG paths, halftone/pixel wipes, and deterministic renders. |
 | **`04-2d-3d-and-vfx/`** | 3D scenes, physics & effects (`three-js`, `react-three-rapier`, `react-postprocessing`, `pixelfx`, `rossark-motion-skill`, `claude-animation-base`) | Build genuine 3D props, miniature dioramas, and depth lighting instead of flat website boxes. |
 | **`05-audio-and-voice/`** | Voice, Foley & Beat Sync (`voicestudio`, `earshot`, `librosa-audio-sync`, `whisper-captions`) + `scripts/studio_voice.py` & `studio_audio.js` | VoiceStudio OR Google AI Studio `GEMINI_API_KEY`, real SFX, and `-14 LUFS` mix. |
-| **`06-media-and-analysis/`** | Footage & asset sourcing (`video-watch`, `image-fetcher`, `openverse-media`, `ffmpeg-video-pipeline`) | Study new user reference videos & pull real visual media. |
+| **`06-media-and-analysis/`** | Footage, analysis & pre-flight brain gate (`tribev2-brain-eval`, `video-watch`, `image-fetcher`, `openverse-media`, `ffmpeg-video-pipeline`) | Screen scripts/videos via Meta FAIR `tribev2` BEFORE proceeding, study user reference videos & pull real visual media. |
 | **`07-strategy-and-ideation/`** | Trend research & hooks (`starlight-viral-research`, `generate-fresh-ideas`, `get-more-perspectives`) | Live Instagram & web research + `knowledge/used-ideas.md` deduplication. |
 
 ---
