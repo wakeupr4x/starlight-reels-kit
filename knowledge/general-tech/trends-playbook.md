@@ -49,7 +49,7 @@ Raw developer news rarely goes viral for business owners unless translated into 
 ## 5. Live Tech & AI News Radar (Auto-Updated Twice Weekly)
 
 <!-- AUTO-TRENDS:START -->
-> **Last Auto-Updated:** `2026-11-27 21:14 UTC` *(Runs every Monday & Thursday at 09:00 AM IST via `.github/workflows/update-tech-trends.yml` or local Antigravity schedule)*
+> **Last Auto-Updated:** `2026-12-10 18:43 UTC` *(Runs every Monday & Thursday at 09:00 AM IST via `.github/workflows/update-tech-trends.yml` or local Antigravity schedule)*
 
 - **Show HN: Plandex v2 – open source AI coding agent for large projects and tasks** (257 pts) — [Hacker News](https://github.com/plandex-ai/plandex)
 - **Launch HN: Pomerado (YC F26) – Turn any website into an MCP for agents** (65 pts) — [Hacker News](https://news.ycombinator.com/item?id=50455811)
