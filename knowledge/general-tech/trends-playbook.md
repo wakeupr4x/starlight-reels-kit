@@ -49,7 +49,7 @@ Raw developer news rarely goes viral for business owners unless translated into 
 ## 5. Live Tech & AI News Radar (Auto-Updated Twice Weekly)
 
 <!-- AUTO-TRENDS:START -->
-> **Last Auto-Updated:** `2026-12-10 18:43 UTC` *(Runs every Monday & Thursday at 09:00 AM IST via `.github/workflows/update-tech-trends.yml` or local Antigravity schedule)*
+> **Last Auto-Updated:** `2026-12-14 19:51 UTC` *(Runs every Monday & Thursday at 09:00 AM IST via `.github/workflows/update-tech-trends.yml` or local Antigravity schedule)*
 
 - **Show HN: Plandex v2 – open source AI coding agent for large projects and tasks** (257 pts) — [Hacker News](https://github.com/plandex-ai/plandex)
 - **Launch HN: Pomerado (YC F26) – Turn any website into an MCP for agents** (65 pts) — [Hacker News](https://news.ycombinator.com/item?id=50455811)
@@ -57,6 +57,5 @@ Raw developer news rarely goes viral for business owners unless translated into 
 - **Show HN: Pizza Bot – An inbox for AI agents that work in the background** (61 pts) — [Hacker News](https://github.com/pizza-bot-app/pizza-bot)
 - **Show HN: Proliferate- open-source, self-hostable Codex for any coding agent** (46 pts) — [Hacker News](https://github.com/proliferate-ai/proliferate)
 - **Show HN: Octarine – a fast, lightweight, opinionated Markdown notes app** (44 pts) — [Hacker News](https://octarine.app)
-- **Show HN: Product analytics (and evals) for agent sessions on your MCP** (42 pts) — [Hacker News](https://armature.tech/)
-- **Show HN: Tines 3B – safe workflow automation for when everyone builds software** (27 pts) — [Hacker News](https://www.tines.com/)
+- **Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web** (35 pts) — [Hacker News](https://agentjam.com)
 <!-- AUTO-TRENDS:END -->
