@@ -16,7 +16,10 @@ description: Warm Editorial Paper + Serif/Sans + Animated Figma Bounding-Box Sel
 - **Charcoal Ink (`#18181B`) & Pastel Pill Chips:** Soft mint green (`LIVE DEMO`), pale yellow (`2.0k`), light sky blue tags for subtle metadata—never loud neon.
 - **Ambient Corner Motifs:** Soft depth-blurred (`blur(3px)`) 10-point **terracotta asterisk/starburst shapes** anchored diagonally in top-right & bottom-left outer corners, rotating glacially (`2–4°/s`).
 
-## 2. Signature Typography & Motion Tricks
+## 2. Signature Typography, Screens/Tabs & Anti-Card-Wall Motion Rules
+- **No Bordered Card Walls (`>= 60%` Open Canvas):** Keep bordered boxes/cards strictly to real UI windows (`<= 2–3` scenes). Depict problem chaos, architecture flows, alerts, and security using **pure open-canvas vector motion art** (radial arcs, vibrating soundwaves, animated laser beams, iris vaults, dynamic typographic masks, floating photos without heavy box frames).
+- **Real Interactive Screens & Switching Tabs:** When demonstrating product workflows, render an **authentic browser/app screen chrome with active switching TABS (`[ Tab A ] [ Tab B ] [ Tab C ]`)**, animated cursor clicks cycling between tabs, and live media/UI state updates inside the screen viewport.
+- **No Layout Cloning:** Reusing this aesthetic across products shares palette, paper texture, and Starlight watermark tokens—NEVER repeating the same component geometry scene-for-scene from another product.
 - **Dual Font Pairing (`Instrument Serif` Italic + `Plus Jakarta Sans` Medium):** Clean dark sans setup line above a warm terracotta/dark editorial serif keyword (`"Number 1 ·"`, `"anidoodle"`, `"Multiple Styles!"`).
 - **Signature Figma Vector Bounding-Box Reveal:**
   - Key serif words get boxed by an animated **`1.5px` terracotta stroke rectangle with 4 crisp white square corner handles (`6×6px` squares)** that scale/snap tightly around the word right as it is spoken (`00:01.9`, `00:05.8`, `00:13.7`, `00:31.3`, `00:45.1`).

@@ -4,7 +4,7 @@
 > **EVERY selectable Starlight reel template lives inside THIS folder (`.agents/skills/08-clients-and-brands/`).**
 > Before writing a script, choosing visuals, or generating code, you **MUST**:
 > 1. Show ALL selectable templates below to the user and **ASK them which template to use** (plus clarifying questions on language, VO/music, graphics/screenshots, hook, and duration).
-> 2. **NEVER** auto-pick `starlight-white-ui-morph` or repeat the same animated-website cards/buttons across scenes.
+> 2. **NEVER** auto-pick `starlight-white-ui-morph`, **NEVER** make every scene a bordered card/box (`cards/UI allowed only cleanly in <= 2–3 screen/tab showcase beats`), **MUST** depict real workflows using **interactive screens & switching tabs** alongside **open-canvas creative motion graphics** directly on the canvas, and **NEVER** clone scene component layouts across different product reels.
 > 3. **Keep templates strictly isolated:** Load **ONLY** the chosen template's `SKILL.md` (alongside Starlight brand mark `assets/images/logo-mark.png`, shared technical/motion helpers from `01`–`06`, and real product captures in `assets/product-media/`).
 
 ---
