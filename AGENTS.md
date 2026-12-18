@@ -5,7 +5,7 @@
 > Whenever a user asks to make a reel (or says *"Make a reel using idea X"*), you are **FORBIDDEN** from auto-picking a template or writing video code until you:
 > 1. Read **`.agents/skills/08-clients-and-brands/_INDEX.md`** and inspect ALL template folders inside **`08-clients-and-brands/`**.
 > 2. Ask the user clarifying questions (via `ask_question` or numbered choices) requiring them to select:
->    - **Template from `.agents/skills/08-clients-and-brands/`** (`editorial-comic-host`, `dialogue-duo-stage`, `paper-figma-editorial`, `pixel-flip-tech-breakdown`, `voxel-step-switcher`, `voxel-diorama-split`, `starlight-white-ui-morph`, `starlight-doc-style`, `starlight-hybrid-visual`, or cross-category `Real Product Showcase` / `3D Spatial` / `Editorial Magazine`)
+>    - **Template from `.agents/skills/08-clients-and-brands/`** (`flow-avatar-reel`, `editorial-comic-host`, `dialogue-duo-stage`, `paper-figma-editorial`, `pixel-flip-tech-breakdown`, `voxel-step-switcher`, `voxel-diorama-split`, `starlight-white-ui-morph`, `starlight-doc-style`, `starlight-hybrid-visual`, or cross-category `Real Product Showcase` / `3D Spatial` / `Editorial Magazine`)
 >    - **Language & Accent** (`Hinglish` / `Indian English` / `Hindi`)
 >    - **Voiceover Engine & Music/SFX** (`VoiceStudio` vs `Google AI Studio GEMINI_API_KEY`, music mood & SFX)
 >    - **Graphics & Demonstration Style** (metaphors / 3D / character acting / real screenshots from `assets/product-media/`)

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "total_skills": 44,
+  "total_skills": 45,
   "categories": {
     "01-video-production": [
       "argo-guide",
@@ -57,6 +57,7 @@
       "starlight-viral-research"
     ],
     "08-clients-and-brands": [
+      "flow-avatar-reel",
       "starlight-doc-style",
       "starlight-hybrid-visual",
       "starlight-tech-services",
@@ -459,6 +460,15 @@
       "files": 1,
       "has_resources": false,
       "description": "White Studio Kinetic Metaphor style for Starlight reels (ONLY when selected in Creative Intake). Strictly bans website-card/button slop; depicts voiceover via 3D props, custom SVG/editorial metaphors, or real media from assets/product-media/."
+    },
+    {
+      "id": "flow-avatar-reel",
+      "folder": "flow-avatar-reel",
+      "category": "08-clients-and-brands",
+      "path": "08-clients-and-brands/flow-avatar-reel/SKILL.md",
+      "files": 6,
+      "has_resources": true,
+      "description": "Real-human Google Flow (Omni 1.2 Flash) presenter reel format with 3 multi-angle executive avatar anchors (assets/avatars/), strict 1.0x Flow lip-sync voiceover, enlarged 308x410 corner PiP, Instagram/TikTok 3-tier stacked kinetic hook typography, visual-first motion graphics, automatic Gemini watermark removal, and low-credit pipeline optimizer."
     },
     {
       "id": "character-explainer-reel",
