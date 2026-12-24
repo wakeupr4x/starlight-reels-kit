@@ -6,6 +6,7 @@
 > 1. Show ALL selectable templates below to the user and **ASK them which template to use** (plus clarifying questions on language, VO/music, graphics/screenshots, hook, and duration).
 > 2. **NEVER** auto-pick `starlight-white-ui-morph`, **NEVER** make every scene a bordered card/box (`cards/UI allowed only cleanly in <= 2–3 screen/tab showcase beats`), **MUST** depict real workflows using **interactive screens & switching tabs** alongside **open-canvas creative motion graphics** directly on the canvas, and **NEVER** clone scene component layouts across different product reels.
 > 3. **Keep templates strictly isolated:** Load **ONLY** the chosen template's `SKILL.md` (alongside Starlight brand mark `assets/images/logo-mark.png`, shared technical/motion helpers from `01`–`06`, and real product captures in `assets/product-media/`).
+> 4. **Use Nano Banana heavily (videos & images):** Generate bespoke, high-detail photorealistic hero plates, studio scale models, metaphors, and editorial props via **Nano Banana** (`image-generator`) sequentially (cached in `assets/gen/`, matching canvas HEX, zero baked-in text/logos/watermarks) instead of primitive boxy 3D/flat clip-art — animate plates continuously every `1–2s` in reels and composite razor-sharp print copy + verified product data in IG posts/carousels.
 
 ---
 
